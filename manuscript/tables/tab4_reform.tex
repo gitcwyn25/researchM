@@ -1,0 +1,45 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{4}{c}}
+\toprule
+            &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}\\
+            &\multicolumn{1}{c}{All}&\multicolumn{1}{c}{All}&\multicolumn{1}{c}{UZB}&\multicolumn{1}{c}{All}\\
+\midrule
+Density     &      0.0362\sym{***}&      0.0126\sym{***}&      0.0718\sym{***}&      0.0258\sym{***}\\
+            &    (0.0008)         &    (0.0005)         &    (0.0127)         &    (0.0006)         \\
+\addlinespace
+Density $\times$ UZB&      0.0498\sym{***}&      0.0545\sym{***}&                     &      0.0253\sym{***}\\
+            &    (0.0112)         &    (0.0095)         &                     &    (0.0083)         \\
+\addlinespace
+Density $\times$ Post&     -0.0134\sym{***}&     -0.0037\sym{***}&      0.0610\sym{*}  &     -0.0103\sym{***}\\
+            &    (0.0017)         &    (0.0003)         &    (0.0369)         &    (0.0011)         \\
+\addlinespace
+Density $\times$ UZB $\times$ Post&     -0.0158         &     -0.0197         &                     &     -0.0026         \\
+            &    (0.0213)         &    (0.0200)         &                     &    (0.0141)         \\
+\addlinespace
+UZB $\times$ Post&                     &      0.0099         &                     &                     \\
+            &                     &    (0.0085)         &                     &                     \\
+\addlinespace
+Post (UZB only)&                     &                     &      0.0113         &                     \\
+            &                     &                     &    (0.0094)         &                     \\
+\addlinespace
+PCI         &                     &                     &      0.0050         &                     \\
+            &                     &                     &    (0.0036)         &                     \\
+\addlinespace
+PCI $\times$ Post&                     &                     &      0.0290\sym{***}&                     \\
+            &                     &                     &    (0.0109)         &                     \\
+\midrule
+UZB density effect, pre-2017&      0.0860         &                     &                     &      0.0510         \\
+\quad s.e.  &      0.0112         &                     &                     &      0.0083         \\
+UZB density effect, post-2017&      0.0569         &                     &                     &      0.0382         \\
+\quad s.e.  &      0.0209         &                     &                     &      0.0121         \\
+Horizon (years)&           5         &           5         &           5         &           3         \\
+Fixed effects&Country-year, product-year         &Country, year, product         &         HS2         &Country-year, product-year         \\
+Observations&   2,912,780         &   2,912,780         &      21,746         &   3,163,510         \\
+R$^2$       &       0.052         &       0.033         &       0.084         &       0.046         \\
+\bottomrule
+\multicolumn{5}{l}{\footnotesize Post = 1 for windows starting in 2017 or later. All models control for ln(RCA + 0.01) at t.}\\
+\multicolumn{5}{l}{\footnotesize Standard errors clustered by country-product, or by product in column (3).}\\
+\multicolumn{5}{l}{\footnotesize * p$<$0.10, ** p$<$0.05, *** p$<$0.01.}\\
+\end{tabular}
+}

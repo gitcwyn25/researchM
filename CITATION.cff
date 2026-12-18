@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Replication package for: The Economic Complexity of Uzbekistan's Exports and Directions for Its Structural Modernization: A Product Space Analysis"
+version: "1.0"
+doi: 10.5281/zenodo.25071516
+license: MIT
+authors:
+  - family-names: Tursunov
+    given-names: Sunnatilla
+    affiliation: "University of World Economy and Diplomacy"
+    orcid: "https://orcid.org/0009-0004-5215-9483"
+keywords:
+  - economic complexity
+  - product space
+  - relatedness
+  - export diversification
+  - Uzbekistan
+  - Stata

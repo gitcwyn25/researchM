@@ -1,0 +1,716 @@
+------------------------------------------------------------------------------------------------------------------------
+      name:  log_03_descriptives
+       log:  D:/Desktop/Article/stata/logs/03_descriptives.log
+  log type:  text
+ opened on:  11 Dec 2026, 02:36:52
+
+. *==============================================================================
+. * 03_descriptives.do  -  RQ1: evolution of complexity and product-space position
+. *
+. * Outputs
+. *   figs/fig1_eci_ca5.pdf         ECI of the five Central Asian countries
+. *   figs/fig2a_uzb_complexity.pdf Uzbek exports by product-complexity tercile
+. *   figs/fig2b_uzb_sectors.pdf    Uzbek exports by Atlas sector
+. *   figs/fig3_strategy_space.pdf  Density vs PCI, products exported in 2005/2024
+. *   figs/fig4_binscatter.pdf      Density vs probability of entry
+. *   tables/tab2_descriptives.tex  Descriptive statistics of the entry sample
+. *   data/work/uzb_facts.csv       Yearly stylised facts for Uzbekistan
+. *==============================================================================
+. 
+. local selyears "1995 2000 2005 2010 2016 2020 $LASTYEAR"
+
+. 
+. *------------------------------------------------------------------------------
+. * Fig. 1  ECI of Central Asian countries, and Uzbekistan's ECI rank
+. *------------------------------------------------------------------------------
+. use "$WORK/cy_raw.dta", clear
+
+. merge m:1 country_id using "$WORK/countries.dta", keep(master match) ///
+>     keepusing(in_rankings) nogen
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                             6,755  
+    -----------------------------------------
+
+. 
+. * Rank among countries in the Growth Lab rankings (1 = most complex)
+. generate double eci_r = -eci if in_rankings == 1 | iso3 == "$FOCUS"
+(2,400 missing values generated)
+
+. bysort year: egen eci_rank = rank(eci_r), track
+(2,400 missing values generated)
+
+. bysort year: egen n_ranked = count(eci_r)
+
+. display as text _n "Uzbekistan: ECI and rank by year"
+
+Uzbekistan: ECI and rank by year
+
+. list year eci eci_rank n_ranked if iso3 == "$FOCUS", noobs sep(0)
+
+  +------------------------------------+
+  | year     eci   eci_rank   n_ranked |
+  |------------------------------------|
+  | 1995   -.279         90        142 |
+  | 1996   -.029         76        142 |
+  | 1997   -.238         83        142 |
+  | 1998   -.096         80        142 |
+  | 1999     .01         79        142 |
+  | 2000   -.326         90        145 |
+  | 2001   -.382         92        145 |
+  | 2002   -.403         98        145 |
+  | 2003    -.49         99        145 |
+  | 2004   -.555        102        146 |
+  | 2005   -.502        103        145 |
+  | 2006   -.574        104        146 |
+  | 2007   -.674        104        146 |
+  | 2008   -.641        103        146 |
+  | 2009   -.964        119        146 |
+  | 2010   -.843        115        146 |
+  | 2011   -.972        116        146 |
+  | 2012   -.729        104        146 |
+  | 2013   -.876        113        146 |
+  | 2014   -.571         98        146 |
+  | 2015   -.715        103        146 |
+  | 2016    -.64        102        146 |
+  | 2017   -.402         93        146 |
+  | 2018   -.505         97        146 |
+  | 2019    -.53         95        146 |
+  | 2020   -.269         87        146 |
+  | 2021   -.173         82        146 |
+  | 2022    .019         76        146 |
+  | 2023    .205         65        146 |
+  | 2024    .219         70        146 |
+  +------------------------------------+
+
+. 
+. keep if inlist(iso3, $CA5)
+(6,605 observations deleted)
+
+. twoway ///
+>     (line eci year if iso3 == "UZB", lwidth(thick) lcolor(navy)) ///
+>     (line eci year if iso3 == "KAZ", lcolor(maroon)) ///
+>     (line eci year if iso3 == "KGZ", lcolor(forest_green) lpattern(dash)) ///
+>     (line eci year if iso3 == "TJK", lcolor(dkorange) lpattern(shortdash)) ///
+>     (line eci year if iso3 == "TKM", lcolor(gs8) lpattern(longdash_dot)), ///
+>     xline($POSTYEAR, lpattern(dash) lcolor(gs10)) ///
+>     legend(order(1 "Uzbekistan" 2 "Kazakhstan" 3 "Kyrgyzstan" 4 "Tajikistan" ///
+>            5 "Turkmenistan") rows(2) size(small) symxsize(10)) ///
+>     ytitle("Economic Complexity Index", margin(medium)) xtitle("") ///
+>     ylabel(, angle(0) format(%3.1f)) xlabel(1995(5)2020 $LASTYEAR) ///
+>     graphregion(color(white) margin(r+4))
+
+. graph export "$FIGS/fig1_eci_ca5.pdf", replace
+file D:/Desktop/Article/manuscript/figs/fig1_eci_ca5.pdf saved as PDF format
+
+. graph export "$FIGS/fig1_eci_ca5.png", replace width(2000)
+file D:/Desktop/Article/manuscript/figs/fig1_eci_ca5.png saved as PNG format
+
+. 
+. *------------------------------------------------------------------------------
+. * Uzbekistan's export basket over time
+. *------------------------------------------------------------------------------
+. use "$WORK/panel_uzb.dta", clear
+
+. merge m:1 product_id using "$WORK/products.dta", keep(master match) ///
+>     keepusing(product_name_short sector) nogen
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                            37,260  
+    -----------------------------------------
+
+. * The Atlas sector "Other" contains only HS 9999 (commodities not specified)
+. replace sector = "Unspecified" if hs4 == "9999"
+(30 real changes made)
+
+. 
+. * PCI terciles across products, year by year (one row per product here)
+. generate byte pci_band = .
+(37,260 missing values generated)
+
+. levelsof year, local(yrs)
+1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 
+> 2019 2020 2021 2022 2023 2024
+
+. foreach y of local yrs {
+  2.     * HS 9999 is not a product, so it gets no tercile
+.     quietly xtile tmp = pci if year == `y' & hs4 != "9999", nquantiles(3)
+  3.     quietly replace pci_band = tmp if year == `y'
+  4.     drop tmp
+  5. }
+
+. label define band_lbl 1 "Low complexity" 2 "Moderate complexity" 3 "High complexity"
+
+. label values pci_band band_lbl
+
+. 
+. * Stylised facts by year
+. preserve
+
+.     bysort year: egen tot_exp  = total(export_value)
+
+.     bysort year: egen gold_exp = total(export_value * gold)
+
+.     bysort year: egen unsp_exp = total(export_value * (hs4 == "9999"))
+
+.     generate byte new_export = entry == 1
+
+.     collapse (first) tot_exp gold_exp unsp_exp ///
+>              (sum) diversity = M n_at_risk = at_risk n_entries = new_export, ///
+>              by(year)
+
+.     generate gold_share = gold_exp / tot_exp
+
+.     generate unsp_share = unsp_exp / tot_exp
+
+.     format tot_exp gold_exp unsp_exp %15.0fc
+
+.     display as text _n "Uzbekistan: stylised facts by year"
+
+Uzbekistan: stylised facts by year
+
+.     list year tot_exp gold_share unsp_share diversity n_at_risk n_entries, noobs sep(0)
+
+  +------------------------------------------------------------------------------+
+  | year          tot_exp   gold_s~e   unsp_s~e   divers~y   n_at_r~k   n_entr~s |
+  |------------------------------------------------------------------------------|
+  | 1995    1,343,127,296   .1194391   .0000737         52          0          0 |
+  | 1996    2,364,890,368   .0476101   .0002365         97       1080         38 |
+  | 1997    2,521,010,176   .0672073    .059505         78       1086         37 |
+  | 1998    1,827,464,192   .0296377   .0049883         99       1086         29 |
+  | 1999    1,531,028,352   .0636059   .0041546         99       1056         22 |
+  | 2000    2,442,040,576   .0550849    .262984        117       1061         28 |
+  | 2001    2,433,433,600   .0794798   .2506055        112       1047         20 |
+  | 2002    2,218,493,440   .2084272   .2484493        117       1052         21 |
+  | 2003    2,678,509,824   .1140361   .2533252        100       1061         21 |
+  | 2004    3,590,353,664   .0959026   .2451208         99       1085         24 |
+  | 2005    4,287,812,096   .0415886   .2591475        107       1090         30 |
+  | 2006    5,088,519,680   .0266316   .2190944         96       1089         29 |
+  | 2007    6,654,441,984   .0205233   .2606865        103       1090         33 |
+  | 2008    9,963,916,288   .0492713   .3184207         97       1084         32 |
+  | 2009    6,854,992,384   .0131148   .3393503         98       1082         39 |
+  | 2010    5,510,871,552   .0273097   .0339838        119       1066         31 |
+  | 2011    5,778,714,112    .020966   .0179727        113       1057         39 |
+  | 2012    4,726,719,488   .1114315    .007528        119       1063         42 |
+  | 2013    6,565,245,952   .2168333   .0009383        124       1067         34 |
+  | 2014    5,296,058,880   .2123452   .0012955        139       1060         40 |
+  | 2015    5,177,684,480   .2906221   .0222584        130       1050         46 |
+  | 2016    6,133,236,736   .3706229   .0176706        138       1049         71 |
+  | 2017    8,513,261,056   .3247061   .0080616        157       1019         63 |
+  | 2018    8,163,729,920   .2225618   .0126233        145       1018         64 |
+  | 2019   11,649,980,416   .3436955   .0065869        146       1012         63 |
+  | 2020   11,497,883,648   .4470233   .0015763        175        992          0 |
+  | 2021   12,506,273,792   .2647272   .0212795        199        968          0 |
+  | 2022   14,112,524,288   .2561732   .0010249        214        937          0 |
+  | 2023   20,029,179,904   .4056419   .0005683        209        919          0 |
+  | 2024   18,786,498,560   .3866803   .0009845        207        908          0 |
+  +------------------------------------------------------------------------------+
+
+.     export delimited using "$WORK/uzb_facts.csv", replace
+file D:/Desktop/Article/data/work/uzb_facts.csv saved
+
+. restore
+
+. 
+. * Mean complexity of new exports vs products that were at risk
+. display as text _n "Mean PCI: entered products vs all at-risk products (Uzbekistan)"
+
+Mean PCI: entered products vs all at-risk products (Uzbekistan)
+
+. tabstat pci if at_risk, by(entry) statistics(mean sd n) format(%6.3f)
+
+Summary for variables: pci
+Group variable: entry (New export (RCA >= 1 at t+5))
+
+   entry |      Mean        SD         N
+---------+------------------------------
+       0 |     0.127     0.966   2.5e+04
+       1 |    -0.258     0.908   896.000
+---------+------------------------------
+   Total |     0.113     0.967   2.6e+04
+----------------------------------------
+
+. tabstat pci if at_risk & entry == 1, by(post) statistics(mean sd n) format(%6.3f)
+
+Summary for variables: pci
+Group variable: post (Reform period (t >= 2017))
+
+    post |      Mean        SD         N
+---------+------------------------------
+       0 |    -0.329     0.922   706.000
+       1 |     0.007     0.802   190.000
+---------+------------------------------
+   Total |    -0.258     0.908   896.000
+----------------------------------------
+
+. 
+. * Fig. 2a  export shares by complexity tercile
+. preserve
+
+.     keep if strpos(" `selyears' ", " " + string(year) + " ")
+(28,566 observations deleted)
+
+.     * Shares of classified exports (HS 9999 was 22-34% of exports in 2000-2009)
+.     drop if missing(pci_band)
+(8 observations deleted)
+
+.     collapse (sum) export_value, by(year pci_band)
+
+.     bysort year: egen tot = total(export_value)
+
+.     generate share = 100 * export_value / tot
+
+.     format share %5.1f
+
+.     display as text _n "Fig. 2a: share of classified exports by PCI tercile (%)"
+
+Fig. 2a: share of classified exports by PCI tercile (%)
+
+.     list year pci_band share, noobs sepby(year)
+
+  +------------------------------------+
+  | year              pci_band   share |
+  |------------------------------------|
+  | 1995        Low complexity    97.2 |
+  | 1995   Moderate complexity     2.2 |
+  | 1995       High complexity     0.6 |
+  |------------------------------------|
+  | 2000        Low complexity    85.8 |
+  | 2000   Moderate complexity     9.3 |
+  | 2000       High complexity     4.9 |
+  |------------------------------------|
+  | 2005        Low complexity    79.3 |
+  | 2005   Moderate complexity    10.9 |
+  | 2005       High complexity     9.9 |
+  |------------------------------------|
+  | 2010        Low complexity    83.7 |
+  | 2010   Moderate complexity     7.2 |
+  | 2010       High complexity     9.0 |
+  |------------------------------------|
+  | 2016        Low complexity    82.3 |
+  | 2016   Moderate complexity    16.3 |
+  | 2016       High complexity     1.4 |
+  |------------------------------------|
+  | 2020        Low complexity    87.1 |
+  | 2020   Moderate complexity     9.5 |
+  | 2020       High complexity     3.4 |
+  |------------------------------------|
+  | 2024        Low complexity    81.0 |
+  | 2024   Moderate complexity    13.6 |
+  | 2024       High complexity     5.4 |
+  +------------------------------------+
+
+.     graph bar (asis) share, over(pci_band) over(year) asyvars stack ///
+>         bar(1, color(gs12)) bar(2, color(gs7)) bar(3, color(navy)) ///
+>         ytitle("Share of goods exports (%)", margin(medium)) ylabel(0(20)100, angle(0)) ///
+>         legend(rows(1) size(small)) ///
+>         graphregion(color(white))
+
+.     graph export "$FIGS/fig2a_uzb_complexity.pdf", replace
+file D:/Desktop/Article/manuscript/figs/fig2a_uzb_complexity.pdf saved as PDF format
+
+.     graph export "$FIGS/fig2a_uzb_complexity.png", replace width(2000)
+file D:/Desktop/Article/manuscript/figs/fig2a_uzb_complexity.png saved as PNG format
+
+. restore
+
+. 
+. * Fig. 2b  export shares by Atlas sector
+. preserve
+
+.     keep if strpos(" `selyears' ", " " + string(year) + " ")
+(28,566 observations deleted)
+
+.     collapse (sum) export_value, by(year sector)
+
+.     bysort year: egen tot = total(export_value)
+
+.     generate share = 100 * export_value / tot
+
+.     graph bar (asis) share, over(sector) over(year) asyvars stack ///
+>         ytitle("Share of goods exports (%)", margin(medium)) ylabel(0(20)100, angle(0)) ///
+>         legend(cols(4) size(small)) ///
+>         graphregion(color(white))
+
+.     graph export "$FIGS/fig2b_uzb_sectors.pdf", replace
+file D:/Desktop/Article/manuscript/figs/fig2b_uzb_sectors.pdf saved as PDF format
+
+.     graph export "$FIGS/fig2b_uzb_sectors.png", replace width(2000)
+file D:/Desktop/Article/manuscript/figs/fig2b_uzb_sectors.png saved as PNG format
+
+. restore
+
+. 
+. * Fig. 3  "strategy space": density vs PCI, exported products highlighted
+. foreach y in 2005 $LASTYEAR {
+  2.     twoway ///
+>         (scatter pci density if year == `y' & M == 0, msymbol(o) msize(vsmall) mcolor(gs12)) ///
+>         (scatter pci density if year == `y' & M == 1, msymbol(O) msize(small) mcolor(navy)), ///
+>         title("`y'", size(medium)) xtitle("Density") ytitle("PCI", margin(medium)) ylabel(, angle(0)) ///
+>         legend(order(2 "Exported (RCA >= 1)" 1 "Not exported") rows(1) size(small)) ///
+>         graphregion(color(white)) name(ss`y', replace) nodraw
+  3. }
+
+. graph combine ss2005 ss$LASTYEAR, rows(1) ycommon xcommon graphregion(color(white))
+
+. graph export "$FIGS/fig3_strategy_space.pdf", replace
+file D:/Desktop/Article/manuscript/figs/fig3_strategy_space.pdf saved as PDF format
+
+. graph export "$FIGS/fig3_strategy_space.png", replace width(2400)
+file D:/Desktop/Article/manuscript/figs/fig3_strategy_space.png saved as PNG format
+
+. * For a network map of the product space use data/work/ps_edges_*.csv and
+. * ps_nodes.csv in Gephi (or Python networkx), colouring Uzbekistan's exports.
+. 
+. *------------------------------------------------------------------------------
+. * Fig. 4 and Table 2: the entry sample (all countries)
+. *------------------------------------------------------------------------------
+. use at_risk entry density pci cog lnrca0 world_growth nbr_share uzb post ///
+>     if at_risk & !missing(entry, density, pci) using "$WORK/panel.dta", clear
+
+. 
+. label define uzb_lbl 0 "Other countries" 1 "Uzbekistan"
+
+. label values uzb uzb_lbl
+
+. 
+. binscatter entry density, by(uzb) nquantiles(20) ///
+>     xtitle("Density at t") ytitle("Probability of a new export by t+$H", margin(medium)) ylabel(, angle(0)) ///
+>     legend(order(1 "Other countries" 2 "Uzbekistan") rows(1)) ///
+>     mcolors(gs8 navy) lcolors(gs8 navy) graphregion(color(white))
+
+. graph export "$FIGS/fig4_binscatter.pdf", replace
+file D:/Desktop/Article/manuscript/figs/fig4_binscatter.pdf saved as PDF format
+
+. graph export "$FIGS/fig4_binscatter.png", replace width(2000)
+file D:/Desktop/Article/manuscript/figs/fig4_binscatter.png saved as PNG format
+
+. 
+. * Raw entry rates before and after the reform
+. display as text _n "Entry rate (%) by period: other countries vs Uzbekistan"
+
+Entry rate (%) by period: other countries vs Uzbekistan
+
+. table uzb post, statistic(mean entry) statistic(count entry) nformat(%6.4f mean)
+
+-------------------------------------------------------------------
+                                 |     Reform period (t >= 2017)   
+                                 |          0         1       Total
+---------------------------------+---------------------------------
+uzb                              |                                 
+  Other countries                |                                 
+    Mean                         |     0.0257    0.0199      0.0250
+    Number of non-missing values |  2,517,079   373,955   2,891,034
+  Uzbekistan                     |                                 
+    Mean                         |     0.0326    0.0646      0.0367
+    Number of non-missing values |     18,930     2,816      21,746
+  Total                          |                                 
+    Mean                         |     0.0258    0.0203      0.0251
+    Number of non-missing values |  2,536,009   376,771   2,912,780
+-------------------------------------------------------------------
+
+. 
+. label var entry        "New export (0/1)"
+
+. label var density      "Density"
+
+. label var pci          "PCI"
+
+. label var cog          "COG"
+
+. label var lnrca0       "ln(RCA + 0.01) at t"
+
+. label var world_growth "World export growth"
+
+. label var nbr_share    "Neighbour share"
+
+. 
+. eststo clear
+
+. estpost summarize entry density pci cog lnrca0 world_growth nbr_share
+
+             |  e(count)   e(sum_w)    e(mean)     e(Var)      e(sd)     e(min)     e(max)     e(sum) 
+-------------+----------------------------------------------------------------------------------------
+       entry |   2912780    2912780   .0250699   .0244414   .1563374          0          1      73023 
+     density |   2912780    2912780   .1212512   .0087292     .09343          0       .604   353178.2 
+         pci |   2912780    2912780   .0889861   .9460381   .9726449     -4.544      2.491     259197 
+         cog |   2912780    2912780   .3095115   .1721623   .4149244      -.438      2.639   901538.8 
+      lnrca0 |   2912780    2912780  -3.390085   1.628493   1.276124   -4.60517  -.6733485   -9874572 
+world_growth |   2912752    2912752   .2176781   .1522832   .3902349  -10.66273    3.89379   634042.4 
+   nbr_share |   2912780    2912780    .069269   .0219252   .1480717          0          1   201765.3 
+
+. eststo sum_all
+
+. estpost summarize entry density pci cog lnrca0 world_growth nbr_share if uzb
+
+             |  e(count)   e(sum_w)    e(mean)     e(Var)      e(sd)     e(min)     e(max)     e(sum) 
+-------------+----------------------------------------------------------------------------------------
+       entry |     21746      21746   .0367424    .035394    .188133          0          1        799 
+     density |     21746      21746   .0827458   .0007131   .0267042       .021       .212   1799.391 
+         pci |     21746      21746   .1625444   .8428374   .9180618     -4.544      2.491   3534.691 
+         cog |     21746      21746   .2531707   .0403079   .2007682      -.328       .722   5505.449 
+      lnrca0 |     21746      21746  -3.979675   1.012745   1.006352   -4.60517  -.6746749  -86542.01 
+world_growth |     21746      21746   .2165567   .1387345   .3724708  -10.66273   3.271757   4709.243 
+   nbr_share |     21746      21746   .0545962   .0154228   .1241884          0          1    1187.25 
+
+. eststo sum_uzb
+
+. esttab sum_all sum_uzb using "$TABLES/tab2_descriptives.tex", replace booktabs label ///
+>     cells("mean(fmt(3)) sd(fmt(3))") collabels("Mean" "SD") ///
+>     mtitles("All countries" "Uzbekistan") nonumbers noobs ///
+>     stats(N, labels("Observations") fmt(%12.0fc)) ///
+>     addnotes("At-risk country-product-years, $FIRSTYEAR--$LASTYEAR.")
+(output written to D:/Desktop/Article/manuscript/tables/tab2_descriptives.tex)
+
+. 
+. *------------------------------------------------------------------------------
+. * Facts quoted in Section 3 (context): main products and destinations
+. *------------------------------------------------------------------------------
+. * (a) Shares of selected products in Uzbek goods exports
+. use hs4 year export_value using "$WORK/panel_uzb.dta", clear
+
+. keep if inlist(year, 1995, 2005, 2016, 2024)
+(32,292 observations deleted)
+
+. generate str16 item = ""
+(4,968 missing values generated)
+
+. replace item = "Raw cotton"  if hs4 == "5201"
+(4 real changes made)
+
+. replace item = "Cotton yarn" if inlist(hs4, "5204", "5205", "5206", "5207")
+(16 real changes made)
+
+. replace item = "Apparel"     if inlist(substr(hs4, 1, 2), "61", "62")
+(136 real changes made)
+
+. replace item = "Gold"        if hs4 == "7108"
+(4 real changes made)
+
+. replace item = "Natural gas" if hs4 == "2711"
+(4 real changes made)
+
+. replace item = "Refined copper" if hs4 == "7403"
+(4 real changes made)
+
+. replace item = "Copper wire" if hs4 == "7408"
+(4 real changes made)
+
+. replace item = "Cars"        if hs4 == "8703"
+(4 real changes made)
+
+. replace item = "Potash"      if hs4 == "3104"
+(4 real changes made)
+
+. replace item = "Unspecified" if hs4 == "9999"
+(4 real changes made)
+
+. bysort year: egen double tot = total(export_value)
+
+. collapse (sum) export_value (first) tot, by(year item)
+
+. generate share = 100 * export_value / tot
+
+. generate tot_bn = tot / 1e9
+
+. format share %5.1f
+
+. format tot_bn %6.2f
+
+. display as text _n "Section 3: share of goods exports (%), total in billion US dollars"
+
+Section 3: share of goods exports (%), total in billion US dollars
+
+. list year item share tot_bn if item != "", noobs sepby(year)
+
+  +----------------------------------------+
+  | year             item   share   tot_bn |
+  |----------------------------------------|
+  | 1995          Apparel     0.1     1.34 |
+  | 1995             Cars     0.0     1.34 |
+  | 1995      Copper wire     0.3     1.34 |
+  | 1995      Cotton yarn     0.4     1.34 |
+  | 1995             Gold    11.9     1.34 |
+  | 1995      Natural gas     4.1     1.34 |
+  | 1995           Potash     0.0     1.34 |
+  | 1995       Raw cotton    68.0     1.34 |
+  | 1995   Refined copper     0.8     1.34 |
+  | 1995      Unspecified     0.0     1.34 |
+  |----------------------------------------|
+  | 2005          Apparel     0.5     4.29 |
+  | 2005             Cars     6.0     4.29 |
+  | 2005      Copper wire     0.1     4.29 |
+  | 2005      Cotton yarn     2.8     4.29 |
+  | 2005             Gold     4.2     4.29 |
+  | 2005      Natural gas    10.7     4.29 |
+  | 2005           Potash     0.0     4.29 |
+  | 2005       Raw cotton    20.2     4.29 |
+  | 2005   Refined copper     5.6     4.29 |
+  | 2005      Unspecified    25.9     4.29 |
+  |----------------------------------------|
+  | 2016          Apparel     2.8     6.13 |
+  | 2016             Cars     0.4     6.13 |
+  | 2016      Copper wire     1.8     6.13 |
+  | 2016      Cotton yarn     6.2     6.13 |
+  | 2016             Gold    37.1     6.13 |
+  | 2016      Natural gas    10.7     6.13 |
+  | 2016           Potash     0.3     6.13 |
+  | 2016       Raw cotton     3.4     6.13 |
+  | 2016   Refined copper     3.3     6.13 |
+  | 2016      Unspecified     1.8     6.13 |
+  |----------------------------------------|
+  | 2024          Apparel     4.6    18.79 |
+  | 2024             Cars     0.0    18.79 |
+  | 2024      Copper wire     2.3    18.79 |
+  | 2024      Cotton yarn     5.8    18.79 |
+  | 2024             Gold    38.7    18.79 |
+  | 2024      Natural gas     2.8    18.79 |
+  | 2024           Potash     2.2    18.79 |
+  | 2024       Raw cotton     0.0    18.79 |
+  | 2024   Refined copper     2.4    18.79 |
+  | 2024      Unspecified     0.1    18.79 |
+  +----------------------------------------+
+
+. 
+. * (b) Destinations, from the country-country file
+. import delimited using "$RAW/hs92_country_country_year.csv", ///
+>     varnames(1) case(lower) encoding("utf-8") asdouble clear
+(7 vars, 879,014 obs)
+
+. keep if country_iso3_code == "UZB"
+(876,112 observations deleted)
+
+. bysort year: egen double tot = total(export_value)
+
+. generate share = 100 * export_value / tot
+
+. format share %5.1f
+
+. foreach y in 2005 2016 2024 {
+  2.     preserve
+  3.         keep if year == `y'
+  4.         gsort -share
+  5.         display as text _n "Section 3: main destinations of Uzbek exports, `y' (%)"
+  6.         list partner_iso3_code share in 1/8, noobs
+  7.     restore
+  8. }
+(2,820 observations deleted)
+
+Section 3: main destinations of Uzbek exports, 2005 (%)
+
+  +------------------+
+  | partne~e   share |
+  |------------------|
+  |      CHE    23.1 |
+  |      RUS    16.8 |
+  |      CHN     8.7 |
+  |      BGD     6.6 |
+  |      KAZ     5.9 |
+  |------------------|
+  |      TUR     5.1 |
+  |      UKR     4.0 |
+  |      GBR     3.6 |
+  +------------------+
+(2,802 observations deleted)
+
+Section 3: main destinations of Uzbek exports, 2016 (%)
+
+  +------------------+
+  | partne~e   share |
+  |------------------|
+  |      CHE    35.9 |
+  |      CHN    20.3 |
+  |      RUS     9.8 |
+  |      KAZ     9.3 |
+  |      TUR     9.1 |
+  |------------------|
+  |      AFG     6.3 |
+  |      IRN     1.2 |
+  |      KGZ     1.1 |
+  +------------------+
+(2,752 observations deleted)
+
+Section 3: main destinations of Uzbek exports, 2024 (%)
+
+  +------------------+
+  | partne~e   share |
+  |------------------|
+  |      CHE    24.1 |
+  |      RUS    15.9 |
+  |      GBR    14.8 |
+  |      CHN     8.5 |
+  |      KAZ     6.8 |
+  |------------------|
+  |      TUR     4.9 |
+  |      AFG     4.9 |
+  |      KGZ     2.7 |
+  +------------------+
+
+. * Switzerland + United Kingdom (gold hubs) and Central Asia + Afghanistan
+. bysort year: egen double hub_exp = total(export_value * inlist(partner_iso3_code, "CHE", "GBR"))
+
+. bysort year: egen double nbr_exp = total(export_value * inlist(partner_iso3_code, "KAZ", "KGZ", "TJK", "TKM", "AFG"))
+
+. bysort year: keep if _n == 1
+(2,872 observations deleted)
+
+. generate hub_share = 100 * hub_exp / tot
+
+. generate ca_share  = 100 * nbr_exp / tot
+
+. format hub_share ca_share %5.1f
+
+. display as text _n "Section 3: share of exports to CHE+GBR and to Central Asia+AFG (%)"
+
+Section 3: share of exports to CHE+GBR and to Central Asia+AFG (%)
+
+. display as text "(compare hub_share with gold_share + unsp_share in the stylised facts above)"
+(compare hub_share with gold_share + unsp_share in the stylised facts above)
+
+. list year hub_share ca_share if year >= 2000, noobs sep(0)
+
+  +----------------------------+
+  | year   hub_sh~e   ca_share |
+  |----------------------------|
+  | 2000       24.5        7.4 |
+  | 2001       29.8        6.1 |
+  | 2002       41.8        6.6 |
+  | 2003       34.8        4.8 |
+  | 2004       31.6        7.7 |
+  | 2005       26.7        7.3 |
+  | 2006       12.5        7.5 |
+  | 2007       18.3        9.8 |
+  | 2008       32.9       11.5 |
+  | 2009       31.6       18.3 |
+  | 2010        1.9       28.4 |
+  | 2011        0.8       26.1 |
+  | 2012        9.6       18.0 |
+  | 2013       18.4       15.8 |
+  | 2014       19.5       20.4 |
+  | 2015       27.8       20.8 |
+  | 2016       36.0       17.2 |
+  | 2017       32.5       19.8 |
+  | 2018       22.2       24.2 |
+  | 2019       33.3       20.6 |
+  | 2020       42.0       18.6 |
+  | 2021       25.8       19.2 |
+  | 2022       25.0       20.1 |
+  | 2023       40.0       16.6 |
+  | 2024       38.8       16.9 |
+  +----------------------------+
+
+. 
+. display as result "03_descriptives finished."
+03_descriptives finished.
+
+. 
+end of do-file
+      name:  log_03_descriptives
+       log:  D:/Desktop/Article/stata/logs/03_descriptives.log
+  log type:  text
+ closed on:  11 Dec 2026, 02:38:05
+------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,1243 @@
+pid,hs4,product_name_short,sector,product_id,pci2005,M2005,pci2024,M2024
+1,0101,Horses,Agriculture,650,-.050999999,0,.49599999,0
+2,0102,Bovine,Agriculture,651,-1.095,0,-.53100002,0
+3,0103,Swine,Agriculture,652,1.002,0,1.1289999,0
+4,0104,Sheep,Agriculture,653,-1.564,0,-1.487,0
+5,0105,Fowl,Agriculture,654,-.48300001,0,-.46000001,1
+6,0106,Other live animals,Agriculture,655,-2.1140001,1,-1.23,1
+7,0201,Beef,Agriculture,656,-.25799999,0,-.35800001,0
+8,0202,Beef (frozen),Agriculture,657,-.815,0,-1.0930001,0
+9,0203,Pork,Agriculture,658,.90499997,0,.55900002,0
+10,0204,Lamb,Agriculture,659,-.95300001,0,-1.3609999,0
+11,0205,Horse meat,Agriculture,660,-.037999999,0,-.60699999,0
+12,0206,Edible offal,Agriculture,661,-.124,0,-.40799999,0
+13,0207,Poultry,Agriculture,662,.377,0,-.23899999,1
+14,0208,Other meat,Agriculture,663,-.117,0,.29899999,1
+15,0209,Pig and poultry fat,Agriculture,664,1.076,0,.736,0
+16,0210,Preserved meat,Agriculture,665,.36199999,0,.294,0
+17,0301,Live Fish,Agriculture,666,-1.494,0,-1.115,0
+18,0302,"Fish, excluding fillets",Agriculture,667,-1.821,0,-1.2309999,0
+19,0303,"Frozen fish, excluding fillets",Agriculture,668,-1.994,0,-1.875,0
+20,0304,Fish fillets,Agriculture,669,-1.477,0,-1.089,0
+21,0305,Preserved fish,Agriculture,670,-1.97,0,-1.803,0
+22,0306,Crustaceans,Agriculture,671,-2.414,0,-2.1949999,0
+23,0307,Molluscs,Agriculture,672,-1.966,0,-1.859,0
+24,0401,Milk,Agriculture,673,-.12800001,0,-.27599999,0
+25,0402,"Milk, concentrated",Agriculture,674,-.67799997,0,-.972,0
+26,0403,Fermented milk products,Agriculture,675,.13699999,0,-.32600001,0
+27,0404,Whey,Agriculture,676,.86500001,0,.41299999,0
+28,0405,Butter,Agriculture,677,.133,0,-.414,1
+29,0406,Cheese,Agriculture,678,.207,0,.126,0
+30,0407,"Eggs, in shell",Agriculture,679,-.50400001,0,-.64600003,1
+31,0408,Egg yolks,Agriculture,680,.69700003,0,.193,0
+32,0409,Honey,Agriculture,681,-.977,0,-.98100001,0
+33,0410,"Edible animal products, n.e.c.",Agriculture,682,-.25099999,0,.106,0
+34,0501,"Human hair, unworked",Agriculture,683,-.30899999,0,-1.8940001,0
+35,0502,Brushmaking hair,Agriculture,684,-.093999997,0,.57599998,0
+36,0503,Horsehair,Agriculture,685,-.30500001,0,-.79699999,0
+37,0504,"Animal guts, except fish",Agriculture,686,-.60799998,1,-.616,1
+38,0505,Feathers and down,Agriculture,687,.212,0,.43599999,0
+39,0506,"Bones, simply prepared",Agriculture,688,-.96600002,0,-.88300002,0
+40,0507,Whalebone & horns,Agriculture,689,-2.266,0,-1.748,0
+41,0508,Coral and shells,Agriculture,690,-1.655,0,-1.489,0
+42,0509,Sponges of animal origin,Agriculture,691,-.53200001,0,-.77899998,0
+43,0510,Animal products used in pharmaceuticals,Agriculture,692,-1.613,0,-1.5650001,0
+44,0511,Animal products n.e.c.,Agriculture,693,-1.148,0,-.81099999,1
+45,0601,Flower bulbs,Agriculture,694,-.47799999,0,-.73900002,0
+46,0602,Other live plants,Agriculture,695,-1.2869999,0,-.78200001,0
+47,0603,Cut flowers,Agriculture,696,-2.0209999,0,-1.546,0
+48,0604,Other parts of plants,Agriculture,697,-1.387,0,-.773,0
+49,0701,Potatoes,Agriculture,698,-1.025,0,-.50400001,0
+50,0702,Tomatoes,Agriculture,699,-1.021,1,-1.182,1
+51,0703,"Onions, shallots, garlic",Agriculture,700,-1.702,1,-2.0309999,1
+52,0704,"Cabbages, cauliflowers, broccoli",Agriculture,701,-1,1,-.66799998,1
+53,0705,Lettuce,Agriculture,702,.12899999,0,.26499999,1
+54,0706,Carrots & turnips,Agriculture,703,-.76700002,1,-.58200002,1
+55,0707,Cucumbers,Agriculture,704,-.523,1,-.114,1
+56,0708,Legumes,Agriculture,705,-1.962,0,-1.888,0
+57,0709,Other vegetables,Agriculture,706,-1.4680001,1,-.92000002,1
+58,0710,Frozen vegetables,Agriculture,707,-1.177,0,-.77700001,1
+59,0711,"Vegetables, provisionally preserved",Agriculture,708,-1.114,1,-.82099998,1
+60,0712,"Vegetables, dried",Agriculture,709,-1.235,1,-.83499998,1
+61,0713,"Legumes, dried",Agriculture,710,-2.2539999,1,-2.2019999,1
+62,0714,Tubers,Agriculture,711,-2.5580001,0,-2.549,0
+63,0801,Cashew nuts & coconuts,Agriculture,712,-3.1229999,0,-2.8729999,0
+64,0802,Other nuts,Agriculture,713,-1.3660001,1,-1.602,1
+65,0803,Bananas and plantains,Agriculture,714,-1.92,0,-2.1229999,0
+66,0804,"Avocados, pineapples, mangos, etc.",Agriculture,715,-2.0190001,0,-2.0150001,0
+67,0805,Citrus fruit,Agriculture,716,-.90499997,0,-1.319,0
+68,0806,Grapes,Agriculture,717,-.76999998,1,-1.034,1
+69,0807,Melons and papayas,Agriculture,718,-1.541,1,-1.536,1
+70,0808,Apples & pears,Agriculture,719,-.103,1,-.13,1
+71,0809,Peaches & cherries,Agriculture,720,-.47499999,1,-.639,1
+72,0810,Other fresh fruit,Agriculture,721,-1.3430001,1,-1.483,1
+73,0811,"Fruits and nuts, frozen",Agriculture,722,-.197,0,-.49599999,1
+74,0812,"Fruits and nuts, provisionally preserved",Agriculture,723,-1.352,0,-.87800002,0
+75,0813,"Fruits, dried",Agriculture,724,-1.354,1,-1.039,1
+76,0814,Peel of citrus fruit or melons,Agriculture,725,-.991,0,-1.263,0
+77,0901,Coffee,Agriculture,726,-2.77,0,-2.2030001,0
+78,0902,Tea,Agriculture,727,-2.5480001,0,-1.911,0
+79,0903,Mate,Agriculture,728,-1.9400001,0,-1.161,0
+80,0904,Pepper,Agriculture,729,-2.0380001,1,-1.714,1
+81,0905,Vanilla,Agriculture,730,-1.663,0,-1.226,0
+82,0906,Cinnamon,Agriculture,731,-1.071,0,-.66100001,0
+83,0907,Cloves,Agriculture,732,-1.983,0,-1.256,0
+84,0908,Nutmeg,Agriculture,733,-2.0369999,0,-1.076,0
+85,0909,"Anise, fennel, etc.",Agriculture,734,-1.294,0,-1.113,0
+86,0910,Spices,Agriculture,735,-1.539,0,-1.714,0
+87,1001,Wheat and meslin,Agriculture,736,-.138,1,.052000001,0
+88,1002,Rye,Agriculture,737,1.678,0,.70700002,0
+89,1003,Barley,Agriculture,738,.736,0,.212,0
+90,1004,Oats,Agriculture,739,.57200003,0,.303,0
+91,1005,Corn,Agriculture,740,-1.577,0,-1.257,0
+92,1006,Rice,Agriculture,741,-2.3010001,0,-1.635,0
+93,1007,Grain sorghum,Agriculture,742,-2.7449999,0,-2.072,1
+94,1008,Other cereals,Agriculture,743,-1.587,0,-1.295,1
+95,1101,Wheat or meslin flour,Agriculture,744,-1.58,1,-1.051,1
+96,1102,Cereal flours,Agriculture,745,-1.7130001,0,-1.355,0
+97,1103,Cereal meals,Agriculture,746,-1.451,0,-.97600001,0
+98,1104,Worked cereal grains,Agriculture,747,-.92500001,0,-.94400001,0
+99,1105,Potato flour,Agriculture,748,.19,0,-.085000001,0
+100,1106,Flour of dried legumes,Agriculture,749,-1.603,0,-1.589,0
+101,1107,Malt,Agriculture,750,.336,0,-.21600001,0
+102,1108,Starches,Agriculture,751,-.588,0,-.42300001,0
+103,1109,Wheat gluten,Agriculture,752,-.16500001,0,.57200003,0
+104,1201,Soya beans,Agriculture,753,-1.58,0,-2.5739999,0
+105,1202,Peanuts,Agriculture,754,-2.835,1,-3.073,1
+106,1203,Copra,Agriculture,755,-3.21,0,-2.2709999,0
+107,1204,Linseed,Agriculture,756,.25799999,1,-.050000001,1
+108,1205,Rape or colza seeds,Agriculture,757,.32499999,0,.037999999,0
+109,1206,Sunflower seeds,Agriculture,758,-.198,0,-.086000003,0
+110,1207,Other oil seeds,Agriculture,759,-2.9319999,1,-2.8599999,0
+111,1208,Flours of oil seeds,Agriculture,760,-1.5,0,-1.6160001,0
+112,1209,Seeds used for sowing,Agriculture,761,-1.031,0,-.99900001,0
+113,1210,Hop cones,Agriculture,762,.44100001,0,.61400002,0
+114,1211,"Plants used in perfumery, pharmacy or insecticide",Agriculture,763,-2.221,1,-1.969,1
+115,1212,Seaweeds & edible vegetable products,Agriculture,764,-1.918,0,-1.752,1
+116,1213,Cereal straw and husks,Agriculture,765,-.25299999,0,-.169,0
+117,1214,Forage products,Agriculture,766,-.13699999,0,-.62900001,0
+118,1301,Lac,Agriculture,767,-2.392,0,-2.3380001,1
+119,1302,Vegetable saps and extracts,Agriculture,768,-.84799999,1,-.86299998,1
+120,1401,Vegetable materials used for plaiting,Agriculture,769,-1.263,0,-.741,0
+121,1402,Vegetable materials used as stuffing,Agriculture,770,-1.415,0,-1.595,0
+122,1403,Vegetable materials used for brooms,Agriculture,771,-1.8099999,1,-1.668,0
+123,1404,Vegetable products n.e.c.,Agriculture,772,-2.2390001,1,-1.967,0
+124,1501,"Pig and poultry fat, rendered",Agriculture,773,1.377,0,.69,0
+125,1502,"Bovine, sheep and goat fats",Agriculture,774,-.097999997,0,-.454,0
+126,1503,"Lard oil, tallow oil etc.",Agriculture,775,.043000001,0,-.193,0
+127,1504,Fish oils,Agriculture,776,-.44600001,0,-1.163,0
+128,1505,Wool grease,Agriculture,777,.52200001,0,.64300001,0
+129,1506,Other animal fats and oils,Agriculture,778,.419,0,.98100001,0
+130,1507,Soybean oil,Agriculture,779,-.93699998,0,-1.2309999,0
+131,1508,Peanut oil,Agriculture,780,-.89499998,0,-1.951,0
+132,1509,Olive oil,Agriculture,781,-.23899999,0,-.62300003,0
+133,1510,"Olive oil, blended",Agriculture,782,-.73199999,0,.0070000002,0
+134,1511,Palm oil,Agriculture,783,-3.013,0,-2.9100001,0
+135,1512,Sunflower seed oil,Agriculture,784,-.98100001,1,-.704,1
+136,1513,Coconut & palm kernel oil,Agriculture,785,-2.618,0,-2.388,0
+137,1514,"Rapeseed, colza or mustard oil,",Agriculture,786,.85399997,0,.41499999,0
+138,1515,Other vegetable fats and oils,Agriculture,787,-1.27,0,-1.478,0
+139,1516,"Vegetable fats, hydrogenated",Agriculture,788,-1.0700001,0,-.95700002,0
+140,1517,Margarine,Agriculture,789,-.81800002,0,-.69800001,0
+141,1518,"Animal or vegetable fats and oils, processed",Agriculture,790,.222,0,-.14399999,0
+142,1519,Stearic acid,Agriculture,791,-.44299999,0,-1.2029999,0
+143,1520,Glycerol,Agriculture,792,-.75199997,0,.033,0
+144,1521,Vegetable waxes and beeswax,Agriculture,793,-1.655,0,-1.83,0
+145,1522,Degras and wax residues,Agriculture,794,-1.075,0,-.36399999,0
+146,1601,Sausages,Agriculture,795,.361,0,.352,0
+147,1602,Other prepared or preserved meat,Agriculture,796,.109,0,-.0089999996,0
+148,1603,Extracts and juices of meat or fish,Agriculture,797,.2,0,.033,0
+149,1604,Prepared or preserved fish,Agriculture,798,-1.443,0,-1.227,0
+150,1605,Prepared aquatic invertibrates,Agriculture,799,-1.131,0,-1.107,0
+151,1701,Sugarcane & sucrose,Agriculture,800,-2.0020001,0,-1.503,0
+152,1702,Other sugars,Agriculture,801,-.022,0,.046,0
+153,1703,Molasses,Agriculture,802,-1.429,0,-1.402,0
+154,1704,Confectionery sugar,Agriculture,803,-.65499997,0,-.458,0
+155,1801,Cocoa beans,Agriculture,804,-4.3699999,0,-4.8470001,0
+156,1802,Cocoa residues,Agriculture,805,-3.823,0,-3.7479999,0
+157,1803,Cocoa paste,Agriculture,806,-1.215,0,-1.321,0
+158,1804,Cocoa butter,Agriculture,807,-1.6849999,0,-1.852,0
+159,1805,Cocoa powder,Agriculture,808,-.829,0,-.73799998,0
+160,1806,Chocolates,Agriculture,809,-.071999997,0,-.20900001,0
+161,1901,Malt extract,Agriculture,810,-.419,0,-.34099999,0
+162,1902,Pasta,Agriculture,811,-.76899999,0,-.77899998,0
+163,1903,Tapioca,Agriculture,812,-1.233,0,-1.585,0
+164,1904,Cereal foods,Agriculture,813,-.32100001,0,-.433,0
+165,1905,Bakery products,Agriculture,814,-.52100003,0,-.48800001,0
+166,2001,Pickled fruits and vegetables,Agriculture,815,-.727,1,-.75700003,1
+167,2002,"Tomatoes, prepared or preserved",Agriculture,816,-1.2079999,1,-.80500001,0
+168,2003,"Mushrooms, prepared or preserved",Agriculture,817,.15099999,0,.76899999,0
+169,2004,"Other vegetables, frozen",Agriculture,818,.213,0,.086000003,0
+170,2005,"Other vegetables, prepared or preserved",Agriculture,819,-.80199999,0,-.75400001,1
+171,2006,"Vegetables, fruits and nuts, preserved by sugar",Agriculture,820,-.285,0,-.33399999,0
+172,2007,"Jams, jellies and marmalades",Agriculture,821,-.52100003,1,-.588,0
+173,2008,"Fruits and nuts, otherwise prepared",Agriculture,822,-1.137,0,-1.141,1
+174,2009,Fruit juices,Agriculture,823,-.80299997,1,-1.039,1
+175,2101,Coffee extracts,Agriculture,824,-.55000001,0,-.55199999,0
+176,2102,Yeasts,Agriculture,825,-.37900001,0,-.27700001,0
+177,2103,Sauces and seasonings,Agriculture,826,-.17299999,0,-.42699999,0
+178,2104,Soups and broths,Agriculture,827,-.71600002,0,-.54699999,0
+179,2105,Ice cream,Agriculture,828,.068999998,0,.125,0
+180,2106,Food preparations n.e.c.,Agriculture,829,-.156,0,-.112,0
+181,2201,Waters,Agriculture,830,-.47400001,0,-.417,0
+182,2202,"Waters, flavored or sweetened",Agriculture,831,-.52399999,0,-.82200003,1
+183,2203,Beer,Agriculture,832,-.60900003,0,-.62599999,0
+184,2204,Wine,Agriculture,833,-.106,0,-.146,0
+185,2205,"Wine, flavored",Agriculture,834,-.47499999,0,.029999999,0
+186,2206,Other fermented beverages,Agriculture,835,-.271,0,.097999997,0
+187,2207,Ethyl alcohol > 80%,Agriculture,836,-1.404,0,-1.215,0
+188,2208,Spirits < 80% alcohol,Agriculture,837,-.463,0,-.46399999,0
+189,2209,Vinegars,Agriculture,838,.089000002,0,.018999999,0
+190,2301,"Flours of fish, for animal feed",Agriculture,839,-1.656,0,-1.346,0
+191,2302,Cereal residues,Agriculture,840,-2.536,0,-2.3610001,0
+192,2303,Starch residues,Agriculture,841,.40700001,0,.0040000002,0
+193,2304,Solid soybean residues,Agriculture,842,-.68000001,0,-1.549,0
+194,2305,Solid peanut residues,Agriculture,843,-1.059,0,-2.3670001,0
+195,2306,Solid vegetable oil and fat residues,Agriculture,844,-1.461,1,-.98500001,0
+196,2307,Wine lees,Agriculture,845,.0060000001,1,.259,0
+197,2308,Vegetable materials for animal feeding,Agriculture,846,-.65100002,0,-.73799998,0
+198,2309,Animal feed,Agriculture,847,-.037999999,0,-.44600001,0
+199,2401,Unmanufactured tobacco,Agriculture,848,-2.405,1,-1.869,0
+200,2402,Cigars and cigarettes,Agriculture,849,-1.2309999,0,-1.113,1
+201,2403,Other manufactured tobacco,Agriculture,850,-.87900001,0,-.60399997,1
+202,2501,Salt,Minerals,851,-1.105,0,-1.1,0
+203,2502,Unroasted iron pyrites,Minerals,852,-.37799999,0,-.85500002,0
+204,2503,"Sulphur, crude",Minerals,853,.294,1,-.98299998,1
+205,2504,Natural graphite,Minerals,854,.20900001,0,-.74900001,0
+206,2505,Natural sands,Minerals,855,-.083999999,0,-1.002,0
+207,2506,Quartz,Minerals,856,-.92500001,0,-1.8890001,0
+208,2507,Kaolin,Minerals,857,.30899999,0,-.23899999,1
+209,2508,Clays,Minerals,858,-.26100001,0,-.38600001,0
+210,2509,Chalk,Minerals,859,-.40400001,0,-.382,1
+211,2510,Natural calcium phosphates,Minerals,860,-.99299997,0,-1.675,1
+212,2511,Natural barium sulfate,Minerals,861,-1.173,0,-1.3150001,0
+213,2512,Siliceous fossil meals and earths,Minerals,862,-.067000002,0,-.236,0
+214,2513,Natural abrasives,Minerals,863,-1.1160001,0,-.60600001,0
+215,2514,Slate,Minerals,864,-.66799998,0,.161,0
+216,2515,Marble,Minerals,865,-1.265,0,-1.721,0
+217,2516,Granite,Minerals,866,-.926,0,-1.544,0
+218,2517,Gravel,Minerals,867,-.105,0,-.35100001,1
+219,2518,Dolomite,Minerals,868,-.134,0,-.089000002,0
+220,2519,Natural magnesia,Minerals,869,.87400001,0,-.17200001,0
+221,2520,Gypsum,Minerals,870,-.898,0,-1.187,1
+222,2521,Limstone,Minerals,871,-.205,0,-.373,0
+223,2522,Quicklime,Minerals,872,-.33500001,0,-.99400002,1
+224,2523,Cements,Minerals,873,-1.16,1,-1.533,1
+225,2524,Asbestos,Minerals,874,-.74599999,0,-.46599999,0
+226,2525,Mica,Minerals,875,.17,0,-1.733,0
+227,2526,Natural steatite,Minerals,876,.30399999,0,.396,0
+228,2527,Natural cryolite,Minerals,877,-.55500001,0,-1.575,0
+229,2528,Natural borates,Minerals,878,-.75300002,0,-1.3,0
+230,2529,Feldspar,Minerals,879,-.41999999,0,-1.3839999,0
+231,2530,Mineral substances n.e.c.,Minerals,880,-.93000001,0,-1.53,0
+232,2601,Iron ores and concentrates,Minerals,881,-1.425,0,-2.7060001,1
+233,2602,Manganese > 47% by weight,Minerals,882,-1.983,0,-3.2249999,0
+234,2603,Copper ore,Minerals,883,-2.826,0,-2.579,0
+235,2604,Nickel ore,Minerals,884,-.93599999,0,-1.937,0
+236,2605,Cobalt ore,Minerals,885,-3.533,0,-3.2079999,0
+237,2606,Aluminum ore,Minerals,886,-1.855,0,-2.95,0
+238,2607,Lead ore,Minerals,887,-1.092,0,-1.835,1
+239,2608,Zinc ore,Minerals,888,-1.223,0,-2.2149999,0
+240,2609,Tin ore,Minerals,889,-3.8169999,0,-4.4429998,0
+241,2610,Chromium ore,Minerals,890,-1.465,0,-3.2739999,0
+242,2611,Tungsten ore,Minerals,891,-2.7690001,0,-3.148,0
+243,2612,Uranium ore,Minerals,892,-.53399998,1,-3.474,1
+244,2613,Molybdenum ore,Minerals,893,-.61699998,0,-.96499997,0
+245,2614,Titanium ore,Minerals,894,-.244,0,-2.0420001,0
+246,2615,Zirconium ore,Minerals,895,-2.0409999,0,-3.4879999,0
+247,2616,Precious metal ores,Minerals,896,-2.0209999,0,-2.253,0
+248,2617,Other ores,Minerals,897,-2.043,0,-3.1400001,0
+249,2618,Granulated iron or steel slag,Minerals,898,.67699999,0,.61900002,0
+250,2619,Iron or steel slag,Minerals,899,.139,0,-.40799999,0
+251,2620,"Slag, ash and residues containing metals",Minerals,900,-.574,1,-.72399998,0
+252,2621,Other slag and ash,Minerals,901,.84500003,0,.54299998,0
+253,2701,Coal,Minerals,902,-.89600003,0,-2.1919999,0
+254,2702,Lignite,Minerals,903,.43000001,0,-1.5549999,0
+255,2703,Peat,Minerals,904,.91600001,0,.65399998,0
+256,2704,Coke,Minerals,905,.20299999,0,-.73900002,0
+257,2705,Non-petroleum gases,Minerals,906,.15000001,0,1.119,0
+258,2706,"Tar distilled from coal, lignite etc.",Minerals,907,.79500002,0,.45699999,0
+259,2707,Oils etc. from high temperature coal tar,Minerals,908,-.31200001,0,-.046999998,1
+260,2708,Pitch and pitch coke,Minerals,909,.51599997,0,1.024,0
+261,2709,"Petroleum oils, crude",Minerals,910,-2.8310001,0,-3.596,0
+262,2710,"Petroleum oils, refined",Minerals,911,-1.515,0,-1.411,0
+263,2711,Petroleum gases,Minerals,912,-1.6160001,1,-2.322,1
+264,2712,Petroleum jelly,Minerals,913,-.34599999,1,-.50999999,1
+265,2713,Petroleum coke,Minerals,914,-.25099999,1,-.72500002,0
+266,2714,"Bitumen and asphalt, natural",Minerals,915,-.62599999,0,-.69400001,0
+267,2715,Bituminous mixtures,Minerals,916,.027000001,0,-.63800001,0
+268,2716,Electrical energy,Minerals,917,-.52499998,0,-.903,1
+269,2801,Iodine,Chemicals,918,-.329,1,-.89600003,0
+270,2802,"Sulfur, sublimed or precipitated",Chemicals,919,-.12800001,0,-.94400001,0
+271,2803,Carbon,Chemicals,920,.49900001,0,.117,0
+272,2804,Silicon & rare gases,Chemicals,921,-.033,1,-.16500001,0
+273,2805,Rare-earth metals,Chemicals,922,.17299999,1,-.61500001,0
+274,2806,Hydrochloric acid,Chemicals,923,.068000004,0,.237,0
+275,2807,"Sulfiric acid, oleum",Chemicals,924,-.148,0,-.133,0
+276,2808,Sulfonitric acids,Chemicals,925,.62099999,1,.55800003,1
+277,2809,Phosphoric acid etc.,Chemicals,926,.21799999,0,.122,0
+278,2810,Oxides of boron; boric acids,Chemicals,927,-.40099999,0,-.64999998,0
+279,2811,Other inorganic acids,Chemicals,928,-.011,0,-.164,0
+280,2812,Halides of nonmetals,Chemicals,929,1.627,0,1.581,0
+281,2813,Sulfides of nonmetals,Chemicals,930,.71600002,0,.986,0
+282,2814,Ammonia,Chemicals,931,-.25799999,0,-.98500001,0
+283,2815,Sodium hydroxide,Chemicals,932,-.191,0,-.25600001,0
+284,2816,Hydroxides or peroxides of magnesium,Chemicals,933,1.5549999,0,1.057,0
+285,2817,Zinc oxide or peroxide,Chemicals,934,.33700001,0,-.112,0
+286,2818,Aluminum oxide,Chemicals,935,-.075000003,0,.139,0
+287,2819,Chromium oxides and hydroxides,Chemicals,936,.62,0,.47400001,0
+288,2820,Manganese oxides,Chemicals,937,.514,0,-.308,0
+289,2821,Iron oxides and hydroxides,Chemicals,938,.76999998,1,.18099999,1
+290,2822,Cobalt oxides and hydroxides,Chemicals,939,.52100003,0,-1.599,0
+291,2823,Titanium oxides,Chemicals,940,.676,0,.51899999,0
+292,2824,Lead oxides,Chemicals,941,-.72399998,0,-.42699999,1
+293,2825,"Metal base oxides, n.e.c.",Chemicals,942,.182,1,-.29699999,0
+294,2826,Flourides,Chemicals,943,.51599997,0,.92199999,0
+295,2827,"Chlorides, bromides, iodides etc.",Chemicals,944,.48899999,0,-.373,0
+296,2828,Hyopchlorites,Chemicals,945,-.75999999,0,-.405,0
+297,2829,Sodium chlorate,Chemicals,946,.54699999,1,-.163,1
+298,2830,Sulfides; polysulfides,Chemicals,947,-.077,0,-.55299997,1
+299,2831,Dithionites and sulfoxylates,Chemicals,948,.43000001,0,.31799999,0
+300,2832,Sulfites,Chemicals,949,-.17399999,0,-.62699997,0
+301,2833,Sulfates,Chemicals,950,-.15700001,1,-.211,1
+302,2834,"Nitrites, nitrates",Chemicals,951,.38600001,0,.078000002,0
+303,2835,Phosphates,Chemicals,952,.28299999,0,.16,0
+304,2836,Carbonates,Chemicals,953,-.243,0,-.704,1
+305,2837,Cyanides,Chemicals,954,.912,0,-.78500003,0
+306,2838,"Fulminates, cyanates and thiocyanates",Chemicals,955,1.347,0,1.433,0
+307,2839,Silicates,Chemicals,956,.352,0,-.145,0
+308,2840,Borates,Chemicals,957,.64499998,0,-.32699999,0
+309,2841,Salts of oxometallic acids,Chemicals,958,.35699999,1,.66500002,0
+310,2842,Other salts of acids,Chemicals,959,.67900002,0,1.133,0
+311,2843,Compounds of precious metals,Chemicals,960,.86699998,0,1.2410001,0
+312,2844,Uranium,Chemicals,961,.40000001,1,.021,1
+313,2845,Non-radioactive isotopes,Chemicals,962,1.332,0,.96499997,0
+314,2846,Compounds of rare-earth metals,Chemicals,963,1.403,0,.31299999,0
+315,2847,Hydrogen peroxide,Chemicals,964,1.101,0,.168,1
+316,2848,Phosphides,Chemicals,965,.84399998,0,1.449,0
+317,2849,Carbides,Chemicals,966,.96499997,0,.579,0
+318,2850,"Hydrides, nitrides, azides, silicides and borides",Chemicals,967,1.8890001,0,1.6619999,0
+319,2851,"Inorganic compounds, liquid or compressed air",Chemicals,968,.78799999,0,1.413,0
+320,2901,Acyclic hydrocarbons,Chemicals,969,.77100003,0,.20999999,0
+321,2902,Cyclic hydrocarbons,Chemicals,970,.824,0,.56599998,0
+322,2903,Halogenated derivatives of hydrocarbons,Chemicals,971,.98299998,0,.81699997,0
+323,2904,"Sulfonated, nitrated derivatives of hydrocarbons",Chemicals,972,.39199999,0,.29100001,0
+324,2905,Acyclic alcohols,Chemicals,973,.324,0,-.54699999,0
+325,2906,Cyclic alcohols,Chemicals,974,.93400002,0,.49599999,0
+326,2907,"Phenols, phenol-alcohols",Chemicals,975,1.581,0,1.11,0
+327,2908,Derivatives of phenols,Chemicals,976,1.228,0,1.587,0
+328,2909,Ethers,Chemicals,977,.87699997,0,.38999999,0
+329,2910,Epoxides,Chemicals,978,1.423,0,1.563,0
+330,2911,Acetals and hemiacetals,Chemicals,979,1.286,0,1.516,0
+331,2912,Aldehydes,Chemicals,980,1,0,.99400002,0
+332,2913,Derivatives of aldehydes,Chemicals,981,1.983,0,1.346,0
+333,2914,Ketones and quinones,Chemicals,982,1.171,0,1.286,0
+334,2915,Saturated acyclic monocarboxylic acids,Chemicals,983,.95200002,0,.71499997,0
+335,2916,Unsaturated acyclic monocarboxylic acids,Chemicals,984,1.232,0,.92699999,0
+336,2917,Polycarboxylic acids,Chemicals,985,.88,0,.92699999,0
+337,2918,Carboxylic acids with additional oxygen function,Chemicals,986,1.0650001,0,.71399999,0
+338,2919,Phosporic esters,Chemicals,987,1.225,0,1.793,0
+339,2920,Esters of other inorganic acids of nonmetals,Chemicals,988,1.102,0,1.186,0
+340,2921,Amine-function compounds,Chemicals,989,1.661,0,1.3430001,0
+341,2922,Oxygen-function amino-compounds,Chemicals,990,.80400002,0,.90100002,0
+342,2923,Quaternary ammonium salts and hydroxides,Chemicals,991,1.095,0,.33000001,0
+343,2924,Carboxyamide-function compounds,Chemicals,992,1.061,0,1.237,0
+344,2925,Carboxyimide-function compounds,Chemicals,993,1.5140001,0,1.0700001,0
+345,2926,Nitrile-function compounds,Chemicals,994,1.522,0,1.5,0
+346,2927,"Diazo-, azo-, or azoxy-compounds",Chemicals,995,.778,0,1.224,0
+347,2928,Organix derivatives of hydrazine,Chemicals,996,1.316,0,1.336,0
+348,2929,Isocyanates,Chemicals,997,.70700002,0,1.034,0
+349,2930,Organo-sulfur compounds,Chemicals,998,1.447,0,.63999999,1
+350,2931,Other organo-inorganic compounds,Chemicals,999,1.362,0,1.187,0
+351,2932,Heterocyclic compounds with oxygen hetero-atom(s) only,Chemicals,1000,1.126,0,1.173,0
+352,2933,Heterocyclic compounds with nitrogen hetero-atom(s) only,Chemicals,1001,1.6059999,0,1.5089999,0
+353,2934,Nucleic acids and their salts,Chemicals,1002,1.899,0,1.794,0
+354,2935,Sulfonamides,Chemicals,1003,1.643,0,1.569,0
+355,2936,Vitamins,Chemicals,1004,.77200001,0,.71700001,0
+356,2937,Hormones,Chemicals,1005,1.58,0,1.487,0
+357,2938,Glycosides,Chemicals,1006,.76099998,0,.29800001,1
+358,2939,Vegetable alkaloids,Chemicals,1007,-.115,0,.221,0
+359,2940,"Other sugars, chemically pure",Chemicals,1008,1.659,0,1.095,0
+360,2941,Antibiotics,Chemicals,1009,.88599998,0,1.325,0
+361,2942,Other organic compounds,Chemicals,1010,-.028000001,0,.51200002,0
+362,3001,Heparin for therapeutic use,Chemicals,1011,1.092,0,.69400001,0
+363,3002,Serums and vaccines,Chemicals,1012,.64399999,0,1.209,0
+364,3003,"Medicaments, not packaged",Chemicals,1013,.26300001,0,.847,0
+365,3004,"Medicaments, packaged",Chemicals,1014,.57700002,0,.43399999,0
+366,3005,"Wadding, gauze and bandages",Chemicals,1015,.41800001,0,.713,1
+367,3006,Pharmaceutical goods,Chemicals,1016,.829,0,.67799997,0
+368,3101,Animal or vegetable fertilizers,Chemicals,1017,-.81,0,-.62800002,0
+369,3102,Nitrogenous fertilizers,Chemicals,1018,-.78600001,1,-1.449,1
+370,3103,Phosphatic fertilizers,Chemicals,1019,-.51599997,0,-.85000002,1
+371,3104,Potassic fertilizers,Chemicals,1020,.25799999,0,-1.035,1
+372,3105,Mixed fertilizers,Chemicals,1021,-.51800001,1,-.98100001,1
+373,3201,Vegetable tanning extracts,Chemicals,1022,-.91100001,0,-.91500002,0
+374,3202,Synthetic tanning substances,Chemicals,1023,-.125,0,-.098999999,0
+375,3203,Coloring matter of animal or vegetable origin,Chemicals,1024,-.43099999,0,.018999999,0
+376,3204,Synthetic organic coloring matter,Chemicals,1025,.64099997,0,.391,0
+377,3205,Color lakes,Chemicals,1026,-.0060000001,0,-.018999999,0
+378,3206,Other coloring matter,Chemicals,1027,.95200002,0,.60299999,0
+379,3207,Prepared pigments,Chemicals,1028,.71399999,0,.46700001,0
+380,3208,"Paints and varnishes, nonaqueous",Chemicals,1029,.197,0,.11,0
+381,3209,"Paints and varnishes, aqueous",Chemicals,1030,-.026000001,0,-.146,0
+382,3210,Other paints and varnishes,Chemicals,1031,-.27599999,0,-.0020000001,0
+383,3211,Prepared driers,Chemicals,1032,.186,0,.171,0
+384,3212,"Pigments, nonaqueous",Chemicals,1033,.67000002,0,.67199999,0
+385,3213,Artists' colors,Chemicals,1034,.84200001,0,.315,0
+386,3214,Glaziers' putty,Chemicals,1035,.73500001,0,.27000001,1
+387,3215,Ink,Chemicals,1036,.85399997,0,.472,0
+388,3301,Essential oils,Chemicals,1037,-1.216,0,-1.044,0
+389,3302,Mixtures of odoriferous subtances,Chemicals,1038,.22,0,-.119,0
+390,3303,Perfumes,Chemicals,1039,-.40799999,0,.075999998,0
+391,3304,Make-up preparations,Chemicals,1040,-.133,0,.106,0
+392,3305,Hair products,Chemicals,1041,-.035,0,.156,0
+393,3306,Dental hygiene products,Chemicals,1042,-.39300001,0,.25400001,0
+394,3307,Toiletries,Chemicals,1043,.175,0,.117,0
+395,3401,Soap,Chemicals,1044,-1.428,0,-1.08,0
+396,3402,Cleaning products,Chemicals,1045,-.154,0,-.25400001,0
+397,3403,Lubricants,Chemicals,1046,.935,0,.76300001,0
+398,3404,Artificial and prepared waxes,Chemicals,1047,.574,0,.68400002,1
+399,3405,Polishes and creams,Chemicals,1048,-.024,0,.44,0
+400,3406,Candles,Chemicals,1049,-.289,0,.45199999,0
+401,3407,Modeling pastes,Chemicals,1050,.76200002,0,.92400002,0
+402,3501,Casein,Chemicals,1051,.90799999,0,.361,0
+403,3502,Albumins,Chemicals,1052,1.169,0,.366,0
+404,3503,Gelatin,Chemicals,1053,.55599999,0,-.417,1
+405,3504,Peptones,Chemicals,1054,1.248,0,.91500002,0
+406,3505,Dextrins and other modified starches,Chemicals,1055,.59200001,0,.25,0
+407,3506,Glues and adhesives,Chemicals,1056,.39199999,0,.43799999,0
+408,3507,Enzymes,Chemicals,1057,.50700003,0,.63,0
+409,3601,Propellant powders,Chemicals,1058,1.0420001,0,.736,0
+410,3602,"Prepared explosives, except gunpowder",Chemicals,1059,-.773,0,-1.23,0
+411,3603,Detonators,Chemicals,1060,-.41499999,0,-.63700002,0
+412,3604,Fireworks,Chemicals,1061,.20299999,0,.48699999,0
+413,3605,Matches,Chemicals,1062,-1.284,0,-1.308,1
+414,3606,Ferrocerium and other pyrophoric alloys,Chemicals,1063,.94400001,0,.40000001,0
+415,3701,Photographic plates,Chemicals,1064,1.289,0,1.237,0
+416,3702,Photographic film in rolls,Chemicals,1065,.96899998,0,1.39,0
+417,3703,Photographic paper,Chemicals,1066,.801,0,1.211,0
+418,3704,"Photographic film, not developed",Chemicals,1067,-.082999997,1,.912,0
+419,3705,"Photographic film, developed",Chemicals,1068,1.471,0,2.256,0
+420,3706,Motion-picture film,Chemicals,1069,.46900001,0,.014,0
+421,3707,Chemical preparations for photographic uses,Chemicals,1070,1.14,0,1.575,0
+422,3801,Artificial graphite,Chemicals,1071,1.002,0,.81800002,0
+423,3802,Activated carbon,Chemicals,1072,-.221,0,-.25,0
+424,3803,Tall oil,Chemicals,1073,1.143,0,.78799999,0
+425,3804,Residual lyes,Chemicals,1074,1.125,0,.57499999,0
+426,3805,Turpentines,Chemicals,1075,.24699999,0,-.066,0
+427,3806,Rosin and resin acids,Chemicals,1076,.72600001,0,.161,0
+428,3807,Wood tar and oils,Chemicals,1077,1.536,0,.82999998,0
+429,3808,"Insecticides, rodenticides, fungicides, etc.",Chemicals,1078,-.28299999,0,-.34299999,0
+430,3809,Finishing agents,Chemicals,1079,.64099997,0,.39399999,0
+431,3810,Pickling preparations for metal surfaces,Chemicals,1080,1.002,0,1.149,0
+432,3811,Anti-knock,Chemicals,1081,.68699998,0,.60699999,0
+433,3812,Stabilizers for rubber or plastic,Chemicals,1082,.88999999,0,.69199997,0
+434,3813,Preparations for fire extinguishers,Chemicals,1083,1.086,0,.66100001,0
+435,3814,Organic composite solvents and thinners,Chemicals,1084,-.07,0,.108,0
+436,3815,Catalytic preparations,Chemicals,1085,.77600002,0,.90600002,0
+437,3816,Refractory cements,Chemicals,1086,.727,0,.52499998,0
+438,3817,Mixed alkylbenzenes,Chemicals,1087,.53600001,0,.199,0
+439,3818,Chemical elements for electronics,Chemicals,1088,1.471,0,1.821,0
+440,3819,Hydraulic fluids,Chemicals,1089,.456,0,.47099999,0
+441,3820,Antifreezing preparation,Chemicals,1090,.77100003,0,.27200001,1
+442,3821,Prepared culture media for micro-organisms,Chemicals,1091,1.381,0,1.136,0
+443,3822,Diagnostic or laboratory reagents,Chemicals,1092,1.146,0,1.166,0
+444,3823,Industrial monocarboxylic fatty acids,Chemicals,1093,.68599999,0,.273,0
+445,3901,Polymers of ethylene,Chemicals,1094,.27500001,1,.19499999,1
+446,3902,Polymers of propylene,Chemicals,1095,.22,0,.214,0
+447,3903,Polymers of styrene,Chemicals,1096,.954,0,.61900002,0
+448,3904,Polymers of vinyl chloride,Chemicals,1097,.389,0,.28,0
+449,3905,Polymers of vinyl acetate,Chemicals,1098,.40799999,0,.58499998,0
+450,3906,Acrylic polymers,Chemicals,1099,1.136,0,.56599998,0
+451,3907,Polyacetals,Chemicals,1100,.52899998,0,-.28299999,0
+452,3908,Polyamides,Chemicals,1101,1.494,0,1.283,0
+453,3909,Amino-resins,Chemicals,1102,.81999999,0,.92799997,0
+454,3910,Silicones in primary forms,Chemicals,1103,1.67,0,1.179,0
+455,3911,Petroleum resins,Chemicals,1104,1.056,0,1.105,0
+456,3912,Cellulose n.e.c.,Chemicals,1105,.93300003,1,.597,1
+457,3913,Natural polymers,Chemicals,1106,1.064,0,.61199999,0
+458,3914,Ion-exchangers based on polymers,Chemicals,1107,1.691,0,1.493,0
+459,3915,Plastic waste,Chemicals,1108,-.67400002,1,-1.089,0
+460,3916,Monofilament,Chemicals,1109,.74400002,0,.68099999,1
+461,3917,Plastic tubes and fittings,Chemicals,1110,-.13500001,0,-.16,0
+462,3918,Plastic floor coverings,Chemicals,1111,.68199998,0,.79500002,0
+463,3919,Self-adhesive plastic sheets,Chemicals,1112,.63700002,0,.76099998,0
+464,3920,"Other plates of plastics, noncellular and not reinforced",Chemicals,1113,.43099999,0,-.088,0
+465,3921,"Other plastic plates, sheets etc.",Chemicals,1114,.42500001,0,.42899999,1
+466,3922,"Baths, sinks etc.",Chemicals,1115,.331,0,.44499999,1
+467,3923,Packing lids,Chemicals,1116,-.73699999,0,-.43200001,0
+468,3924,Plastic household articles,Chemicals,1117,-.63,0,-.56800002,0
+469,3925,Plastic builders' ware,Chemicals,1118,.134,0,.127,1
+470,3926,Other articles of plastic,Chemicals,1119,.40200001,0,.42699999,0
+471,4001,Natural rubber,Chemicals,1120,-4.1680002,0,-3.47,0
+472,4002,Synthetic rubber,Chemicals,1121,.56900001,0,.35499999,0
+473,4003,Reclaimed rubber,Chemicals,1122,-.21699999,0,.233,0
+474,4004,Scrap of rubber,Chemicals,1123,.081,0,-.245,1
+475,4005,Compounded rubber,Chemicals,1124,.98199999,0,1.028,0
+476,4006,Unvulcanized rubber rods,Chemicals,1125,.64600003,0,.66399997,0
+477,4007,Vulcanized rubber thread and cord,Chemicals,1126,.018999999,0,.70300001,0
+478,4008,Vulcanized rubber plates,Chemicals,1127,.64700001,0,.73000002,1
+479,4009,Vulcanized rubber tubes,Chemicals,1128,1.049,0,.56400001,0
+480,4010,Conveyor belts of vulcanized rubber,Chemicals,1129,.75999999,0,.829,0
+481,4011,New pneumatic tires of rubber,Chemicals,1130,.18799999,0,.287,0
+482,4012,Used pneumatic tires of rubber,Chemicals,1131,-.373,0,.175,0
+483,4013,Rubber inner tubes,Chemicals,1132,-.57499999,0,.071999997,0
+484,4014,Rubber hygenic or pharmeceutical items,Chemicals,1133,.108,0,.41999999,0
+485,4015,Vulcanized rubber articles of apparel,Chemicals,1134,-.72799999,0,-.252,0
+486,4016,Other articles of vulcanized rubber,Chemicals,1135,.61299998,0,.65799999,0
+487,4017,Hard rubber,Chemicals,1136,-.028000001,0,.458,0
+488,4101,Raw hides of bovines or equines,Agriculture,1137,-1.3380001,0,-1.39,0
+489,4102,Raw skins of sheep or lambs,Agriculture,1138,-1.7920001,0,-1.688,0
+490,4103,Other raw hides and skins,Agriculture,1139,-2.168,0,-2.5139999,0
+491,4104,Tanned hides of bovines or equines,Agriculture,1140,-1.17,0,-1.251,1
+492,4105,Tanned sheepskins,Agriculture,1141,-2.0320001,0,-2.1960001,0
+493,4106,Tanned skins of other animals,Agriculture,1142,-2.434,0,-2.1670001,0
+494,4107,Bovine leather further prepared,Agriculture,1143,-1.27,0,-1.36,0
+495,4108,Chamois leather,Agriculture,1144,-.243,0,.107,0
+496,4109,Patent leather,Agriculture,1145,-.787,0,.057999998,0
+497,4110,Waste of leather,Agriculture,1146,.41299999,0,-.296,0
+498,4111,Composition leather,Agriculture,1147,-.498,0,.26300001,0
+499,4201,Saddlery and harnesses,Agriculture,1148,.19499999,0,.050000001,0
+500,4202,Trunks or cases,Agriculture,1149,-.63499999,0,-.127,0
+501,4203,Leather apparel,Agriculture,1150,-.398,0,-.255,0
+502,4204,Articles of leather for technical uses,Agriculture,1151,.56999999,0,-.075999998,0
+503,4205,Other articles of leather,Agriculture,1152,-.059999999,0,-.126,0
+504,4206,Articles of gut,Agriculture,1153,-.018999999,0,-.67500001,0
+505,4301,Other raw furskins,Agriculture,1154,.294,0,.403,0
+506,4302,Other tanned furskins,Agriculture,1155,-.055,0,.127,0
+507,4303,Furskin apparel,Agriculture,1156,-.146,0,.11,0
+508,4304,Artificial fur,Agriculture,1157,.34299999,0,.13500001,1
+509,4401,Fuel wood,Agriculture,1158,-.47099999,0,.086999997,0
+510,4402,Wood charcoal,Agriculture,1159,-1.545,0,-1.757,0
+511,4403,Wood in the rough,Agriculture,1160,-2.128,0,-1.976,0
+512,4404,Strips and other pieces of wood,Agriculture,1161,-.93000001,0,-.31400001,0
+513,4405,Wood wool or flour,Agriculture,1162,-.31600001,0,.74299997,0
+514,4406,Wooden railway ties,Agriculture,1163,-1.2410001,0,-.39199999,0
+515,4407,Wood sawn lengthwise,Agriculture,1164,-2.017,0,-1.572,0
+516,4408,Sheets for veneering for plywood,Agriculture,1165,-1.655,0,-1.425,0
+517,4409,Wood shaped along its edges,Agriculture,1166,-1.577,0,-.88800001,0
+518,4410,Particle board and similar board,Agriculture,1167,.40000001,0,.192,1
+519,4411,Fiberboard of wood,Agriculture,1168,.082000002,0,-.249,0
+520,4412,Plywood,Agriculture,1169,-1.48,0,-1.043,0
+521,4413,Densified wood,Agriculture,1170,-1.25,0,-.013,0
+522,4414,Wooden frames,Agriculture,1171,-.29800001,0,.37900001,0
+523,4415,Packing boxes,Agriculture,1172,-.064999998,0,-.029999999,0
+524,4416,"Casks, barrels, etc. of wood",Agriculture,1173,.479,0,.47799999,0
+525,4417,Wooden tools,Agriculture,1174,-.79699999,0,-.39500001,1
+526,4418,Wood carpentry for construction,Agriculture,1175,-.51999998,0,-.317,0
+527,4419,Wooden kitchenware,Agriculture,1176,-.65600002,0,-.167,0
+528,4420,"Wood marquetry, ornaments, etc.",Agriculture,1177,-1.817,0,-.66799998,0
+529,4421,Other articles of wood,Agriculture,1178,-.73000002,0,-.33199999,0
+530,4501,"Natural cork, raw",Agriculture,1179,-.745,0,-.29899999,0
+531,4502,"Natural cork, debacked",Agriculture,1180,-.106,0,.61900002,0
+532,4503,Articles of natural cork,Agriculture,1181,-.38999999,0,-.093999997,0
+533,4504,Agglomerated cork,Agriculture,1182,.58700001,0,.226,0
+534,4601,Products of plaiting materials,Agriculture,1183,-1.591,0,-1.24,0
+535,4602,Basketwork,Agriculture,1184,-1.943,0,-.98699999,0
+536,4701,Mechanical woodpulp,Agriculture,1185,.76899999,0,1.017,0
+537,4702,"Chemical woodpulp, dissolving grade",Agriculture,1186,1.342,0,.44800001,0
+538,4703,"Chemical woodpulp, soda or sulfate",Agriculture,1187,.76499999,0,.36199999,0
+539,4704,"Chemical woodpulp, sulfite",Agriculture,1188,1.228,0,.91000003,0
+540,4705,Semichemical woodpulp,Agriculture,1189,1.022,0,.40900001,0
+541,4706,Pulps of recovered paper fibers,Agriculture,1190,.072999999,1,.21699999,1
+542,4707,Paper waste,Agriculture,1191,-.169,0,-.48100001,0
+543,4801,Newsprint,Agriculture,1192,1.063,0,.81099999,0
+544,4802,Paper used for graphic purposes,Agriculture,1193,.86199999,0,.64700001,0
+545,4803,Tissue,Agriculture,1194,-.127,0,-.49399999,1
+546,4804,Uncoated kraft paper and paperboard,Agriculture,1195,.412,0,.014,0
+547,4805,Other uncoated paper and paperboard,Agriculture,1196,.47299999,0,.02,0
+548,4806,Transparent paper,Agriculture,1197,1.21,0,.91500002,0
+549,4807,Uncoated composite paper,Agriculture,1198,.354,0,.653,0
+550,4808,Corrugated paper and paperboard,Agriculture,1199,.0040000002,0,.125,0
+551,4809,Carbon paper,Agriculture,1200,.60000002,0,.182,0
+552,4810,"Paper and paperboard, coated with kaolin",Agriculture,1201,1.063,0,.73799998,0
+553,4811,"Cellulose wadding, coated",Agriculture,1202,.875,0,.64499998,0
+554,4812,Filter blocks of paper pulp,Agriculture,1203,.87400001,0,.96799999,0
+555,4813,Cigarette paper,Agriculture,1204,.079999998,0,.23999999,0
+556,4814,Wallpaper,Agriculture,1205,1.084,0,.63499999,1
+557,4815,Floor coverings of paper,Agriculture,1206,.542,0,.74400002,0
+558,4816,Other carbon paper,Agriculture,1207,.509,0,-.071000002,0
+559,4817,Letterstock,Agriculture,1208,.26800001,0,.301,0
+560,4818,Toilet paper,Agriculture,1209,.059,0,-.41999999,0
+561,4819,Cardboard packing containers,Agriculture,1210,-.56800002,0,-.53399998,0
+562,4820,Notebooks,Agriculture,1211,-.67900002,0,-.47600001,0
+563,4821,Paper labels,Agriculture,1212,.075000003,0,-.25999999,0
+564,4822,"Bobbins, spools, cops of paper",Agriculture,1213,.52600002,0,.28,1
+565,4823,Other paper cut to size,Agriculture,1214,.51499999,0,.25400001,0
+566,4901,"Books, brochures etc.",Agriculture,1215,.064999998,0,.059,0
+567,4902,"Newspapers, journals and periodicals",Agriculture,1216,.667,0,.801,0
+568,4903,Children's books,Agriculture,1217,.35100001,0,.546,0
+569,4904,"Music, printed or in manuscript",Agriculture,1218,1.428,0,1.557,0
+570,4905,Maps,Agriculture,1219,.26699999,0,.33399999,0
+571,4906,"Architectural, engineering, etc. drawings",Agriculture,1220,.71100003,1,.95300001,0
+572,4907,Unused stamps,Agriculture,1221,-1.631,0,-1.506,0
+573,4908,Transfers (decalcomanias),Agriculture,1222,1.084,0,.62400001,0
+574,4909,Printed or illustrated postcards,Agriculture,1223,.28400001,0,.80000001,0
+575,4910,Calendars,Agriculture,1224,.186,0,.44,0
+576,4911,Other printed matter,Agriculture,1225,.34099999,0,.336,0
+577,5001,Silkworm cocoons,Textiles,1226,-.58099997,1,-.71899998,0
+578,5002,Raw silk,Textiles,1227,-1.909,1,.50199997,1
+579,5003,Silk waste,Textiles,1228,-1.174,1,-.52200001,1
+580,5004,Silk yarn,Textiles,1229,-.91900003,1,.74900001,0
+581,5005,Yarn from silk waste,Textiles,1230,.43399999,1,1.668,0
+582,5006,"Silk yarn, for retail sale",Textiles,1231,.787,0,.14399999,0
+583,5007,Woven silk fabrics,Textiles,1232,.59500003,0,.2,1
+584,5101,Wool,Textiles,1233,-.89700001,1,-1.291,0
+585,5102,Animal hair,Textiles,1234,-.61299998,0,-1.816,1
+586,5103,Wool or animal hair waste,Textiles,1235,-.29300001,0,-.29699999,0
+587,5104,Garnetted stock of wool or animal hair,Textiles,1236,.88499999,0,.40000001,0
+588,5105,"Wool, combed",Textiles,1237,-.42899999,0,-.88099998,0
+589,5106,"Yarn of carded wool, not for retail sale",Textiles,1238,.17200001,0,.56099999,0
+590,5107,"Yarn of combed wool, not for retail sale",Textiles,1239,.264,0,.736,0
+591,5108,"Yarn of animal hair, not for retail sale",Textiles,1240,-.62400001,0,-.82099998,0
+592,5109,"Yarn of wool or animal hair, for retail sale",Textiles,1241,-.31799999,0,.081,0
+593,5110,Yarn of coarse animal hair or of horsehair,Textiles,1242,-.021,0,.98299998,0
+594,5111,Woven fabrics of carded wool,Textiles,1243,.75700003,0,.69199997,0
+595,5112,Woven fabrics of combed wool,Textiles,1244,.454,0,.69099998,0
+596,5113,Woven fabrics of coarse animal hair,Textiles,1245,1.0190001,0,1.362,0
+597,5201,Raw cotton,Textiles,1246,-3.3469999,1,-3.415,0
+598,5202,Cotton waste,Textiles,1247,-1.9069999,1,-1.877,1
+599,5203,"Cotton, carded or combed",Textiles,1248,-2.46,1,-1.148,1
+600,5204,Cotton sewing thread,Textiles,1249,-1.358,0,-.63300002,0
+601,5205,Cotton yarn of > 85%,Textiles,1250,-1.8,1,-1.823,1
+602,5206,Cotton yarn of < 85%,Textiles,1251,-.80400002,1,-.63099998,1
+603,5207,Cotton yarn for retail sale,Textiles,1252,-1.288,0,.081,0
+604,5208,Woven fabrics of cotton of > 85% weighing < 200 g/m2,Textiles,1253,-1.153,1,-.99800003,1
+605,5209,Woven fabrics of cotton of < 85% weighing > 200 g/m2,Textiles,1254,-1.232,1,-1.401,1
+606,5210,Woven fabrics of cotton of < 85% weighing < 200 g/m2,Textiles,1255,-.54400003,0,-.46200001,0
+607,5211,Woven fabrics of cotton of < 85% weighing > 200 g/m2,Textiles,1256,-.234,0,-.53100002,0
+608,5212,Other woven cotton fabrics,Textiles,1257,-1.0930001,0,-.45699999,0
+609,5301,"Flax, raw or processed",Textiles,1258,.421,0,-.184,0
+610,5302,Hemp fiber,Textiles,1259,.13500001,0,.071000002,0
+611,5303,Textile bast fibers,Textiles,1260,-2.8010001,0,-2.079,0
+612,5304,Sisal and agave fibers,Textiles,1261,-2.5120001,0,-1.762,0
+613,5305,Vegetable textile fibers,Textiles,1262,-1.988,0,-1.77,0
+614,5306,Flax yarn,Textiles,1263,.71700001,0,.161,1
+615,5307,Yarn of textile bast fibers,Textiles,1264,-1.192,0,-.699,0
+616,5308,Yarn of other vegetable textile fibers,Textiles,1265,-1.056,0,-.66900003,1
+617,5309,Woven fabrics of flax,Textiles,1266,.66500002,0,.67000002,0
+618,5310,Woven fabrics of jute or of other textile bast fibers,Textiles,1267,-1.829,0,-1.196,0
+619,5311,Woven fabrics of vegetable textile fibers,Textiles,1268,-.34,0,-.050000001,0
+620,5401,Synthetic sowing thread,Textiles,1269,-.035,0,-.14,0
+621,5402,Synthetic filament yarn,Textiles,1270,.52999997,0,.28400001,0
+622,5403,Artificial filament yarn,Textiles,1271,.91600001,0,.72600001,1
+623,5404,"Synthetic monofilament >67 dtex, thickness < 1mm",Textiles,1272,.76999998,0,.36300001,0
+624,5405,"Artificial monofilament >67dtex t<1mm, strip, straws t<5mm",Textiles,1273,.87099999,0,.241,0
+625,5406,Synthetic filament yarn for retail sale,Textiles,1274,-.044,0,.285,0
+626,5407,Woven fabrics of synthetic filament yarn,Textiles,1275,.011,0,-.19599999,0
+627,5408,Woven fabrics of artificial filament yarn,Textiles,1276,.056000002,0,.46799999,0
+628,5501,Synthetic filament tow,Textiles,1277,.667,0,.071000002,0
+629,5502,Artificial filament tow,Textiles,1278,1.0549999,0,.44999999,0
+630,5503,Synthetic staple fibers,Textiles,1279,.097999997,0,-.384,1
+631,5504,"Artificial staple fibers, not processed for spinning",Textiles,1280,1.2460001,0,.833,1
+632,5505,Waste of man-made fibers,Textiles,1281,.119,0,-.199,0
+633,5506,"Synthetic staple fibers, processed",Textiles,1282,-.18000001,0,-.26100001,0
+634,5507,"Artificial staple fibers, processed",Textiles,1283,1.075,0,.59500003,0
+635,5508,Synthetic staple fibers sewing thread,Textiles,1284,-.44999999,0,-.47299999,0
+636,5509,"Yarn of synthetic staple fibers, not for retail sale",Textiles,1285,-.51099998,0,-.35600001,1
+637,5510,"Yarn of artificial staple fibers, not for retail sale",Textiles,1286,-.030999999,0,.38999999,0
+638,5511,"Yarn of synthetic staple fibers, for retail sale",Textiles,1287,-.57200003,0,-.046,0
+639,5512,Woven fabrics of > 85% synthetic staple fibers,Textiles,1288,-.54799998,0,.115,0
+640,5513,Woven fabrics of < 85% synthetic staple fibers weighing < 170 g/m2,Textiles,1289,-1.007,0,-.71600002,0
+641,5514,Woven fabrics of < 85% synthetic staple fibers weighing > 170 g/m2,Textiles,1290,-.53399998,0,-.18000001,0
+642,5515,Other woven fabrics of synthetic staple fibers,Textiles,1291,-.48899999,0,.043000001,0
+643,5516,Woven fabrics of artificial staple fibers,Textiles,1292,-.090999998,0,.20900001,0
+644,5601,Wadding of textile materials,Textiles,1293,-.486,1,-.333,1
+645,5602,Felt,Textiles,1294,.56400001,0,.63,1
+646,5603,Nonwoven textiles,Textiles,1295,.89999998,1,.551,0
+647,5604,Rubber textiles,Textiles,1296,-.21799999,0,.66799998,0
+648,5605,Metallised yarn,Textiles,1297,.74000001,0,.77399999,0
+649,5606,Gimp yarn,Textiles,1298,.55299997,0,.96200001,0
+650,5607,Twine and ropes of baste fibers,Textiles,1299,-.75999999,0,-.62,0
+651,5608,Nets,Textiles,1300,-.88599998,0,-.34299999,0
+652,5609,"Articles of yarn, rope etc not elsewhere clasified",Textiles,1301,-.47400001,0,.15899999,0
+653,5701,"Carpets, knotted",Textiles,1302,-1.255,0,-.222,0
+654,5702,Woven carpets and rugs,Textiles,1303,-.17200001,0,-.244,1
+655,5703,"Carpets, tufted",Textiles,1304,.53799999,0,.21699999,1
+656,5704,Carpets of felt,Textiles,1305,.88700002,0,.40700001,1
+657,5705,Other carpets,Textiles,1306,-.42899999,0,-.035,0
+658,5801,Woven pile fabrics,Textiles,1307,.52899998,0,.84799999,0
+659,5802,Terry cloth,Textiles,1308,-.5,0,-.33399999,1
+660,5803,Gauze,Textiles,1309,.13,0,.56300002,1
+661,5804,Lace and net fabrics,Textiles,1310,-.75400001,0,-.428,0
+662,5805,Hand-woven tapestries,Textiles,1311,-.99299997,0,-.15700001,0
+663,5806,Narrow woven fabrics,Textiles,1312,.027000001,0,.134,0
+664,5807,Labels and badges of textiles,Textiles,1313,-.32699999,0,-.085000001,0
+665,5808,Braids in piece,Textiles,1314,-.34599999,0,-.133,0
+666,5809,Woven fabric incorporating metal threads,Textiles,1315,-.20299999,0,.146,0
+667,5810,Embroidery in the piece,Textiles,1316,-.068999998,0,-.421,0
+668,5811,Quilted textile products,Textiles,1317,.40599999,0,.26499999,0
+669,5901,Stiffened textiles,Textiles,1318,.234,0,-.52999997,0
+670,5902,Tire cord fabric,Textiles,1319,.67199999,0,1.011,0
+671,5903,Textile fabrics impregnated with plastics,Textiles,1320,.542,0,.76800001,0
+672,5904,Linoleum,Textiles,1321,1.053,0,.75800002,1
+673,5905,Textile wall coverings,Textiles,1322,.58099997,0,1.0190001,0
+674,5906,Rubberized textile fabrics,Textiles,1323,.935,0,.94199997,0
+675,5907,"Other textile fabrics impregnated, coated or covered",Textiles,1324,.56800002,0,1.0470001,0
+676,5908,Textile wicks,Textiles,1325,-.15000001,0,-.045000002,0
+677,5909,Textile hosepiping and similar tubing,Textiles,1326,.815,0,.85699999,0
+678,5910,"Transmission belts or belting, of textile material",Textiles,1327,.93000001,0,1.181,0
+679,5911,Textile articles for technical use,Textiles,1328,.75999999,0,.96499997,0
+680,6001,"Pile fabrics, knit",Textiles,1329,-.017000001,0,.102,1
+681,6002,Other knitted fabrics,Textiles,1330,-.255,1,-.472,1
+682,6101,"Men's overcoats, knit",Textiles,1331,-1.49,0,-.78399998,1
+683,6102,"Women's overcoats, knit",Textiles,1332,-1.637,0,-.84799999,1
+684,6103,"Men's suits, knit",Textiles,1333,-1.717,0,-.97899997,1
+685,6104,"Women's suits, knit",Textiles,1334,-1.604,1,-.85699999,1
+686,6105,"Men's shirts, knit",Textiles,1335,-1.8839999,1,-1.143,1
+687,6106,"Women's shirts, knit",Textiles,1336,-1.603,0,-1.132,1
+688,6107,"Men's undergarments, knit",Textiles,1337,-1.132,0,-.79100001,1
+689,6108,"Women's undergarments, knit",Textiles,1338,-1.091,0,-.85399997,1
+690,6109,"T-shirts, knit",Textiles,1339,-1.619,1,-.96399999,1
+691,6110,"Sweaters, pullovers, sweatshirts etc., knit",Textiles,1340,-1.579,0,-.96700001,1
+692,6111,"Babies' garments, knit",Textiles,1341,-1.443,0,-.93699998,1
+693,6112,"Activewear, knit",Textiles,1342,-.977,0,-.53500003,1
+694,6113,Garments knit with impregnated fibers,Textiles,1343,-1.161,0,-.52399999,0
+695,6114,"Other garments, knit",Textiles,1344,-1.447,0,-.79699999,0
+696,6115,"Socks, stockings, etc., knit",Textiles,1345,-.55500001,0,-.43000001,1
+697,6116,"Gloves, knit",Textiles,1346,-.52100003,1,-.27599999,1
+698,6117,"Other clothing accesories, knit",Textiles,1347,-.69700003,0,-.708,0
+699,6201,"Men's overcoats, not knit",Textiles,1348,-1.155,0,-.58700001,0
+700,6202,"Womens overcoats, not knit",Textiles,1349,-1.072,0,-.417,0
+701,6203,Men's suits and pants,Textiles,1350,-1.501,0,-1.024,1
+702,6204,Women's suits and pants,Textiles,1351,-1.226,0,-.76499999,0
+703,6205,Men's shirts,Textiles,1352,-1.696,0,-.98799998,0
+704,6206,Women's shirts,Textiles,1353,-1.295,0,-.69599998,0
+705,6207,Men's undergarments,Textiles,1354,-1.669,0,-.70300001,1
+706,6208,Women's undergarments,Textiles,1355,-1.559,0,-.75,1
+707,6209,Babies' garments,Textiles,1356,-1.4299999,0,-.68099999,1
+708,6210,Garments made of textile felts and nonwoven fabric,Textiles,1357,-1.181,0,-.61199999,0
+709,6211,Activewear,Textiles,1358,-1.3839999,0,-.77499998,0
+710,6212,Brassieres,Textiles,1359,-.912,0,-.66600001,0
+711,6213,Handkerchiefs,Textiles,1360,-.95999998,0,-.25400001,1
+712,6214,"Shawls, scarves, etc.",Textiles,1361,-1.0420001,0,-.53799999,0
+713,6215,"Ties, bow ties and cravats",Textiles,1362,-.34799999,0,-.057,0
+714,6216,Gloves,Textiles,1363,-.67900002,1,-.30399999,0
+715,6217,Other clothing accesories,Textiles,1364,-.28999999,0,-.47299999,0
+716,6301,Blankets,Textiles,1365,-1.11,0,-.78600001,0
+717,6302,House linen,Textiles,1366,-.98000002,0,-.61299998,1
+718,6303,Curtains,Textiles,1367,-.47999999,0,.163,0
+719,6304,Other furnishing articles,Textiles,1368,-.93699998,0,-.48899999,0
+720,6305,Bags for packing goods,Textiles,1369,-1.8,0,-1.625,1
+721,6306,"Tents, tarpaulins, etc.",Textiles,1370,-.68300003,0,-.34099999,0
+722,6307,Other made up articles,Textiles,1371,-.21799999,0,-.28200001,1
+723,6308,Needlecraft sets of woven fabric and yarn,Textiles,1372,-.398,0,.412,0
+724,6309,Used clothes and textiles,Textiles,1373,-1.086,0,-.29499999,0
+725,6310,Used or new rags textile scraps,Textiles,1374,-.78500003,1,-.69099998,1
+726,6401,Waterproof footwear,Textiles,1375,-.59600002,0,-.56599998,1
+727,6402,Other footwear of rubber or plastics,Textiles,1376,-1.084,0,-.63999999,0
+728,6403,Leather footwear,Textiles,1377,-.796,0,-.191,0
+729,6404,Textile footwear,Textiles,1378,-.97299999,0,-.114,0
+730,6405,Other footwear,Textiles,1379,-1.285,0,-.74699998,1
+731,6406,Parts of footwear,Textiles,1380,-.34099999,0,-.22499999,0
+732,6501,Hat forms,Textiles,1381,-.44800001,0,-.89999998,0
+733,6502,Hat shapes,Textiles,1382,-.87900001,0,-1.102,0
+734,6503,Felt hats,Textiles,1383,.037999999,0,-.49599999,0
+735,6504,Hats,Textiles,1384,-1.1210001,0,-.55299997,0
+736,6505,"Hats, knit",Textiles,1385,-.82099998,0,-.53299999,0
+737,6506,Other headgear,Textiles,1386,.097000003,0,.34,0
+738,6507,Headbands,Textiles,1387,-.104,0,.292,0
+739,6601,Umbrellas,Textiles,1388,-.093000002,0,.184,0
+740,6602,Walking sticks,Textiles,1389,.60900003,0,.79699999,0
+741,6603,Parts of umbrellas or walking sticks,Textiles,1390,.169,0,.72600001,0
+742,6701,Feathers or down,Textiles,1391,.104,0,-.57999998,0
+743,6702,Artificial flowers,Textiles,1392,-.161,0,.514,0
+744,6703,Human animal hair prepared for use in wigs,Textiles,1393,-.95099998,0,-2.211,0
+745,6704,Wigs,Textiles,1394,-1.3940001,0,-2.1240001,0
+746,6801,"Flagstones, of natural stone",Stone,1395,-.125,0,-.34900001,1
+747,6802,Worked building stone,Stone,1396,-.58999997,0,-.91399997,1
+748,6803,Worked slate,Stone,1397,.51499999,0,.63200003,0
+749,6804,Grindstones,Stone,1398,.75599998,0,.89399999,0
+750,6805,Natural or artificial abrasive powder,Stone,1399,1.1059999,0,.935,0
+751,6806,Mineral wools and insulating materials,Stone,1400,1.313,0,.86000001,1
+752,6807,Asphalt,Stone,1401,.68000001,0,.022,0
+753,6808,Panels of vegetable fibers,Stone,1402,.57200003,0,.47999999,0
+754,6809,Plaster articles,Stone,1403,.46200001,0,-.32300001,1
+755,6810,"Articles of cement, of concrete or of artificial stone",Stone,1404,.21600001,0,.197,1
+756,6811,Asbestos-cement or cellulose fiber-cement,Stone,1405,-.23899999,0,-.24699999,1
+757,6812,Asbestos fibres,Stone,1406,-.037999999,0,-.22,0
+758,6813,Friction material and articles thereof,Stone,1407,-.054000001,0,.233,0
+759,6814,Mica articles,Stone,1408,1.024,0,.59299999,0
+760,6815,Articles of stone or of other mineral substances,Stone,1409,.72100002,0,.523,0
+761,6901,"Bricks, blocks, and other ceramic goods",Stone,1410,-.40700001,0,-.40200001,0
+762,6902,"Bricks, tiles and similar refractory ceramic constructional goods",Stone,1411,.71799999,0,.62599999,0
+763,6903,Other refractory ceramic goods,Stone,1412,1.0779999,0,1.09,0
+764,6904,Ceramic building bricks,Stone,1413,-.118,1,-.505,1
+765,6905,Architectural ceramic ornaments,Stone,1414,-.098999999,0,.14300001,0
+766,6906,Ceramic pipes,Stone,1415,.89899999,0,.58499998,0
+767,6907,Unglazed ceramic flags and pavers,Stone,1416,-.148,0,-.91900003,1
+768,6908,Glazed ceramic flags and pavers,Stone,1417,-.43000001,0,-1.2819999,1
+769,6909,Ceramic wares for technical ware,Stone,1418,1.052,0,1.498,0
+770,6910,"Ceramic sinks, washbasins, and similar sanitary fixtures",Stone,1419,-.32100001,0,-.176,0
+771,6911,Porcelain or china household articles,Stone,1420,-.1,0,.242,0
+772,6912,Ceramic household articles,Stone,1421,-.15700001,0,.132,1
+773,6913,Ornamental ceramic articles,Stone,1422,-.597,0,.032000002,0
+774,6914,Other ceramic articles,Stone,1423,-.164,0,.26100001,0
+775,7001,Cullet and other scraps of glass,Stone,1424,-.25099999,0,-.62599999,0
+776,7002,Glass balls,Stone,1425,1.249,0,1.409,0
+777,7003,"Glass, cast or rolled",Stone,1426,-.057999998,0,.37400001,0
+778,7004,Drawn and blown glass,Stone,1427,.23999999,0,.27700001,0
+779,7005,Float glass,Stone,1428,.551,0,-.347,1
+780,7006,Worked glass,Stone,1429,1.279,0,1.0089999,0
+781,7007,Safety glass,Stone,1430,.90799999,0,.495,0
+782,7008,Multiple-walled insulating glass,Stone,1431,1.193,0,.55299997,0
+783,7009,Glass mirrors,Stone,1432,.903,0,.65499997,0
+784,7010,Glass containers for conveyance,Stone,1433,-.537,1,-.484,0
+785,7011,Glass envelopes,Stone,1434,.87400001,0,.331,0
+786,7012,Glass inners for vacuum flasks,Stone,1435,.093999997,0,.74000001,0
+787,7013,Glassware for interior decorative use,Stone,1436,.498,0,.46599999,0
+788,7014,Signaling glassware,Stone,1437,1.461,0,1.177,0
+789,7015,Clock or watch glasses and similar glasses,Stone,1438,.52200001,0,.55400002,0
+790,7016,Glass paving blocks or other molded products,Stone,1439,.46200001,0,.43599999,1
+791,7017,"Laboratory, hygienic or pharmaceutical glassware",Stone,1440,.67900002,0,1.091,0
+792,7018,Glass beads,Stone,1441,.59100002,0,.42899999,0
+793,7019,Glass fibers,Stone,1442,.79900002,0,.50700003,0
+794,7020,Other articles of glass,Stone,1443,1.018,0,.704,0
+795,7101,Pearls,Stone,1444,-.75,0,-.20999999,0
+796,7102,Diamonds,Stone,1445,-1.752,0,-2.1559999,0
+797,7103,Precious stones,Stone,1446,-2.096,0,-2.128,0
+798,7104,Synthetic precious stones,Stone,1447,-.186,0,-.059,0
+799,7105,Diamond dust,Stone,1448,.15899999,0,.82499999,0
+800,7106,Silver,Stone,1449,-.22400001,1,-.66900003,1
+801,7107,Silver clad metals,Stone,1450,1.391,0,.94199997,0
+802,7108,Gold,Stone,1451,-2.3499999,1,-2.615,1
+803,7109,Gold clad metals,Stone,1452,.75099999,0,.76499999,0
+804,7110,Platinum,Stone,1453,1.257,1,.19,0
+805,7111,Platinum clad metals,Stone,1454,.32800001,0,1.546,0
+806,7112,Scrap of precious metal,Stone,1455,-.67900002,1,-.75,0
+807,7113,Jewelry of precious metal,Stone,1456,-.42300001,0,-.035999998,0
+808,7114,Goldsmith and silversmith wares,Stone,1457,-.26499999,0,.824,0
+809,7115,Other articles of precious metals,Stone,1458,.38299999,0,.72399998,0
+810,7116,Articles of precious stones,Stone,1459,-.98699999,0,-.228,0
+811,7117,Imitation jewelry,Stone,1460,-.191,0,.197,0
+812,7118,Coin,Stone,1461,.22,0,.491,0
+813,7201,Pig iron,Metals,1462,.237,0,-.48100001,0
+814,7202,Ferroalloys,Metals,1463,-.1,0,-.88999999,0
+815,7203,Ferrous products from the reduction of iron ore,Metals,1464,-.108,0,-1.977,1
+816,7204,Ferrous waste and scrap,Metals,1465,-1.607,0,-1.299,0
+817,7205,Powders of iron or steel,Metals,1466,.76700002,0,.47299999,0
+818,7206,Iron and nonalloy steel,Metals,1467,-.63800001,1,-.66299999,0
+819,7207,Semifinished products of iron or nonalloy steel,Metals,1468,-.123,0,-.78299999,0
+820,7208,"Flat-rolled iron, width > 600mm, hot-rolled, not clad",Metals,1469,.50400001,0,.375,0
+821,7209,"Flat-rolled iron, width > 600mm, cold-rolled, not clad",Metals,1470,.105,0,.26199999,0
+822,7210,"Flat rolled iron, width > 600mm, clad",Metals,1471,-.086000003,0,-.018999999,1
+823,7211,"Flat-rolled iron, width < 600mm, not clad",Metals,1472,.912,0,.62599999,1
+824,7212,"Flat-rolled iron, width < 600mm, clad",Metals,1473,.537,0,.66900003,1
+825,7213,Hot rolled bars of iron,Metals,1474,.197,0,-.35800001,0
+826,7214,"Other bars of iron, not further worked than forged",Metals,1475,-.56599998,1,-1.069,0
+827,7215,Other bars and rods of iron or nonalloy steel,Metals,1476,.13,0,.02,0
+828,7216,Angles of iron or nonalloy steel,Metals,1477,-.29899999,1,-.465,0
+829,7217,Wire of iron or nonalloy steel,Metals,1478,-.33899999,0,-.11,0
+830,7218,Stainless steel in ingots,Metals,1479,1.2539999,0,.602,0
+831,7219,Flat-rolled products of stainless steel of a width > 600 mm,Metals,1480,1.381,0,1.347,0
+832,7220,Flat-rolled products of stainless steel of a width < 600 mm,Metals,1481,1.255,0,1.505,0
+833,7221,"Bars of stainless steel, hot-rolled",Metals,1482,1.288,0,1.725,0
+834,7222,Other bars and rods of stainless steel,Metals,1483,.92500001,0,.97299999,0
+835,7223,Wire of stainless steel,Metals,1484,1.0140001,0,1.217,0
+836,7224,Other alloy steel in primary form,Metals,1485,1.177,0,.70499998,0
+837,7225,"Flat-rolled products of other alloy steel, width > 600 mm",Metals,1486,1.441,0,1.3660001,0
+838,7226,"Flat-rolled products of other alloy steel, width < 600 mm",Metals,1487,1.489,0,1.33,0
+839,7227,Bars of other alloy steel,Metals,1488,1.135,0,.58200002,0
+840,7228,Other bars and rods of other alloy steel,Metals,1489,.63099998,0,.25600001,0
+841,7229,Wire of other alloy steel,Metals,1490,.82800001,0,.66900003,0
+842,7301,Sheet piling of iron or steel,Metals,1491,.249,0,.33399999,1
+843,7302,Railway construction material of iron or steel,Metals,1492,.44100001,0,1.053,0
+844,7303,Tubes of cast iron,Metals,1493,-.206,0,.19499999,0
+845,7304,"Tubes, seamless, of iron or steel",Metals,1494,.345,0,.12800001,0
+846,7305,"Other tubes and pipes, diameter > 406.4 mm, of iron or steel",Metals,1495,.40700001,0,-.0080000004,0
+847,7306,"Other tubes, pipes and hollow profiles of iron or steel",Metals,1496,-.125,0,-.51899999,0
+848,7307,Tube or pipe fittings of iron or steel,Metals,1497,.54699999,0,.565,0
+849,7308,"Structures and their parts, of iron or steel",Metals,1498,.098999999,0,.131,0
+850,7309,"Tanks etc. > 300 liters, iron or steel",Metals,1499,-.133,0,-.021,0
+851,7310,"Tanks etc. < 300 liters, iron or steel",Metals,1500,-.176,0,.003,0
+852,7311,Containers for compressed or liquified gas,Metals,1501,-.54000002,0,-.38499999,0
+853,7312,"Wire of iron or steel, not insulated",Metals,1502,.49700001,0,.38699999,0
+854,7313,Barbed wire of iron or steel,Metals,1503,-.89499998,0,-1.0829999,0
+855,7314,Cloth of iron or steel wire,Metals,1504,-.048,0,-.119,0
+856,7315,Chain of iron or steel,Metals,1505,.60799998,0,.50300002,0
+857,7316,Anchors of iron or steel,Metals,1506,.085000001,0,-.28,0
+858,7317,Nails and similar articles of iron or steel,Metals,1507,-.48199999,0,-.498,0
+859,7318,Screws and similar articles of iron or steel,Metals,1508,.92400002,0,.91299999,0
+860,7319,Articles for sewing of iron or steel,Metals,1509,.829,0,.75700003,0
+861,7320,Springs of iron or steel,Metals,1510,.80199999,0,.87199998,0
+862,7321,Stoves and similar non-electric appliances of iron or steel,Metals,1511,.23899999,0,.109,0
+863,7322,Radiators for central heating of iron or steel,Metals,1512,1.175,0,.75199997,1
+864,7323,Household articles of iron or steel,Metals,1513,-.18700001,0,.111,0
+865,7324,Sanitary ware and parts of iron or steel,Metals,1514,.41600001,0,.67699999,0
+866,7325,Other cast articles of iron or steel,Metals,1515,.477,0,.33199999,0
+867,7326,Other articles of iron or steel,Metals,1516,.34599999,0,.389,0
+868,7401,Copper mattes,Metals,1517,-2.0339999,0,-1.419,0
+869,7402,Unrefined copper,Metals,1518,-1.42,0,-2.0550001,1
+870,7403,Refined copper and copper alloys,Metals,1519,-1.865,1,-2.289,1
+871,7404,Copper waste and scrap,Metals,1520,-1.267,0,-1.7460001,0
+872,7405,Master alloys of copper,Metals,1521,.34599999,0,.0020000001,0
+873,7406,Copper powders and flakes,Metals,1522,.74699998,0,-1.5549999,0
+874,7407,"Copper bars, rods and profiles",Metals,1523,.391,0,.147,1
+875,7408,Copper wire,Metals,1524,-.028000001,1,-.205,1
+876,7409,"Copper plates, sheets and strip > 0.15 mm",Metals,1525,-.115,0,.461,1
+877,7410,Copper foil < 0.15 mm thick,Metals,1526,1.393,0,-1.122,0
+878,7411,Copper tubes and pipes,Metals,1527,1.063,0,.69300002,1
+879,7412,Copper tube or pipe fittings,Metals,1528,1.177,0,.82599998,1
+880,7413,"Copper wire, uninsulated",Metals,1529,.093000002,0,.257,1
+881,7414,Endless bands of copper wire for machinery,Metals,1530,1.1339999,0,.82300001,1
+882,7415,Screws and similar articles of copper,Metals,1531,.66900003,0,.77100003,0
+883,7416,Copper springs,Metals,1532,1.288,0,.68699998,1
+884,7417,Copper cooking products,Metals,1533,-.07,0,.68900001,1
+885,7418,Household articles of copper,Metals,1534,.345,0,.54699999,0
+886,7419,Other articles of copper,Metals,1535,.37400001,0,.44299999,1
+887,7501,Nickel mattes,Metals,1536,.081,0,-2.2190001,0
+888,7502,Nickel unwrought,Metals,1537,.49000001,0,-.138,1
+889,7503,Nickel waste and scrap,Metals,1538,.245,0,.213,1
+890,7504,Nickel powders,Metals,1539,1.1160001,0,.93699998,0
+891,7505,"Nickel bars, wire etc.",Metals,1540,1.693,0,1.591,0
+892,7506,Nickel plates,Metals,1541,1.773,0,1.862,0
+893,7507,Nickel tubes and pipes,Metals,1542,1.561,0,1.402,0
+894,7508,Other articles of nickel,Metals,1543,1.226,0,1.225,0
+895,7601,Unwrought aluminum,Metals,1544,-.40599999,0,-1.5650001,0
+896,7602,"Waste or scrap, aluminium",Metals,1545,-.98100001,0,-1.623,0
+897,7603,Aluminum powders,Metals,1546,.76800001,0,-.65799999,0
+898,7604,Aluminum bars,Metals,1547,.152,0,-.090999998,1
+899,7605,Aluminum wire,Metals,1548,-.064000003,0,-.54699999,1
+900,7606,Aluminum plates > 0.2 mm,Metals,1549,.26300001,0,.62,0
+901,7607,Aluminum foil < 0.2 mm,Metals,1550,.602,0,.55699998,0
+902,7608,Aluminum tubes and pipes,Metals,1551,.484,0,.368,0
+903,7609,Aluminum tube or pipe fittings,Metals,1552,.84100002,0,.79799998,0
+904,7610,"Aluminum structures (bridges, towers etc)",Metals,1553,.29499999,0,.38499999,0
+905,7611,"Aluminum containers, >300 liters",Metals,1554,.64200002,0,.34099999,0
+906,7612,"Aluminum containers, <300 liters",Metals,1555,.41299999,0,-.134,0
+907,7613,Aluminum containers for compressed or liquefied gas,Metals,1556,1.057,0,.917,0
+908,7614,"Aluminum wire, not insulated",Metals,1557,-.046999998,1,-.184,0
+909,7615,Household articles of aluminum,Metals,1558,-.57499999,0,-.20999999,0
+910,7616,Other articles of aluminum,Metals,1559,.71100003,0,.59399998,0
+911,7801,Lead refined unwrought,Metals,1560,-.59399998,0,-2.2130001,0
+912,7802,Lead waste or scrap,Metals,1561,-1.3430001,1,-.95099998,0
+913,7803,"Lead bars, rods, profiles and wire",Metals,1562,-.55800003,0,-.204,0
+914,7804,Lead foil <2mm,Metals,1563,.64600003,0,1.0549999,0
+915,7805,"Lead tubes, pipes and fittings",Metals,1564,.191,0,-.156,0
+916,7806,Other articles of lead,Metals,1565,.583,0,-.207,0
+917,7901,Unwrought zinc,Metals,1566,.055,1,-.104,1
+918,7902,Zinc waste and scrap,Metals,1567,-.54799998,0,-1.0319999,0
+919,7903,Zinc powders,Metals,1568,-.81400001,0,-1.478,0
+920,7904,Zinx bars and wire,Metals,1569,.51599997,0,.5,1
+921,7905,Zinc plates and foil,Metals,1570,-.081,0,.55299997,0
+922,7906,"Zinc tubes, pipes and tube or pipe fittings",Metals,1571,.76099998,0,.59600002,1
+923,7907,Other articles of zinc,Metals,1572,.36000001,0,.59200001,1
+924,8001,Unwrought tin,Metals,1573,-1.239,0,-1.2819999,0
+925,8002,Tin waste and scrap,Metals,1574,.699,0,.68199998,0
+926,8003,Tin bars and wire,Metals,1575,.56199998,0,.234,0
+927,8004,"Tin plates, sheets and strips, thickness > 0.2 mm",Metals,1576,.156,0,.69800001,0
+928,8005,"Tin foil, thickness < 0.2 mm",Metals,1577,1.308,0,.68800002,0
+929,8006,Tin pipes or tubes and pipe fittings,Metals,1578,.53600001,0,.85799998,0
+930,8007,Other articles of tin,Metals,1579,-.315,0,.66600001,0
+931,8101,Tungsten (wolfram),Metals,1580,.87,1,1.01,0
+932,8102,Molybdenum,Metals,1581,.65399998,1,1.48,1
+933,8103,Tantalum,Metals,1582,1.303,0,1.451,0
+934,8104,Magnesium,Metals,1583,1.464,0,1.411,0
+935,8105,Cobalt,Metals,1584,-1.067,0,-1.774,0
+936,8106,Bismuth,Metals,1585,.91000003,0,.81599998,0
+937,8107,Cadmium,Metals,1586,.0070000002,1,.43599999,1
+938,8108,Titanium,Metals,1587,.671,1,1.0650001,0
+939,8109,Zirconium,Metals,1588,1.683,0,.88999999,0
+940,8110,Antimony,Metals,1589,-.82700002,0,-1.309,0
+941,8111,Manganese,Metals,1590,.62699997,0,.21600001,0
+942,8112,Other metals,Metals,1591,.47299999,0,.44100001,0
+943,8113,Cermets,Metals,1592,1.325,0,1.891,0
+944,8201,Handtools for gardening,Metals,1593,-.248,0,.31600001,0
+945,8202,Handsaws,Metals,1594,.81099999,0,1.1799999,0
+946,8203,"Pliers, pincers and other metal handtools",Metals,1595,.53500003,0,.574,0
+947,8204,Wrenches,Metals,1596,.60500002,0,.72899997,0
+948,8205,Hand tools n.e.c.,Metals,1597,.27399999,0,.419,0
+949,8206,Retail tool sets,Metals,1598,.27900001,0,.39300001,0
+950,8207,Interchangeable tools for hand tools,Metals,1599,.354,0,.83099997,0
+951,8208,Knives and blades for machines,Metals,1600,.99800003,0,1.0549999,0
+952,8209,"Articles for utensils, of cermet",Metals,1601,1.844,0,1.636,0
+953,8210,"Hand-operated appliances, food preparation, <10kg",Metals,1602,.63,0,.829,0
+954,8211,Knife sets,Metals,1603,.63499999,0,1.0369999,0
+955,8212,Razors,Metals,1604,.493,0,.51599997,0
+956,8213,Scissors,Metals,1605,.92299998,0,.67500001,0
+957,8214,Other cutlery,Metals,1606,.317,0,.56099999,0
+958,8215,Cutlery,Metals,1607,.026000001,0,.495,0
+959,8301,Padlocks and locks,Metals,1608,.68400002,0,.685,0
+960,8302,"Base metal mountings, fittings and similar articles",Metals,1609,.773,0,.79100001,0
+961,8303,Safes,Metals,1610,.458,0,.602,0
+962,8304,"Paper trays and similar office equipment, of base metal",Metals,1611,-.14399999,0,.40099999,0
+963,8305,"Paper clips and similar office articles, of metal",Metals,1612,.396,0,.60600001,0
+964,8306,"Ornaments, statuettes, etc. of metal",Metals,1613,-.53500003,0,.15000001,0
+965,8307,Flexible tubing of base metal,Metals,1614,.86199999,0,.972,0
+966,8308,"Clasps, buckles etc. of metal",Metals,1615,.47099999,0,.62199998,0
+967,8309,"Stoppers, caps and lids of metal",Metals,1616,.22400001,0,-.148,0
+968,8310,Sign plates and similar plates of base metal,Metals,1617,.44400001,0,.47,0
+969,8311,Wire etc. used for welding,Metals,1618,.31099999,0,.35100001,1
+970,8401,Nuclear reactors and related equipment,Machinery,1619,1.58,0,1.192,0
+971,8402,Steam boilers,Machinery,1620,.75400001,0,.78799999,0
+972,8403,Central heating boilers,Machinery,1621,1.273,0,.84299999,0
+973,8404,Auxiliary parts for use with boilers,Machinery,1622,.84299999,0,.87199998,0
+974,8405,Water gas generators,Machinery,1623,.78200001,0,.0020000001,0
+975,8406,Steam turbines,Machinery,1624,.58999997,0,.898,0
+976,8407,Spark-ignition reciprocating internal combustion piston engines,Machinery,1625,.54000002,0,.94800001,1
+977,8408,Compression-ignition internal combustion piston engines,Machinery,1626,1.197,0,.79500002,0
+978,8409,Parts suitable for use with spark-ignition engines,Machinery,1627,.83099997,0,.63999999,0
+979,8410,"Hydraulic turbines, water wheels and regulators",Machinery,1628,.68199998,0,.206,0
+980,8411,Gas turbines,Machinery,1629,.15800001,0,.505,0
+981,8412,Other engines and motors,Machinery,1630,.435,0,.69499999,0
+982,8413,Pumps for liquids,Machinery,1631,.63999999,0,.54100001,0
+983,8414,"Pumps, compressors, fans, etc.",Machinery,1632,.80299997,0,.847,0
+984,8415,Air conditioners,Machinery,1633,.75300002,0,.78500003,0
+985,8416,Furnace burners,Machinery,1634,1.018,0,.76700002,0
+986,8417,Industrial furnaces,Machinery,1635,.85000002,0,.70599997,0
+987,8418,"Refrigerators, freezers",Machinery,1636,.48100001,0,.59399998,1
+988,8419,Equipment for temperature change of materials,Machinery,1637,.98199999,0,.79000002,0
+989,8420,"Calendering or other rolling machines, other than for metals or glass",Machinery,1638,.82300001,0,1.001,0
+990,8421,Centrifuges,Machinery,1639,.80199999,0,.82599998,0
+991,8422,Dish washing machines,Machinery,1640,.79100001,0,.745,0
+992,8423,Weighing machinery,Machinery,1641,.41,0,.52999997,0
+993,8424,Sprays and powder dispersers,Machinery,1642,.66900003,0,.713,0
+994,8425,Pulleys and winches,Machinery,1643,.40900001,0,.41999999,0
+995,8426,Ships' derricks; cranes,Machinery,1644,-.032000002,0,.28200001,0
+996,8427,Fork-lift trucks,Machinery,1645,.88300002,0,1.155,0
+997,8428,Other lifting machinery,Machinery,1646,1.0829999,0,.866,0
+998,8429,"Self-propelled bulldozers, excavators and road rollers",Machinery,1647,-.32300001,0,-.35600001,0
+999,8430,"Other moving, excavating or boring machinery",Machinery,1648,-.46700001,0,-.68699998,0
+1000,8431,Parts for use with hoists and excavation machinery,Machinery,1649,-.19400001,0,.213,0
+1001,8432,Machinery for soil preparation or cultivation,Machinery,1650,.41499999,0,.43900001,0
+1002,8433,Harvesting or agricultural machinery,Machinery,1651,1.08,0,.91799998,0
+1003,8434,Dairy machinery,Machinery,1652,.722,0,.85699999,0
+1004,8435,Machines for wine and juice production,Machinery,1653,.454,0,.773,0
+1005,8436,Other agricultural machinery,Machinery,1654,.81900001,0,.85500002,1
+1006,8437,Machinery for processing grain,Machinery,1655,-.068999998,0,-.167,0
+1007,8438,Machinery for the industrial preparation of food or drink,Machinery,1656,.32699999,0,.382,0
+1008,8439,Machinery for making paper,Machinery,1657,1.325,0,1.323,0
+1009,8440,Bookbinding machinery,Machinery,1658,.91600001,0,.78399998,0
+1010,8441,Other machinery for making paper,Machinery,1659,.866,0,.82800001,0
+1011,8442,Machinery for making printing components,Machinery,1660,1.01,0,.546,0
+1012,8443,Printers and copiers,Machinery,1661,1.169,0,.86400002,0
+1013,8444,"Machines to extrude, cut manmade textile fibres",Machinery,1662,1.049,0,1.633,0
+1014,8445,Machines for preparing textile fibers,Machinery,1663,.294,0,.505,0
+1015,8446,Looms,Machinery,1664,.62300003,0,1.278,0
+1016,8447,Knitting machines,Machinery,1665,-.454,0,.63999999,0
+1017,8448,Auxiliary machinery for use with knitting and textile machines,Machinery,1666,.745,0,.89600003,0
+1018,8449,Machinery to manufacture felt,Machinery,1667,1.122,0,1.4529999,0
+1019,8450,Household- or laundry-type washing machines,Machinery,1668,.90899998,0,.56900001,1
+1020,8451,Machinery for processing fabrics,Machinery,1669,.69999999,0,.76200002,0
+1021,8452,Sewing machines,Machinery,1670,-.59200001,0,.213,0
+1022,8453,Machinery for preparing leather,Machinery,1671,-.014,0,.37400001,0
+1023,8454,Machines used in metallurgy,Machinery,1672,1.152,0,1.15,0
+1024,8455,Metal-rolling mills,Machinery,1673,1.0829999,0,.89099997,0
+1025,8456,Machines for working materials by laser and similar means,Machinery,1674,1.771,0,1.916,0
+1026,8457,Machining centers for working metal,Machinery,1675,1.128,0,1.614,0
+1027,8458,Lathes for removing metal,Machinery,1676,1.307,0,1.209,0
+1028,8459,Machine tools for drilling by removing metal,Machinery,1677,.27000001,0,.89300001,0
+1029,8460,Machines with grinding stones for finishing metal,Machinery,1678,.926,0,1.237,0
+1030,8461,Other machine tools for planing and cutting metals,Machinery,1679,.79500002,0,1.311,0
+1031,8462,Machine tools for molding and forging metals,Machinery,1680,.54799998,0,.79699999,0
+1032,8463,"Other machine tools for working metal, without removal",Machinery,1681,.63200003,0,.72799999,0
+1033,8464,Machine tools for working stone,Machinery,1682,1.0420001,0,.889,0
+1034,8465,Machine tools for working wood,Machinery,1683,.84299999,0,.87400001,0
+1035,8466,Parts and accessories for metal working machines,Machinery,1684,.96399999,0,1.308,0
+1036,8467,"Tools for hand working, pneumatic, hydraulic motors",Machinery,1685,1.12,0,.76499999,0
+1037,8468,Machinery for soldering,Machinery,1686,.49200001,0,.49000001,0
+1038,8469,Word processing machines,Machinery,1687,-.18000001,0,,0
+1039,8470,"Cash registers, calculators, etc.",Machinery,1688,.80800003,0,.71200001,0
+1040,8471,Computers,Machinery,1689,1.0650001,0,1.029,0
+1041,8472,Other office machines,Machinery,1690,1.097,0,.76499999,0
+1042,8473,Parts and accessories for office machines,Machinery,1691,.68599999,0,1.163,0
+1043,8474,Machinery for working minerals,Machinery,1692,-.37099999,0,-.23,0
+1044,8475,Machines for assembling electric lamps,Machinery,1693,1.256,0,1.579,0
+1045,8476,Automatic goods-vending machines,Machinery,1694,.89999998,0,1.212,0
+1046,8477,Machinery for working rubber or plastics,Machinery,1695,.72600001,0,.99199998,0
+1047,8478,Machinery for preparing tobacco,Machinery,1696,-.44499999,0,-.234,0
+1048,8479,Machines n.e.c.,Machinery,1697,.84299999,0,1.021,0
+1049,8480,Molding boxes for metal foundry,Machinery,1698,.67900002,0,.83700001,0
+1050,8481,Appliances for thermostatically controlled valves,Machinery,1699,.98500001,0,.861,0
+1051,8482,Ball or roller bearings,Machinery,1700,1.153,0,1.108,0
+1052,8483,Transmission shafts,Machinery,1701,1.117,0,.96799999,0
+1053,8484,Gaskets and similar joints of metal sheeting,Machinery,1702,.75300002,0,.60299999,0
+1054,8485,"Machinery parts, not containing electrical features, n.e.c.",Machinery,1703,.93400002,0,.96600002,0
+1055,8501,Electric motors and generators,Electronics,1704,.55900002,0,.875,0
+1056,8502,Electric generating sets and rotary converters,Electronics,1705,.052999999,0,-.012,1
+1057,8503,Parts for use with electric generators,Electronics,1706,.75400001,0,.94300002,0
+1058,8504,Electrical transformers,Electronics,1707,.30000001,0,.63700002,0
+1059,8505,Electromagnets,Electronics,1708,.89099997,0,1.337,0
+1060,8506,Primary cells and primary batteries,Electronics,1709,-.245,0,.377,0
+1061,8507,Batteries,Electronics,1710,.245,0,.76599997,0
+1062,8508,Vacuum cleaners,Electronics,1711,1.4910001,0,1.192,0
+1063,8509,Electromechanical domestic appliances,Electronics,1712,.98400003,0,.89200002,0
+1064,8510,Electric shavers and hair clippers,Electronics,1713,1.14,0,1.229,0
+1065,8511,Electrical ignition equipment,Electronics,1714,.65799999,0,.80900002,0
+1066,8512,Electrical lighting equipment used for motor vehicles,Electronics,1715,1.067,0,.84600002,1
+1067,8513,Portable electric lamps,Electronics,1716,.417,0,.47600001,0
+1068,8514,Industrial electric furnaces,Electronics,1717,1.184,0,1.117,1
+1069,8515,Electric soldering machines,Electronics,1718,1.03,0,.64999998,0
+1070,8516,Electric heaters,Electronics,1719,.639,0,.75,0
+1071,8517,Telephones,Electronics,1720,.50300002,0,.73400003,0
+1072,8518,Microphones,Electronics,1721,.71200001,0,.84200001,0
+1073,8519,Sound reproducing apparatus,Electronics,1722,.98000002,0,1.1339999,0
+1074,8520,Magnetic tape recorders,Electronics,1723,.92299998,0,1.0089999,0
+1075,8521,Video recording apparatus,Electronics,1724,1.054,0,.64600003,0
+1076,8522,Parts and accessories for video or sound equipment,Electronics,1725,1.013,0,1.513,0
+1077,8523,Sound storage media,Electronics,1726,1.0599999,0,1.123,0
+1078,8524,"Tapes, cassettes, records and compact disks",Electronics,1727,.81099999,0,1.3279999,0
+1079,8525,"Transmission apparatus for radio, telephone and TV",Electronics,1728,.81800002,0,.71600002,0
+1080,8526,Radar,Electronics,1729,.55699998,0,.76899999,0
+1081,8527,Reception apparatus for radio broadcasting,Electronics,1730,.639,0,.73900002,0
+1082,8528,Monitors and projectors,Electronics,1731,.69599998,0,.49399999,0
+1083,8529,"Parts of radios, telephones, and T.V.s",Electronics,1732,.93099999,0,.86000001,0
+1084,8530,Electric signal and traffic controls,Electronics,1733,1.095,0,1.2640001,0
+1085,8531,Electric sound or visual signaling apparatus,Electronics,1734,.77700001,0,.81999999,0
+1086,8532,Electrical capacitors,Electronics,1735,.96399999,0,1.164,0
+1087,8533,Electrical resistors,Electronics,1736,.861,0,1.108,0
+1088,8534,Electronic printed circuits,Electronics,1737,.87900001,0,1.267,0
+1089,8535,Electrical apparatus for > 1k volts,Electronics,1738,.463,0,.98000002,0
+1090,8536,Electrical apparatus for < 1k volts,Electronics,1739,.43700001,0,.69999999,0
+1091,8537,Electrical boards,Electronics,1740,.83700001,0,.74900001,0
+1092,8538,Parts for electrical apparatus,Electronics,1741,.796,0,.86799997,0
+1093,8539,Electrical filament,Electronics,1742,.583,0,.926,0
+1094,8540,"Thermionic, cold cathode or photocathode tubes",Electronics,1743,1.178,0,1.258,0
+1095,8541,Semiconductor devices,Electronics,1744,.84500003,0,.565,0
+1096,8542,Electronic integrated circuits,Electronics,1745,1.125,0,1.5319999,0
+1097,8543,Electrical machines with individual functions n.e.c.,Electronics,1746,1.096,0,1.03,0
+1098,8544,Insulated electrical wire,Electronics,1747,-.075000003,0,-.26300001,0
+1099,8545,Carbon articles for eletrical purposes,Electronics,1748,.59899998,0,.99900001,0
+1100,8546,Electrical insulators of any material,Electronics,1749,.46599999,0,.82099998,0
+1101,8547,Insulating fittings for electrical machines,Electronics,1750,.93900001,0,.97000003,0
+1102,8548,Waste and scrap of batteries,Electronics,1751,.70599997,0,1.414,0
+1103,8601,Electric trains,Vehicles,1752,1.3890001,0,.93000001,0
+1104,8602,Other rail locomotives,Vehicles,1753,.704,0,-.17900001,0
+1105,8603,Self-propelled railway coaches,Vehicles,1754,2.2179999,0,1.003,0
+1106,8604,Railway service vehicles,Vehicles,1755,.77700001,0,.237,0
+1107,8605,"Railway coaches, not self-propelled",Vehicles,1756,1.568,0,1.159,1
+1108,8606,"Railway cars, not self-propelled",Vehicles,1757,.43000001,1,.30199999,1
+1109,8607,Parts of railway locomotives,Vehicles,1758,.73000002,0,.95899999,0
+1110,8608,Railway track fixtures,Vehicles,1759,1.3380001,0,.69400001,0
+1111,8609,Containers for multimodal transportation,Vehicles,1760,-.91100001,0,-.42500001,0
+1112,8701,Tractors,Vehicles,1761,.47999999,0,.58899999,0
+1113,8702,Buses,Vehicles,1762,-.0060000001,0,.057999998,1
+1114,8703,Cars,Vehicles,1763,.88200003,1,.884,0
+1115,8704,Motor vehicles for transporting goods,Vehicles,1764,-.074000001,0,.055,0
+1116,8705,Special purpose motor vehicles,Vehicles,1765,-.44999999,0,-.264,0
+1117,8706,Vehicle chassis fitted with engines,Vehicles,1766,1.051,0,.889,1
+1118,8707,Vehicle Bodies,Vehicles,1767,.88499999,0,.50400001,1
+1119,8708,Parts of motor vehicles,Vehicles,1768,.89300001,0,.83200002,0
+1120,8709,Work trucks,Vehicles,1769,.071000002,0,.54299998,0
+1121,8710,Tanks and other armored fighting vehicles,Vehicles,1770,.56,0,.76300001,0
+1122,8711,Motorcycles,Vehicles,1771,-.278,0,.227,0
+1123,8712,Bicycles,Vehicles,1772,-.36700001,0,.36500001,0
+1124,8713,Wheelchairs,Vehicles,1773,1.189,0,1.12,0
+1125,8714,Parts of motorcycles or wheelchairs,Vehicles,1774,.333,0,.50599998,0
+1126,8715,Baby carriages,Vehicles,1775,.73900002,0,.84399998,0
+1127,8716,Trailers and semi-trailers,Vehicles,1776,.057999998,0,.333,1
+1128,8801,"Gliders, hang gliders",Vehicles,1777,.435,0,.63800001,0
+1129,8802,Other aircraft and spacecraft,Vehicles,1778,-.264,0,-.079000004,1
+1130,8803,Parts of other aircraft,Vehicles,1779,-.141,0,.056000002,0
+1131,8804,Parachutes,Vehicles,1780,.052000001,0,.74699998,0
+1132,8805,Aircraft launching gear,Vehicles,1781,.78299999,0,.142,0
+1133,8901,Cargo ships and similar vessels,Vehicles,1782,-.064000003,0,-.61199999,0
+1134,8902,Fishing vessels,Vehicles,1783,-.48699999,0,-.227,0
+1135,8903,Pleasure or sport boats,Vehicles,1784,.287,0,.39399999,0
+1136,8904,Tugs and pusher craft,Vehicles,1785,.079000004,0,-1.003,0
+1137,8905,"Special function vessels, n.e.c.",Vehicles,1786,-.39899999,0,-.96399999,0
+1138,8906,Other vessels,Vehicles,1787,.86400002,0,.192,0
+1139,8907,Other floating structures,Vehicles,1788,-.26100001,0,-.479,0
+1140,8908,Floating structures for scrapping,Vehicles,1789,-.57999998,0,-1.013,0
+1141,9001,Optical fibers,Machinery,1790,.87,0,.91600001,0
+1142,9002,Lenses and other optical elements,Machinery,1791,.49900001,0,1.202,0
+1143,9003,"Frames for spectacles, goggles",Machinery,1792,1.131,0,.84500003,0
+1144,9004,Glasses,Machinery,1793,.69199997,0,.583,0
+1145,9005,Binoculars and telescopes,Machinery,1794,1.22,0,.91000003,0
+1146,9006,Photographic cameras,Machinery,1795,.46399999,0,.92199999,0
+1147,9007,Cinematographic cameras and projectors,Machinery,1796,-.153,0,.43000001,0
+1148,9008,Still image projectors,Machinery,1797,1.14,0,1.045,0
+1149,9009,Electrostatic photo-copyers,Machinery,1798,1.14,0,1.017,0
+1150,9010,"Apparatus and equipment for photographic laboratories, n.e.c.",Machinery,1799,1.541,0,1.949,0
+1151,9011,Optical microscopes,Machinery,1800,.875,0,1.322,0
+1152,9012,"Microscopes, other than optical",Machinery,1801,1.571,0,1.6900001,0
+1153,9013,Liquid crystal devices,Machinery,1802,1.581,0,1.251,0
+1154,9014,Navigational instruments,Machinery,1803,-.28299999,0,.71499997,0
+1155,9015,Surveying instruments,Machinery,1804,-.59399998,0,-.40000001,0
+1156,9016,Balances of a sensitivity < 50 milligram,Machinery,1805,.17900001,0,1.197,0
+1157,9017,Drafting tables and machines,Machinery,1806,.61799997,0,.86199999,0
+1158,9018,Medical instruments,Machinery,1807,.56900001,0,.71600002,0
+1159,9019,Therapy applicances,Machinery,1808,1.086,0,.85500002,0
+1160,9020,Other breathing appliances and gas masks,Machinery,1809,.64200002,0,.787,0
+1161,9021,Orthopedic appliances,Machinery,1810,.95599997,0,.79699999,0
+1162,9022,X-ray machines,Machinery,1811,1.104,0,1.155,0
+1163,9023,Instruments designed for demonstrational purposes,Machinery,1812,.55800003,0,.442,1
+1164,9024,Machines for testing the mechanical properties of materials,Machinery,1813,.89099997,0,.801,0
+1165,9025,"Thermometers, hydrometers etc.",Machinery,1814,.72600001,0,.83399999,0
+1166,9026,Instruments for measuring properties of liquids or gases,Machinery,1815,.61799997,0,.73699999,0
+1167,9027,Instruments for physical or chemical analysis,Machinery,1816,1.063,0,1.1950001,0
+1168,9028,"Gas, liquid or electricity meters",Machinery,1817,.59600002,0,.74900001,0
+1169,9029,Meters,Machinery,1818,1.2970001,0,1.249,0
+1170,9030,Instruments for measuring electricity,Machinery,1819,.86199999,0,1.007,0
+1171,9031,Measuring instruments,Machinery,1820,.71499997,0,1.077,0
+1172,9032,Automatic regulating instruments,Machinery,1821,1.1160001,0,.95700002,0
+1173,9033,Other parts for machines and appliances,Machinery,1822,.71499997,0,.81300002,0
+1174,9101,Watches with precious metal,Machinery,1823,.30399999,0,.52100003,0
+1175,9102,Watches,Machinery,1824,.338,0,.764,0
+1176,9103,Clocks with watch movements,Machinery,1825,.38499999,0,1.0190001,0
+1177,9104,Instrument panel clocks for vehicles,Machinery,1826,.417,0,.84600002,0
+1178,9105,Other clocks,Machinery,1827,.72799999,0,1.073,0
+1179,9106,Apparatus for measuring intervals of time,Machinery,1828,.60100001,0,.741,0
+1180,9107,Time switches,Machinery,1829,1.437,0,1.0420001,0
+1181,9108,"Watch movements, complete",Machinery,1830,1.3789999,0,1.597,0
+1182,9109,"Clock movements, complete",Machinery,1831,.51800001,0,.72100002,0
+1183,9110,"Clock movements, complete, unassembled",Machinery,1832,.28400001,0,1.285,0
+1184,9111,Watch cases and parts,Machinery,1833,.90200001,0,1.127,0
+1185,9112,Clock cases,Machinery,1834,1.056,0,.82200003,0
+1186,9113,Watch straps,Machinery,1835,.056000002,0,.62900001,0
+1187,9114,Other clock or watch parts,Machinery,1836,.815,0,.88200003,0
+1188,9201,Pianos,Machinery,1837,1.27,0,1.099,0
+1189,9202,"Musical instruments, string",Machinery,1838,.27000001,0,.84200001,0
+1190,9203,"Harmoniums, pipe organs, etc",Machinery,1839,.99199998,0,1.017,0
+1191,9204,Accordions and similar instruments,Machinery,1840,.64899999,0,1.011,0
+1192,9205,"Musical instruments, wind",Machinery,1841,.175,0,1.1339999,0
+1193,9206,"Musical instruments, percussion",Machinery,1842,-1.516,0,-.51999998,0
+1194,9207,"Musical instruments, electric",Machinery,1843,.86299998,0,1.036,0
+1195,9208,"Other musical instruments, n.e.c.",Machinery,1844,-.34299999,0,.68699998,0
+1196,9209,Parts of musical instruments,Machinery,1845,.58999997,0,.847,0
+1197,9301,"Military weapons, other than pistols and swords",Machinery,1846,-.49399999,0,.64399999,0
+1198,9302,Revolvers and pistols,Machinery,1847,1.114,0,.602,0
+1199,9303,Other firearms,Machinery,1848,.449,0,1.061,0
+1200,9304,"Other arms (air guns, truncheons, etc.)",Machinery,1849,1.345,0,.98900002,0
+1201,9305,Parts of military weapons,Machinery,1850,1.0420001,0,.84299999,0
+1202,9306,Munitions of war,Machinery,1851,.29899999,0,.64300001,0
+1203,9307,Swords,Machinery,1852,.039000001,0,.109,0
+1204,9401,Seats,Textiles,1853,.20900001,0,.315,0
+1205,9402,"Medical, dental or veterinary furniture",Textiles,1854,.741,0,.884,0
+1206,9403,Other furniture and parts,Textiles,1855,-.292,0,.18799999,0
+1207,9404,Mattresses and bedding,Textiles,1856,-.493,0,-.37599999,0
+1208,9405,Lamps,Textiles,1857,.56300002,0,.60900003,0
+1209,9406,Prefabricated buildings,Textiles,1858,.0089999996,0,-.021,0
+1210,9501,"Rideable wheeled toys, dolls carriages",Machinery,1859,.54699999,0,.27700001,0
+1211,9502,Dolls,Machinery,1860,-.0080000004,0,.28200001,0
+1212,9503,Toys,Machinery,1861,.241,0,.273,0
+1213,9504,Games,Machinery,1862,1.107,0,.85100001,0
+1214,9505,Christmas and other festivity articles,Machinery,1863,-.226,0,-.052000001,0
+1215,9506,Sports equipment,Machinery,1864,.45699999,0,.55699998,0
+1216,9507,Fishing and hunting equipment,Machinery,1865,-.175,0,0,0
+1217,9508,Fairground amusements,Machinery,1866,.495,0,.53399998,0
+1218,9601,Worked animal carving material,Machinery,1867,-1.765,0,-.70899999,0
+1219,9602,Worked vegetable or mineral carving material,Machinery,1868,-.347,0,.20100001,0
+1220,9603,Brooms and mops,Machinery,1869,-.29499999,1,.145,0
+1221,9604,Hand sieves and riddles,Machinery,1870,.71499997,0,.368,0
+1222,9605,Travel sets,Machinery,1871,.18799999,0,-.48100001,1
+1223,9606,Buttons,Machinery,1872,-.54299998,0,-.19499999,0
+1224,9607,Slide fasteners,Machinery,1873,.059,0,.20900001,0
+1225,9608,Pens,Machinery,1874,.229,0,.65899998,0
+1226,9609,"Pencils, crayons, pastels, etc.",Machinery,1875,-.192,0,.37200001,0
+1227,9610,"Slates and boards, with writing or drawing surfaces",Machinery,1876,.60900003,0,.88999999,0
+1228,9611,Hand-operated stamps,Machinery,1877,.76599997,0,1.08,0
+1229,9612,Typewriter ribbons and ink pads,Machinery,1878,.86799997,0,.866,0
+1230,9613,Cigarette lighters,Machinery,1879,.111,0,.60799998,0
+1231,9614,Smoking pipes,Machinery,1880,.233,0,.34999999,0
+1232,9615,"Combs, hair-slides etc.",Machinery,1881,-.145,0,.391,0
+1233,9616,Scent sprays,Machinery,1882,.59299999,0,.50700003,0
+1234,9617,Vacuum vessels,Machinery,1883,-.23100001,0,.73000002,0
+1235,9618,Mannequins,Machinery,1884,.152,0,.033,0
+1236,9701,Paintings and drawings,Textiles,1885,.458,0,-.42699999,0
+1237,9702,Original engravings,Textiles,1886,.87099999,0,.70599997,0
+1238,9703,Sculptures,Textiles,1887,-1.808,0,-.82700002,0
+1239,9704,Postage or revenue stamps,Textiles,1888,-.42399999,0,.28400001,0
+1240,9705,Collectors pieces,Textiles,1889,-2.559,1,-1.845,0
+1241,9706,Antiques >100 years,Textiles,1890,-2.381,1,-1.874,0
+1242,9999,Commodities not specified according to kind,Other,1891,-1.077,1,-.61299998,0

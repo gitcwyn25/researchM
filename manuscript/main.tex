@@ -1,0 +1,440 @@
+%% =====================================================================
+%% Manuscript based on the master's dissertation of Sunnatilla Tursunov
+%% Template: Elsevier CAS single column (cas-sc), version 2.4
+%% Status (11 Dec 2026): full first draft with title page and declarations.
+%% Numbers come from the Stata run of 11 Dec 2026 (Section 3 facts:
+%% 03_descriptives.do). No red placeholders left. Zenodo DOI 10.5281/zenodo.25071516
+%% is reserved (draft 25071516); it resolves only after the record is published.
+%% Build:  latexmk -pdf main.tex
+%% =====================================================================
+
+\documentclass[a4paper,fleqn]{cas-sc}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{placeins} % \FloatBarrier keeps Results floats out of the Discussion
+
+%% Placeholder marker: everything in red must be replaced before submission
+\newcommand{\tbd}[1]{\textcolor{red}{[#1]}}
+
+\begin{document}
+\let\WriteBookmarks\relax
+\def\floatpagepagefraction{1}
+\def\textpagefraction{.001}
+
+\shorttitle{Economic complexity of Uzbekistan's exports}
+\shortauthors{S. Tursunov}
+
+\title [mode = title]{The Economic Complexity of Uzbekistan's Exports and Directions for Its Structural Modernization: A Product Space Analysis}
+
+\author[1]{Sunnatilla Tursunov}[orcid=0009-0004-5215-9483]
+\cormark[1]
+\ead{tursunovsunnatilla223@gmail.com}
+\credit{Conceptualization, Data curation, Formal analysis, Methodology, Software, Visualization, Writing -- original draft, Writing -- review \& editing}
+
+\affiliation[1]{organization={Office of Postgraduate Education, University of World Economy and Diplomacy},
+            city={Tashkent},
+            country={Uzbekistan}}
+
+\cortext[1]{Corresponding author}
+
+\begin{abstract}
+Uzbekistan has climbed rapidly in the Economic Complexity Index since its post-2016 reforms, yet its export growth remains driven by gold, cotton-based textiles and other moderate- and low-complexity products. This paper asks whether the country's diversification is moving up the product space or only sideways. Using Harvard Growth Lab trade data for 1,242 HS 4-digit products and 146 countries over 1995--2024, we measure the complexity and product-space position of Uzbekistan's export basket and estimate fixed-effects linear probability models of new-export emergence. A one standard deviation increase in density raises the probability that Uzbekistan develops a new export within five years by 7.4 percentage points, more than twice the cross-country average. Product complexity is not an additional barrier once relatedness is accounted for: complex products are rarely entered because they lie far from Uzbekistan's current capabilities. After 2017 Uzbekistan's entry rate doubled and its new exports became more complex, but there is no robust evidence that the reforms weakened its dependence on relatedness. An opportunity map combining density, product complexity and complexity outlook gain identifies 86 nearby higher-complexity products, mostly chemical, machinery, agricultural and metal products and led by vehicle and railway parts, and 143 more distant strategic bets in machinery, organic chemicals and stainless steel. The results inform Uzbekistan's industrial and export-promotion policy.
+\end{abstract}
+
+\begin{highlights}
+\item Product space analysis of Uzbekistan's export diversification, 1995--2024
+\item Uzbekistan's diversification is twice as path-dependent as the global average
+\item Complex products are rarely entered because they lie far from current exports
+\item After 2017 new exports became more complex but still followed relatedness
+\item Opportunity map: 86 nearby and 143 strategic higher-complexity products
+\end{highlights}
+
+\begin{keywords}
+Economic complexity \sep Product space \sep Relatedness \sep Export diversification \sep Structural transformation \sep Uzbekistan \sep Central Asia
+\JEL{F14, O14, O25, O53, P27}
+\end{keywords}
+
+\maketitle
+
+%% =====================================================================
+\section{Introduction}\label{sec:intro}
+%% =====================================================================
+
+Since 2016 Uzbekistan has moved from being a partial reformer, which relied on state control of trade, prices and foreign exchange \citep{Spechler2008,BaeMah2019}, towards a more open economy. In September 2017 it unified its official and parallel exchange rates and liberalised access to foreign exchange \citep{IMF2018}; the 2021 cotton harvest was found to be free of systemic forced and child labour \citep{ILO2022}; and its negotiations on accession to the World Trade Organization, opened in 1994, have intensified, with Uzbekistan aiming to complete them in 2026 \citep{WTO2026}. Over the same period the country's measured economic complexity rose markedly. Between 2016 and 2024 Uzbekistan climbed from 102nd to 70th of 146 economies in the Economic Complexity Index (ECI), and its goods exports tripled in current dollars, to US\$18.8 billion \citep{AtlasData2026}. Yet its export basket remains concentrated. Commodities accounted for 63.1\% of goods exports in 2021--2023 \citep{IFC2026}, and non-monetary gold alone for 39\% in 2024.
+
+Rising complexity and persistent commodity dependence are not contradictory. The ECI is computed from the set of products that a country exports with revealed comparative advantage, irrespective of their weight in export value \citep{HidalgoHausmann2009}, so a country can add many small new exports while its export earnings continue to depend on a few commodities. The Growth Lab itself notes that Uzbekistan's recent export growth came mostly from moderate- and low-complexity products \citep{Atlas2026}. The question is therefore whether Uzbekistan's diversification represents a move into more sophisticated parts of the product space or only a sideways expansion among simple products close to its existing specialisation. The answer matters for the country's growth prospects, because the complexity of a country's productive structure predicts its future growth \citep{HidalgoHausmann2009,Hausmann2014Atlas} and the sophistication of what a country exports shapes how fast it grows \citep{HausmannHwangRodrik2007}.
+
+The economic complexity literature offers a framework for answering it. Products require specific combinations of capabilities, so countries tend to diversify into products that are related to those they already export, a regularity known as the principle of relatedness \citep{Hidalgo2007,Hidalgo2018}. In the resulting ``product space'', complex products such as machinery and chemicals form a densely connected core, while raw materials and simple manufactures lie in a sparse periphery from which it is hard to escape \citep{Hidalgo2007}. Countries in the periphery therefore face a trade-off: the products that are easiest to reach are rarely those that raise complexity most \citep{Balland2019,Yenilmez2024}.
+
+Despite its policy relevance, this framework has so far been applied to Uzbekistan only descriptively. \citet{Sultanova2025} describes the country's position in the product space and uses the Export Potential Map of the International Trade Centre to identify products and markets for further diversification. Other studies analyse complexity at the aggregate level for groups of Turkic and Central Asian economies \citep{SekerSimdi2019}, estimate gravity models of trade \citep{Mazhikeyev2015,Huseynov2026}, or examine particular sectors and policies, such as cotton, horticulture and industrial policy \citep{BaeMah2019,Lombardozzi2019,Lombardozzi2021,BabadjanovPetrick2025}. None of them estimates how Uzbekistan acquires new export products, how its diversification compares with that of other countries, or whether the reforms changed it.
+
+This paper fills that gap. It asks four research questions. RQ1: How have the complexity and product-space position of Uzbekistan's export basket evolved between 1995 and 2024, compared with its Central Asian neighbours? RQ2: Does relatedness to existing capabilities predict the products in which Uzbekistan develops a new revealed comparative advantage, and how does product complexity condition this? RQ3: Did the post-2017 liberalisation change the pace of new-export emergence and Uzbekistan's reliance on related diversification? RQ4: Which products combine feasibility, complexity and strategic spillovers, and could anchor Uzbekistan's structural modernization? To answer them, we use the Growth Lab's trade data for 1,242 products at the HS 4-digit level and 146 economies over 1995--2024 \citep{AtlasData2026}. We estimate fixed-effects linear probability models of new-export emergence on 2.9 million country--product--years at risk of entry, compare Uzbekistan with all other countries, test for a change after the 2017 reforms, and combine density, product complexity and complexity outlook gain into an opportunity map.
+
+The results can be summarised in four points. First, Uzbekistan's ECI fell to its lowest level in 2009--2011 and rose strongly after 2016, and the number of products it exports with comparative advantage almost doubled between 2005 and 2024, but about four-fifths of export value is still in the least complex third of products. Second, the principle of relatedness holds with unusual strength: a one standard deviation increase in density raises the probability that a product becomes a new Uzbek export within five years by 7.4 percentage points, against 3.0 points in the average country. Product complexity is not an additional barrier once relatedness is controlled for; complex products are rarely entered because they lie far from Uzbekistan's current capabilities. Third, after 2017 Uzbekistan's entry rate doubled and its new exports became more complex, but there is no robust evidence that its dependence on relatedness weakened. Fourth, among 870 candidate products that Uzbekistan does not yet export with comparative advantage, 86 combine above-median proximity with above-median complexity, while 143 complex products with high outlook gain are more distant and would require new capabilities.
+
+The paper makes three contributions. First, it provides what is, to our knowledge, the first econometric evidence on the principle of relatedness for Uzbekistan, a resource-rich economy in transition. It thereby complements the descriptive product space analysis of \citet{Sultanova2025} and adds a new case to country studies of structural transformation such as those of South Africa \citep{HausmannKlinger2008} and Russia \citep{Lyubimov2019}. Second, it uses a major liberalisation episode to test whether reforms make diversification less path-dependent, a question raised by the literature on path-defying and unrelated diversification \citep{Coniglio2021,Pinheiro2022}. Third, it translates the estimates into a transparent opportunity map that distinguishes nearby opportunities from strategic bets and reports how the rankings depend on the weights chosen, in response to recent cautions about the use of relatedness and complexity in industrial policy \citep{PinheiroC2025}. Along the way, it shows that the measured rise of gold in Uzbekistan's exports partly reflects improved recording of gold trade, a measurement issue relevant to complexity studies of other gold exporters.
+
+The rest of the paper is organised as follows. Section~\ref{sec:lit} reviews the literature and derives the hypotheses. Section~\ref{sec:context} describes the evolution of Uzbekistan's export structure and its reforms. Section~\ref{sec:methods} presents the data and methodology, and Section~\ref{sec:results} the results. Section~\ref{sec:discussion} discusses the findings in the light of the literature, and Section~\ref{sec:conclusion} concludes with policy implications.
+
+%% =====================================================================
+\section{Literature review and hypotheses}\label{sec:lit}
+%% =====================================================================
+
+\subsection{From diversification to productive capabilities}
+
+The idea that what a country exports matters for how fast it grows has deep roots in development economics. Early empirical work established that economic development is accompanied by sectoral diversification: \citet{ImbsWacziarg2003} show that sectoral concentration follows a U-shaped path with income, as countries first diversify and re-specialise only at a relatively late stage of development. \citet{HausmannRodrik2003} explain why diversification may be under-supplied by markets. Discovering that a new product can be made profitably in a given country is a costly process whose benefits are quickly imitated, so entrepreneurs under-invest in this ``self-discovery'' unless policy compensates them. \citet{HausmannHwangRodrik2007} then showed that the productivity level associated with a country's export basket predicts its subsequent growth: countries that export goods typically exported by richer countries tend to grow faster.
+
+The economic complexity approach recasts these insights in terms of capabilities. In this view, products require combinations of non-tradable inputs such as know-how, institutions, infrastructure and specific skills, and countries can produce only those goods for which they possess the full set of required capabilities \citep{HidalgoHausmann2009,HausmannHidalgo2011}. Because capabilities cannot be observed directly, \citet{HidalgoHausmann2009} infer them from the bipartite network connecting countries to the products they export with revealed comparative advantage \citep{Balassa1965}. Diversified countries that export products few others can make are considered complex. The resulting Economic Complexity Index (ECI) is strongly correlated with income, and deviations of income from the level predicted by complexity forecast future growth \citep{HidalgoHausmann2009,Hausmann2014Atlas}. Complementary measures, such as the fitness and complexity algorithm of \citet{Tacchella2012}, use non-linear iterations on the same network. \citet{Felipe2012} use product complexity measures for thousands of products to show that the most complex goods are concentrated in machinery, chemicals and metals, and that richer economies export more complex baskets. Later work has associated higher complexity with lower income inequality \citep{Hartmann2017} and clarified the mathematics of the index: \citet{Mealy2019} show that the ECI is equivalent to a spectral clustering of countries by the similarity of their export baskets, so it captures similarity of productive structures rather than diversity per se. Comprehensive reviews of this literature are provided by \citet{Hidalgo2021} and \citet{Balland2022}.
+
+\subsection{The product space and the principle of relatedness}
+
+If capabilities are product-specific, a country's current exports determine which new products are within reach. \citet{Hidalgo2007} operationalise this idea in the ``product space'', a network in which two products are close if they tend to be exported together. The network is highly heterogeneous: sophisticated products such as machinery and chemicals form a densely connected core, while primary commodities and simple manufactures lie in a sparse periphery. Countries move through the product space by developing goods close to those they already export, and many poor countries are trapped because reaching the core would require infrequent long jumps \citep{Hidalgo2007}. \citet{HausmannKlinger2008} apply this framework to South Africa and show that the country's slow structural transformation reflects the peripheral position of its capabilities: it specialises in sectors whose highly specific factors cannot easily be redeployed.
+
+A large body of subsequent work has confirmed that relatedness to existing capabilities predicts diversification across scales and data sources, a regularity now called the ``principle of relatedness'' \citep{Hidalgo2018}. At the regional level, \citet{Neffke2011} show for Swedish regions, and \citet{Boschma2013} for Spanish provinces, that new industries are more likely to emerge where related industries are already present. At the firm level, \citet{Poncet2015} find that Chinese firms perform better in export products that are related to their city's existing comparative advantages. Knowledge also diffuses across borders: \citet{Bahar2014} show that a country is more likely to gain comparative advantage in a product when its geographic neighbours already export it, and \citet{Jun2020} extend relatedness to bilateral trade, showing that the probability of exporting a product to a destination rises with related exports to the same market. The approach has been refined into predictive tools: \citet{Hausmann2022} show that a country's comparative advantage in a product is well predicted by its advantages in related products and that the gap between implied and actual comparative advantage predicts future export growth, while \citet{LiNeffke2024} evaluate thousands of relatedness specifications and identify robust ways of measuring how well an industry fits a local economy.
+
+\subsection{Path-defying diversification and the relatedness--complexity trade-off}
+
+Relatedness describes the most likely path, not the only one. \citet{Pinheiro2022} show that diversification into unrelated activities is rare, but that its frequency varies with the level of development, being highest among countries at intermediate stages. \citet{Coniglio2021} similarly distinguish path-dependent from path-defying changes in comparative advantage at the country--product level. This matters for policy because the products that are easiest to reach are often not those that raise complexity most. \citet{Balland2019} formalise the resulting trade-off for smart specialisation in European regions: the most attractive diversification options combine high relatedness, which lowers risk, with high complexity, which raises returns. The same logic underlies the ``complexity outlook gain'' used by \citet{Hausmann2014Atlas}, which rewards products that open further paths to complex goods. \citet{Yenilmez2024} reaches a similar conclusion from the network position of products: products near the current export basket are easier to add, whereas central products in the core contribute more to future transformation, so policymakers face a choice between gradual and rapid transformation strategies. \citet{MealyTeytelboym2022} apply the framework to green products and show that green complexity predicts subsequent green export diversification, and \citet{Veljanovski2026} uses product-space measures to predict new export specialisations in the transition economies of the Western Balkans. At the same time, \citet{PinheiroC2025} examines the insights and limitations of relatedness and complexity as tools for industrial policy, a caution that applies to any country-level opportunity map.
+
+\subsection{Economic complexity in resource-dependent and transition economies}
+
+Resource dependence is a recurrent theme in the complexity literature. Cross-country studies examine whether higher complexity is associated with lower reliance on natural resource rents and whether it helps countries avoid the resource curse \citep{Canh2020,Destek2023}. Others ask why resource-rich economies remain less sophisticated, pointing to political regimes, institutions and the structure of resource endowments \citep{Avom2022,Owjimehr2024,Olaniyi2025}. \citet{Canh2020}, for instance, find that the effect of complexity on resource rents differs across income groups and depends on how complexity is measured. Comparative case evidence suggests that successful diversification in commodity exporters depends less on initial institutions than on urgency and policy design that combines liberalisation with targeted support for non-resource tradables; Kazakhstan is a comparatively less successful case in this respect \citep{Blankenship2024}.
+
+Post-Soviet economies combine resource dependence with the legacy of planned specialisation. \citet{Lyubimov2019} documents that Russia's export complexity stagnated between 1995 and 2016 and that its know-how is fragmented, limiting diversification into complex products. For Kazakhstan, studies highlight the macroeconomic costs of oil dependence and the need for non-oil exports \citep{Azretbergenova2020} and the link between structural transformation and regional convergence in a resource-dependent economy \citep{Abdulla2021}.
+
+\subsection{Uzbekistan and Central Asia}
+
+The Central Asian economies followed different transition paths after 1991. Kazakhstan and Kyrgyzstan moved faster on market reforms, while Uzbekistan and Turkmenistan long remained partial reformers \citep{Spechler2008,Batsaikhan2017}. Gravity evidence for 1995--2011 suggests that the more isolationist economies, including Uzbekistan, relied largely on commodity price booms for trade growth, whereas more open economies grew trade by reducing trade costs \citep{Mazhikeyev2015}. \citet{Pomfret2019,Pomfret2021} argues that the end of the commodity boom made diversification away from primary exports and remittances a central challenge for the region, with improved Eurasian overland connectivity as an opportunity.
+
+Uzbekistan is a distinctive case. Under a state-led, gradualist strategy the economy grew by about 5\% a year in 1996--2016, and the reforms launched after 2016, including liberalisation of the foreign exchange regime, have been described as a de facto start of transition \citep{Ruziev2021}. Sector studies document state-led upgrading in horticulture value chains \citep{Lombardozzi2021} and the strategic aim of moving from raw cotton to finished textile exports \citep{KimPark2019}. Policy attention has more recently turned to adding value to critical minerals \citep{Kim2026}. The country's export structure, however, remains concentrated. Commodities accounted for 63.1\% of goods exports in 2021--2023, below the Central Asian average of about 80\%, and gold alone averaged about 27\% of goods exports in 2019--2023 \citep{IFC2026}. Uzbekistan rose to 70th place in the Atlas complexity ranking in 2024, yet the largest contributions to recent export growth came from moderate- and low-complexity products, and the 70 products added since 2009 generated only about US\$66 per capita in 2024 \citep{Atlas2026}.
+
+Despite this policy relevance, the academic evidence on Uzbekistan's export complexity is thin. A Scopus search conducted for this study returned no peer-reviewed article applying the product space or the relatedness framework to Uzbekistan. The closest study, published in Russian, is that of \citet{Sultanova2025}, who analyses Uzbekistan's revealed comparative advantages and the concentration and technological sophistication of its exports, describes the country's position in the product space in 2000 and 2022, and uses the Export Potential Map of the International Trade Centre to identify products and markets with unused export potential. It concludes that Uzbekistan can diversify further in chemicals, non-ferrous and ferrous metals, textiles, stone products and agricultural goods. That study is descriptive and does not estimate how relatedness shapes the emergence of new exports. Other studies either treat complexity at the aggregate level for groups of Turkic and Central Asian economies \citep{SekerSimdi2019} or analyse trade flows and economic structure with gravity models \citep{Mazhikeyev2015,Huseynov2026}. Econometric evidence on how Uzbekistan diversifies at the product level, and on whether the post-2016 reforms changed this process, is missing.
+
+\subsection{Research gap and hypotheses}
+
+This paper addresses this gap with three hypotheses derived from the literature above. First, if the principle of relatedness holds for Uzbekistan as it does across countries and regions \citep{Hidalgo2007,Neffke2011,Hidalgo2018}, products that are more related to the country's existing export basket should be more likely to become new exports.
+
+\begin{description}
+\item[H1.] The probability that Uzbekistan develops a revealed comparative advantage in a product increases with the product's density in Uzbekistan's product space.
+\end{description}
+
+Second, the relatedness--complexity trade-off \citep{Balland2019,Yenilmez2024} and Uzbekistan's peripheral, commodity-based specialisation \citep{IFC2026,Atlas2026} suggest that, for a given level of relatedness, more complex products are harder to enter.
+
+\begin{description}
+\item[H2.] Conditional on density, products with higher complexity (PCI) are less likely to become new Uzbek exports.
+\end{description}
+
+Third, liberalisation lowers the cost of experimentation and imported inputs, which may enable more path-defying diversification \citep{HausmannRodrik2003,Pinheiro2022,Coniglio2021}.
+
+\begin{description}
+\item[H3.] After the 2017 reforms the rate of new-export emergence in Uzbekistan increased and the dependence of entry on density weakened.
+\end{description}
+
+%% =====================================================================
+\section{Uzbekistan's export structure: context}\label{sec:context}
+%% =====================================================================
+%% Export shares and destinations below are printed by ../stata/03_descriptives.do
+%% ("Facts quoted in Section 3"); shares exclude the Atlas trade-discrepancy row.
+
+\subsection{From cotton to gold}
+
+At independence Uzbekistan's exports were dominated by cotton. In 1995 its goods exports amounted to US\$1.3 billion, and raw cotton (HS 5201) alone accounted for 68\% of them, followed by gold (12\%) and natural gas (4\%) \citep{AtlasData2026}. Under a state-led, gradualist strategy the government reduced the economy's dependence on cotton monoculture, achieved self-sufficiency in grain and promoted heavy industries such as automobiles and chemicals through tax and financial incentives, state orders, import protection and exchange-rate management \citep{BaeMah2019}. State interventions in agriculture extracted a surplus that helped finance investment in value-added industries \citep{Lombardozzi2019}, which, however, produced largely for the domestic market \citep{Galdini2024}.
+
+The export data reflect this strategy. Raw cotton fell to 20\% of goods exports in 2005, 3\% in 2016 and practically zero in 2024, as cotton was increasingly processed at home: cotton yarn rose from 0.4\% of exports in 1995 to 6\% in 2016 and 2024, and apparel from almost nothing to 4.6\% of exports in 2024, or US\$0.86 billion. Natural gas became the second export pillar (11\% of exports in 2005 and 2016) before falling to 3\% in 2024. Refined copper and copper wire have together provided about 5\% of exports since 2005, with copper wire rising from 0.1\% to 2.3\% of exports between 2005 and 2024, and potash fertilisers grew from 0.3\% of exports in 2016 to 2.2\% in 2024. By contrast, cars, which accounted for 6\% of exports in 2005, had almost disappeared from exports by 2016. Above all, gold and natural gas replaced cotton as the main export commodities \citep{Galdini2024}. Gold accounted for 37\% of recorded goods exports in 2016 and 39\% in 2024. The geography of exports mirrors this composition. In 2024 Switzerland (24\%) and the United Kingdom (15\%), the main destinations of Uzbek gold, together received 39\% of exports, followed by Russia (16\%), China (8.5\%), Kazakhstan (7\%), Turkey (5\%) and Afghanistan (5\%). The four Central Asian neighbours and Afghanistan took 17\% of exports in 2024, compared with 7\% in 2005.
+
+Two features of the data matter for the analysis. First, Uzbekistan's own detailed trade statistics are available in UN Comtrade only from 2017 onwards \citep{UNComtrade2026}, so its exports before 2017 are measured entirely from partner-country reports through the Growth Lab's mirroring procedure \citep{Bustos2026}. Second, gold exports appear to have been poorly recorded before 2012. Between 2000 and 2009, 22--34\% of Uzbek exports were classified as ``commodities not specified according to kind'' (HS 9999), while recorded gold accounted for only 1--21\%. In most of these years, exports to Switzerland and the United Kingdom were close to the combined value of recorded gold and unspecified exports, for example 27\% against 30\% of total exports in 2005 and 32\% against 35\% in 2009. In 2010 and 2011, recorded gold and exports to these two destinations were both below 3\% of the total. Much of the gold exported in the 2000s was therefore probably recorded as unspecified or not at all, and the rise in the recorded gold share after 2012 partly reflects better recording. We take this into account in three ways: HS 9999 is never treated as a candidate new export, export shares by complexity are computed for classified products only (Section~\ref{sec:results}), and all results are re-estimated without gold and other natural-resource products.
+
+\subsection{The reforms after 2016}
+
+The reforms launched after 2016 opened a period of rapid liberalisation, which \citet{Ruziev2021} describes as the de facto start of Uzbekistan's transition. The central measure for exporters was the foreign-exchange reform. In September 2017 the authorities unified the official and parallel exchange rates and liberalised access to foreign exchange; the som depreciated from 3,231 per US dollar at the end of 2016 to 8,120 at the end of 2017, and the real effective exchange rate fell by 32\% in 2017 \citep{IMF2018}. Free access to foreign exchange eased the import of inputs, and the depreciation sharply improved the price competitiveness of Uzbek exports. We therefore date the start of the reform period to 2017.
+
+Reforms also reached the cotton--textile chain. From 2018 the supervision of cotton growing was transferred from the state to private cotton--textile enterprises known as clusters \citep{BabadjanovPetrick2025}. Forced and child labour receded, and the ILO found the 2021 harvest to be free of systemic forced and child labour \citep{ILO2022}. However, the clusters perpetuated monopsony conditions for farmers and were established quickly and with little transparency \citep{BabadjanovPetrick2025}. Trade policy has also become more outward-looking. The Working Party on Uzbekistan's accession to the WTO was established in December 1994, but its most recent meetings, in March and July 2026, have been devoted to closing the remaining gaps, and Uzbekistan aims to complete the accession process in 2026 \citep{WTO2026}. Model simulations suggest that trade facilitation would bring larger gains to Central Asia than tariff cuts alone, given the high trade costs of these landlocked economies \citep{CheongTurakulov2022}.
+
+These reforms make Uzbekistan an informative case for the product space framework. If liberalisation lowered the cost of experimentation, imported inputs and access to foreign markets, it should have increased the rate at which new exports emerge and, possibly, allowed the country to enter products further from its existing capabilities (H3). The next section describes how we test these predictions.
+
+%% =====================================================================
+\section{Data and methodology}\label{sec:methods}
+%% =====================================================================
+
+\subsection{Data}
+
+The analysis uses the international trade datasets of the Growth Lab at Harvard University \citep{AtlasData2026}, which report exports for every country and product in the Harmonized System 1992 classification at the 4-digit level (about 1,200 products) for 1995--2024. These data are derived from UN Comtrade but reconcile exporter and importer reports through reliability-weighted mirroring and harmonise product classifications over time \citep{Bustos2026}. Mirroring is essential for Uzbekistan, whose own detailed trade statistics are available in UN Comtrade only from 2017 onwards \citep{UNComtrade2026}. We restrict the sample to the 146 economies that the Growth Lab includes in its complexity rankings, which exclude economies with small populations, low trade volumes or unreliable trade data; all five Central Asian economies are included. We drop the Atlas placeholder for trade data discrepancies and do not treat ``commodities not specified according to kind'' (HS 9999) as a candidate new export, which leaves 1,242 products and a balanced panel of about 5.4 million country--product--year observations. Country-wide factors such as income, exchange rates and policy are absorbed by country--year fixed effects. Table~\ref{tbl:vars} defines all variables.
+
+\subsection{Revealed comparative advantage and the product space}
+
+Let $X_{cp}$ denote the exports of country $c$ in product $p$. Revealed comparative advantage \citep{Balassa1965} is
+\begin{equation}\label{eq:rca}
+RCA_{cp} = \frac{X_{cp} / \sum_{p} X_{cp}}{\sum_{c} X_{cp} / \sum_{c}\sum_{p} X_{cp}},
+\end{equation}
+and the binary specialisation matrix is $M_{cp}=1$ if $RCA_{cp}\geq 1$ and $0$ otherwise. Proximity between products $p$ and $p'$ is the minimum of the two conditional probabilities that a country exports one product with comparative advantage given that it exports the other \citep{Hidalgo2007}:
+\begin{equation}\label{eq:prox}
+\phi_{pp'} = \min\left\{ P(M_{cp}=1 \mid M_{cp'}=1),\; P(M_{cp'}=1 \mid M_{cp}=1) \right\}.
+\end{equation}
+The density of product $p$ around country $c$ measures how related $p$ is to the country's current export basket:
+\begin{equation}\label{eq:density}
+\omega_{cp} = \frac{\sum_{p'} M_{cp'}\,\phi_{pp'}}{\sum_{p'} \phi_{pp'}} ,
+\end{equation}
+which lies between 0 and 1 and equals one minus the ``distance'' reported by the Atlas \citep{Hausmann2014Atlas}.
+
+\subsection{Economic and product complexity}
+
+Diversity $k_{c,0}=\sum_p M_{cp}$ and ubiquity $k_{p,0}=\sum_c M_{cp}$ are combined in the country--country matrix
+\begin{equation}\label{eq:mtilde}
+\tilde{M}_{cc'} = \sum_{p} \frac{M_{cp}\,M_{c'p}}{k_{c,0}\,k_{p,0}} .
+\end{equation}
+The Economic Complexity Index is the standardised eigenvector associated with the second-largest eigenvalue of $\tilde{M}$; the Product Complexity Index (PCI) is obtained analogously from the product--product matrix \citep{HidalgoHausmann2009,Hausmann2014Atlas}. Finally, the complexity outlook gain of a product measures how much entering it would raise the country's access to other complex products it does not yet export:
+\begin{equation}\label{eq:cog}
+COG_{cp} = \sum_{p'} \frac{\phi_{pp'}}{\sum_{p''}\phi_{p''p'}}\,(1-M_{cp'})\,PCI_{p'} .
+\end{equation}
+
+\subsection{Empirical strategy}
+
+\paragraph{Entry of new export products.} Following \citet{Hidalgo2007} and \citet{Bahar2014}, a product $p$ is defined as a new export of country $c$ between years $t$ and $t+h$ if $RCA_{cp,t}<0.5$ and $RCA_{cp,t-1}<0.5$ (the product is not exported at $t$) and $RCA_{cp,t+h}\geq 1$. The baseline horizon is $h=5$ years. The estimation sample contains only country--product pairs at risk of entry, that is, products not exported with comparative advantage at $t$.
+
+\paragraph{Baseline model (H1, H2).} We estimate the linear probability model
+\begin{equation}\label{eq:base}
+\begin{aligned}
+Entry_{cp,t\to t+h} ={}& \beta_1\,\omega_{cpt} + \beta_2\,(\omega_{cpt}\times UZB_c) + \beta_3\,PCI_{pt} + \beta_4\,(PCI_{pt}\times UZB_c) \\
+ &+ \beta_5 \ln(RCA_{cpt}+0.01) + \gamma_{ct} + \mu_{p} + \varepsilon_{cpt},
+\end{aligned}
+\end{equation}
+where $UZB_c$ equals one for Uzbekistan, $\gamma_{ct}$ are country--year fixed effects absorbing all country-wide shocks (income, exchange rates, reforms), and $\mu_p$ are product fixed effects. The coefficient $\beta_1$ measures the average effect of relatedness across countries, and $\beta_1+\beta_2$ its effect for Uzbekistan; H1 predicts $\beta_1+\beta_2>0$. H2 predicts $\beta_3+\beta_4<0$. Because PCI varies little over time within a product, it is absorbed by product fixed effects; when PCI is included we therefore replace $\mu_p$ with HS 2-digit fixed effects. Density and PCI are standardised over the estimation sample, so that coefficients multiplied by 100 are percentage-point changes per standard deviation.
+
+\paragraph{Reform model (H3).} To test whether the 2017 reforms altered Uzbekistan's diversification, we estimate
+\begin{equation}\label{eq:reform}
+\begin{aligned}
+Entry_{cp,t\to t+h} ={}& \beta_1\,\omega_{cpt} + \beta_2\,(\omega_{cpt}\times UZB_c) + \beta_3\,(\omega_{cpt}\times Post_t) \\
+ &+ \beta_4\,(\omega_{cpt}\times UZB_c\times Post_t) + \beta_5 \ln(RCA_{cpt}+0.01) + \gamma_{ct} + \delta_{pt} + \varepsilon_{cpt},
+\end{aligned}
+\end{equation}
+where $Post_t=1$ for $t\geq 2017$ and $\delta_{pt}$ are product--year fixed effects that absorb global demand shocks and product complexity. Because $\gamma_{ct}$ absorbs any level shift in Uzbekistan's entry rate, we also estimate a version with separate country, year and product fixed effects, in which the coefficient on $UZB_c\times Post_t$ measures the change in Uzbekistan's entry rate relative to other countries. H3 predicts that this coefficient is positive and that $\beta_4<0$, that is, a weaker reliance on relatedness after the reforms.
+
+\paragraph{Uzbekistan-only model.} As a complement, we estimate the entry equation on the Uzbek sample alone, with year and HS 2-digit fixed effects, controlling for PCI, initial RCA, growth of world exports of the product and the share of Central Asian neighbours that export the product with comparative advantage, which captures regional knowledge diffusion \citep{Bahar2014}.
+
+\paragraph{Estimation and inference.} Models are estimated in Stata 17 with high-dimensional fixed effects (\texttt{reghdfe}); standard errors are clustered by country--product in the cross-country models and by product in the Uzbekistan-only models. Because the dependent variable is binary, logit estimates with average marginal effects are reported as a robustness check. All data processing, estimation and figures are done in Stata 17. The Stata code was written with the assistance of the generative AI model Claude Opus 5.5 (Anthropic), used through the Claude Code application; the author ran all code and reviewed its output. The complete code, which reproduces every table and figure from the raw data, is available in the replication package (see Data availability).
+
+\paragraph{Robustness.} We vary the horizon ($h=3$ and $h=10$), use non-overlapping five-year windows, require comparative advantage to be sustained for three consecutive years, exclude gold (HS 7108) and other natural-resource products, restrict the sample to products covered by the Atlas feasibility analysis, restrict the comparison group to the fifteen former Soviet economies, and compute density from a product space fixed in 1996 and estimated without Uzbekistan, which rules out feedback from Uzbekistan's own entries into the proximity matrix.
+
+\paragraph{Opportunity mapping (RQ4).} For products that Uzbekistan does not yet export with comparative advantage, we combine density (feasibility), PCI (value) and COG (strategic spillovers) to classify opportunities into relatedness--complexity quadrants, in the spirit of \citet{Balland2019} and \citet{Hausmann2014Atlas}: ``low-hanging fruit'' (density and PCI both at or above the median of candidate products), ``strategic bets'' (below-median density but PCI and COG in the top quartile) and ``safe bets'' (above-median density but below-median PCI). Products within each group are ranked by a composite score of standardised density, PCI and COG, reported under two alternative weightings.
+
+\begin{table}[width=.95\linewidth,cols=3,pos=h]
+\caption{Variables, definitions and sources.}\label{tbl:vars}
+\begin{tabular*}{\tblwidth}{@{} p{0.19\linewidth} p{0.5\linewidth} p{0.19\linewidth} @{}}
+\toprule
+Variable & Definition & Source \\
+\midrule
+$Entry_{cp,t\to t+h}$ & 1 if $RCA<0.5$ at $t-1$ and $t$, and $RCA\geq 1$ at $t+h$ & Atlas, Eq.~(\ref{eq:rca}) \\
+$\omega_{cpt}$ & Density of product $p$ around country $c$ & Eq.~(\ref{eq:density}) \\
+$PCI_{pt}$ & Product Complexity Index & Atlas \\
+$COG_{cpt}$ & Complexity outlook gain & Eq.~(\ref{eq:cog}) \\
+$ECI_{ct}$ & Economic Complexity Index & Atlas \\
+$\ln RCA_{cpt}$ & Initial revealed comparative advantage & Eq.~(\ref{eq:rca}) \\
+$UZB_c$ & 1 for Uzbekistan & -- \\
+$Post_t$ & 1 for $t\geq 2017$ & -- \\
+World growth$_{pt}$ & Growth of world exports of $p$, $t$ to $t+h$ & Atlas \\
+Neighbour share$_{pt}$ & Share of KAZ, KGZ, TJK, TKM with $RCA\geq 1$ in $p$ & Atlas \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+%% =====================================================================
+\section{Results}\label{sec:results}
+%% =====================================================================
+%% PLAN (5--6 pages). Fill after estimation in Stata 17.
+%% Generated by ../stata/00_master.do:
+%%   figs/fig1_eci_ca5.pdf, fig2a_uzb_complexity.pdf, fig2b_uzb_sectors.pdf,
+%%   fig3_strategy_space.pdf, fig4_binscatter.pdf, fig5_opportunities.pdf
+%%   tables/tab2_descriptives.tex, tab3_entry.tex, tab4_reform.tex,
+%%   tab5_robustness.tex, tab6_opportunities.tex   (use \input{tables/...})
+%% 5.1 Evolution of complexity (RQ1): Fig. 1 ECI of UZB vs KAZ, KGZ, TJK,
+%%     TKM 1995--2024; Fig. 2 export shares by complexity band.
+%% 5.2 Uzbekistan's position in the product space: Fig. 3 product space
+%%     2005 vs 2024; Table 2 descriptive statistics.
+%% 5.3 Relatedness, complexity and entry (H1, H2): Fig. 4 binned scatter of
+%%     density vs entry; Table 3 regressions of Eq. (6).
+%% 5.4 Did the reforms change the path? (H3): Table 4 regressions of Eq. (7).
+%% 5.5 Robustness: Table 5.
+%% 5.6 Opportunity map (RQ4): Fig. 5 density x PCI x COG; Table 6 top 20.
+%% Numbers below come from the Stata run of 11 Dec 2026 (logs in ../stata/logs).
+
+\subsection{The evolution of Uzbekistan's export complexity (RQ1)}
+
+Figure~\ref{fig:eci} compares Uzbekistan's Economic Complexity Index with that of its Central Asian neighbours. Uzbekistan's ECI was close to zero in the late 1990s ($-0.03$ in 1996, when it ranked 76th of 142 economies), declined steadily during the 2000s and reached its lowest values in 2009--2011, when the country ranked between 115th and 119th of 146 economies. The index recovered after 2012 and rose markedly after 2017. In 2024 it stood at 0.22, which placed Uzbekistan 70th of 146 economies, 32 places higher than in 2016. By then Uzbekistan's complexity was similar to Kyrgyzstan's, somewhat below Kazakhstan's and well above that of Tajikistan and Turkmenistan. Over the same period the number of products exported with revealed comparative advantage almost doubled, from 107 in 2005 to 207 in 2024, while goods exports rose from US\$4.3 billion to US\$18.8 billion in current prices.
+
+\begin{figure}
+\centering
+\includegraphics[width=.78\linewidth]{figs/fig1_eci_ca5.pdf}
+\caption{Economic Complexity Index of the Central Asian economies, 1995--2024. The dashed vertical line marks 2017, the start of the reform period. Source: Growth Lab at Harvard University \citep{AtlasData2026}.}\label{fig:eci}
+\end{figure}
+
+The rise in complexity was not, however, accompanied by a shift of export value towards complex goods. Figure~\ref{fig:composition}a divides products into terciles of the PCI in each year. Products in the least complex third accounted for about 97\% of Uzbekistan's exports in 1995 and still for about 81\% in 2024, while the most complex third never exceeded 10\% of classified exports; its share peaked in 2005, when cars were still a significant export, and was only 5\% in 2024. Figure~\ref{fig:composition}b shows that the sectoral composition nevertheless changed profoundly. Textiles, dominated by cotton fibre, fell from about 72\% of exports in 1995 to about 16\% in 2024, whereas the stone sector, which contains non-monetary gold, rose to around 40\% of exports after 2016. Recorded gold accounted for 37\% of exports in 2016, 45\% in 2020 and 39\% in 2024, and for 34\% on average in 2019--2023, above the 27\% reported by \citet{IFC2026}; we use the Atlas figures throughout for consistency. Its much lower recorded share in the 2000s (4\% in 2005, for example) understates its importance at the time, because much of the gold exported in that decade appears to have been recorded as commodities not specified according to kind (Section~\ref{sec:context}). For the same reason, Figure~\ref{fig:composition}a shows shares of classified exports only. Diversification has therefore been real in terms of the number of products, but the value of exports has shifted towards gold rather than towards complex manufactures.
+
+\begin{figure}
+\centering
+\begin{minipage}{.49\linewidth}\centering
+\includegraphics[width=\linewidth]{figs/fig2a_uzb_complexity.pdf}\\[-2pt]
+{\footnotesize (a) By product-complexity tercile}
+\end{minipage}\hfill
+\begin{minipage}{.49\linewidth}\centering
+\includegraphics[width=\linewidth]{figs/fig2b_uzb_sectors.pdf}\\[-2pt]
+{\footnotesize (b) By Atlas sector}
+\end{minipage}
+\caption{Composition of Uzbekistan's goods exports, selected years. In panel (a) products are divided into terciles of the PCI in each year, and shares are of classified exports (excluding HS 9999). Gold (HS 7108) belongs to the stone sector; ``Unspecified'' is HS 9999, commodities not specified according to kind, which in the 2000s probably included much of Uzbekistan's gold exports (Section~\ref{sec:context}).}\label{fig:composition}
+\end{figure}
+
+\subsection{Uzbekistan's position in the product space}
+
+Figure~\ref{fig:strategy} plots the density of each product around Uzbekistan's export basket against its complexity in 2005 and 2024. Two features stand out. First, the relationship is steeply negative: the products closest to Uzbekistan's existing capabilities are mostly simple, and the complex products of the core lie far from them. Among the 870 products that Uzbekistan did not yet export with comparative advantage in 2024 (Section~\ref{sec:opportunities}), the correlation between density and PCI is $-0.76$. This is the relatedness--complexity trade-off of \citet{Balland2019} in a particularly sharp form. Second, between 2005 and 2024 the whole cloud moved to the right as the export basket diversified, and more of the products that Uzbekistan exports with comparative advantage lie in the region of positive PCI.
+
+\begin{figure}
+\centering
+\includegraphics[width=.9\linewidth]{figs/fig3_strategy_space.pdf}
+\caption{Density and product complexity of all products for Uzbekistan, 2005 and 2024. Dark markers: products exported with $RCA\geq 1$; light markers: products not exported with comparative advantage.}\label{fig:strategy}
+\end{figure}
+
+Table~\ref{tbl:desc} describes the estimation sample of country--product--years at risk of entry. It contains 2.9 million observations for 146 countries, of which 21,746 refer to Uzbekistan. The products not yet exported by Uzbekistan have lower average density than in other countries (0.083 against 0.121) and a much narrower spread of density (standard deviation 0.027 against 0.093), consistent with a peripheral position in the product space. Even so, the Uzbek entry rate is higher than the cross-country average (3.7\% against 2.5\%).
+
+\begin{table}[width=.8\linewidth,cols=5,pos=htbp]
+\caption{Descriptive statistics of the entry sample.}\label{tbl:desc}
+\small
+\input{tables/tab2_descriptives.tex}
+\end{table}
+
+\subsection{Relatedness, complexity and the emergence of new exports (H1, H2)}
+
+Figure~\ref{fig:binscatter} gives a first view of H1. For other countries the probability that a product becomes a new export within five years rises gently with density, from below 1\% to about 4\%. For Uzbekistan the gradient is far steeper: products with density below about 0.07 become new exports in at most 2\% of cases, while products with density around 0.15--0.17 do so in more than one case in ten. The two bins with the highest density lie below the fitted line, so the relationship flattens at the top of Uzbekistan's density range.
+
+\begin{figure}
+\centering
+\includegraphics[width=.72\linewidth]{figs/fig4_binscatter.pdf}
+\caption{Density and the probability of a new export within five years, at-risk country--product--years with start years 1996--2019. Each marker averages one of 20 equal-sized bins of density; lines are linear fits.}\label{fig:binscatter}
+\end{figure}
+
+Table~\ref{tbl:entry} confirms this pattern. In column (1), which includes country--year and product fixed effects, a one standard deviation increase in density (0.093) raises the probability of entry by 3.0 percentage points on average across countries and by 7.4 percentage points for Uzbekistan ($\beta_1+\beta_2=0.074$, s.e.\ 0.011). The difference between the two is significant at the 1\% level, so Uzbekistan's diversification is about two and a half times as dependent on relatedness as that of the average country. Because Uzbek products vary less in density than products elsewhere, a more conservative way to express the effect is that a one standard deviation increase within Uzbekistan's own distribution (0.027) raises the probability of entry by about 2.1 percentage points, more than half of the country's average entry rate of 3.7\%. The effect is larger in column (2), which replaces product fixed effects with HS 2-digit fixed effects so that PCI can be identified, and it is confirmed in the Uzbekistan-only linear probability model (column 3, 11.0 percentage points) and in the logit model (column 4, average marginal effect of 6.5 percentage points). H1 is therefore strongly supported.
+
+\begin{table}[width=\linewidth,cols=5,pos=htbp]
+\caption{Relatedness, complexity and the emergence of new exports.}\label{tbl:entry}
+\footnotesize
+\input{tables/tab3_entry.tex}
+\end{table}
+
+H2 is not supported. Conditional on density, PCI has no effect on entry in the cross-country sample (column 2), and for Uzbekistan its effect is small and positive: a one standard deviation increase in PCI raises the probability of entry by 1.4 percentage points in the linear models (columns 2 and 3) and by an insignificant 0.6 percentage points in the logit model (column 4). This does not mean that Uzbekistan enters complex products easily. The products it actually added were simpler than the average product at risk (mean PCI of $-0.26$ against $0.13$). The two results are reconciled by Figure~\ref{fig:strategy}: complex products are rarely entered because they are far from Uzbekistan's existing capabilities, not because complexity is an additional barrier once relatedness is taken into account. The complexity penalty operates through the structure of the product space.
+
+The controls in the Uzbekistan-only models behave as expected. Products with a higher initial RCA, that is, products already exported in small amounts, are more likely to cross the threshold. Faster growth of world exports of a product is associated with a lower probability of entry, which is consistent with the definition of RCA: when world trade in a product expands quickly, a country needs a larger increase in its own exports to reach comparative advantage. Finally, the share of Central Asian neighbours that export a product is positively associated with entry, in line with regional knowledge diffusion \citep{Bahar2014}; the effect is significant in the logit model (an average marginal effect of 2.9 percentage points when moving from no neighbour to all four neighbours exporting the product) but not in the linear model.
+
+\subsection{Did the 2017 reforms change the path? (H3)}
+
+The raw data suggest a marked change after the reforms. For windows starting in 2017--2019, 6.5\% of the products at risk became new Uzbek exports within five years, against 3.3\% for windows starting in 1996--2016, while the entry rate of other countries fell from 2.6\% to 2.0\%. The products that Uzbekistan entered also became more complex: their mean PCI rose from $-0.33$ before 2017 to $0.01$ afterwards.
+
+\begin{table}[width=\linewidth,cols=5,pos=htbp]
+\caption{The 2017 reforms and the emergence of new exports.}\label{tbl:reform}
+\footnotesize
+\input{tables/tab4_reform.tex}
+\end{table}
+
+Table~\ref{tbl:reform} tests whether these changes survive controls. Column (1) adds product--year fixed effects to Eq.~(\ref{eq:reform}). Uzbekistan's density effect falls from 8.6 percentage points before 2017 to 5.7 percentage points afterwards, but the difference (the triple interaction, $-1.6$ points, s.e.\ 2.1) is not statistically significant. The same holds with a three-year horizon, which provides five post-reform start years instead of three (column 4). Column (2) replaces the country--year effects with separate country, year and product fixed effects so that the change in Uzbekistan's entry rate can be estimated. Once density and initial RCA are controlled for, the post-reform increase relative to other countries shrinks to 1.0 percentage point and is not significant. In the Uzbekistan-only model (column 3), neither the level shift nor the change in the density effect is significant at the 5\% level, but the effect of PCI increases significantly after 2017 (by 2.9 percentage points per standard deviation, s.e.\ 1.1).
+
+H3 is therefore only partly supported. The reforms coincided with more frequent and more complex new exports, but there is no robust evidence that they weakened Uzbekistan's dependence on relatedness. Post-reform diversification moved up the complexity ladder along paths of related products rather than through long jumps. Because the five-year horizon leaves only three post-reform start years, these results should be read as early evidence.
+
+\subsection{Robustness}
+
+Table~\ref{tbl:robust} re-estimates column (1) of Table~\ref{tbl:entry} under alternative definitions and samples. Uzbekistan's density effect is positive and significant at the 1\% level in every specification, and larger than the cross-country effect in all of them. It increases with the horizon, from 4.3 percentage points at three years to 14.6 percentage points at ten years, as more products have time to reach comparative advantage. It is smaller when entry must be sustained for three years (2.6 percentage points), because sustained entry is rarer, but remains more than twice the cross-country effect. Excluding gold and other natural-resource products (8.1 points), restricting the sample to the products covered by the Atlas feasibility analysis (7.7 points), using non-overlapping five-year windows (9.9 points) or comparing Uzbekistan only with the other former Soviet economies (6.7 points) leaves the conclusion unchanged. Finally, density computed from a product space fixed in 1996 and estimated without Uzbekistan gives an effect of 6.3 percentage points, which rules out that the result is driven by Uzbekistan's own entries feeding back into the proximity matrix. In 1996 this measure correlates at 0.998 with the Atlas density.
+
+\begin{table}[width=.9\linewidth,cols=6,pos=!t]
+\caption{Robustness of the density effect. Each row re-estimates column (1) of Table~\ref{tbl:entry}; coefficients are changes in the probability of entry per standard deviation of density, with standard errors clustered by country--product in parentheses. *** $p<0.01$.}\label{tbl:robust}
+\small
+\input{tables/tab5_robustness.tex}
+\end{table}
+
+\subsection{Opportunities for structural modernization (RQ4)}\label{sec:opportunities}
+
+The opportunity map considers the 870 products that Uzbekistan did not export with comparative advantage in 2024, that are included in the Atlas feasibility analysis and that are not natural-resource products. The trade-off documented above is severe among them: density correlates at $-0.76$ with PCI and at $-0.76$ with COG. Products that are both close to Uzbekistan's capabilities and complex are therefore scarce. Splitting the candidates at the medians of density (0.163) and PCI (0.39) yields 86 low-hanging fruit, 357 safe bets and 143 strategic bets with PCI and COG in the top quartile; the remaining 284 products belong to none of these groups (Figure~\ref{fig:opportunities}).
+
+\begin{figure}
+\centering
+\includegraphics[width=.8\linewidth]{figs/fig5_opportunities.pdf}
+\caption{Opportunity map for Uzbekistan, 2024. Each marker is a product not exported with comparative advantage. Dashed lines mark the medians of density and PCI among candidate products; labels give the HS4 codes of the five highest-ranked products in each priority group (Table~\ref{tbl:opps}).}\label{fig:opportunities}
+\end{figure}
+
+The low-hanging fruit are concentrated in chemicals (20 products), machinery (16), agriculture (13) and metals (11). Panel A of Table~\ref{tbl:opps} lists the ten with the highest balanced score: parts of motor vehicles, parts of railway locomotives, central heating boilers, multiple-walled insulating glass, propellant powders, two groups of vulcanised rubber products, electric heaters, aluminium articles and cars. These products have a PCI between 0.55 and 0.96 and are close to capabilities that Uzbekistan already has in vehicles, metals and chemicals. The strategic bets are mainly machinery (57 products), chemicals (38) and metals (20). The top ten (Panel B) include organic chemicals (nitrile- and amine-function compounds), stainless steel products, electrical signalling equipment, machines for assembling electric lamps, ion-exchange resins and parts for metal-working machines. With PCI between 1.2 and 1.7 and high outlook gains, these products would move Uzbekistan into the core of the product space, but their density (0.10--0.15) implies that they require capabilities the country does not yet have. The 357 safe bets, by contrast, are dominated by agricultural (159) and textile (69) products; they are easy to reach but would deepen the existing low-complexity specialisation.
+
+\begin{table}[width=\linewidth,cols=8,pos=htbp]
+\caption{Top export opportunities for Uzbekistan, 2024. Panel A ranks low-hanging fruit by the balanced score ($0.50$ density $+\,0.25$ PCI $+\,0.25$ COG); Panel B ranks strategic bets by the strategic score ($0.25$ density $+\,0.375$ PCI $+\,0.375$ COG). All components are standardised across the 870 candidate products.}\label{tbl:opps}
+\footnotesize
+\input{tables/tab6_opportunities.tex}
+\end{table}
+
+The ranking within the full set of candidates depends on how density, complexity and outlook gain are weighted: the Spearman correlation between the balanced and the strategic score is only 0.41. Group membership, which is defined by thresholds rather than weights, is not affected, and the full ranked list under both weightings is provided in the replication files.
+
+\FloatBarrier
+%% =====================================================================
+\section{Discussion}\label{sec:discussion}
+%% =====================================================================
+
+\subsection{Why is Uzbekistan's diversification so path-dependent?}
+
+The cross-country estimates confirm the principle of relatedness \citep{Hidalgo2007,Hidalgo2018}: across 146 economies, products that are more related to a country's export basket are more likely to become new exports. The distinctive finding of this paper is that Uzbekistan's diversification depends on relatedness more than twice as strongly as that of the average country. Two explanations are consistent with the evidence.
+
+The first is the country's position in the product space. The products that Uzbekistan does not yet export have both a lower average density than those of other countries and a much narrower spread of density (Table~\ref{tbl:desc}). In such a peripheral position, the few products that are relatively close to existing capabilities are the only realistic candidates, and small differences in proximity separate feasible from infeasible products. This is the mechanism through which, according to \citet{Hidalgo2007}, the structure of the product space constrains the development of peripheral countries, and it resembles the case of South Africa, whose slow transformation \citet{HausmannKlinger2008} attribute to the peripheral position of its capabilities. Expressed in terms of Uzbekistan's own distribution of density, the effect is more modest (about 2.1 percentage points per standard deviation), but still more than half of the country's average entry rate.
+
+The second explanation concerns the way diversification has been organised. Uzbekistan's industrial policy has long relied on state orders, selective incentives and state-supervised value chains \citep{BaeMah2019,Lombardozzi2021}, and the cotton reform of 2018 placed cotton growing under the supervision of cotton--textile clusters \citep{BabadjanovPetrick2025}. Upgrading along an existing value chain, from cotton to yarn and apparel or from refined copper to copper wire, is related diversification almost by construction. The export data in Section~\ref{sec:context} show exactly such sequences. Unrelated diversification, by contrast, is rare everywhere, although \citet{Pinheiro2022} find that its frequency varies with the level of development and is highest at intermediate stages. There is so far no evidence of such long jumps in the Uzbek data.
+
+\subsection{Complexity is a matter of distance}
+
+H2 predicted that complex products would be harder to enter, even at the same level of relatedness, as the relatedness--complexity trade-off suggests \citep{Balland2019}. The data do not support it. Once density is controlled for, complexity has no effect on entry across countries, and for Uzbekistan its effect is slightly positive. The trade-off is real, but it operates through the topology of the product space: complex products are rarely entered because they are far from what Uzbekistan already does, not because complexity is a separate barrier. This is consistent with the view that relatedness summarises the capabilities required to make a product \citep{Hausmann2022}. The small positive effect of complexity for Uzbekistan may reflect industrial policy that promoted more complex activities, such as automobiles and chemicals \citep{BaeMah2019}, although our design cannot identify such policy effects.
+
+The implication is that the path to higher complexity runs through intermediate products that increase density around complex parts of the product space. This is the logic of the complexity outlook gain \citep{Hausmann2014Atlas} and of the distinction between gradual and rapid transformation strategies drawn by \citet{Yenilmez2024}. Among Uzbekistan's candidate products, density is strongly negatively correlated with both complexity and outlook gain ($-0.76$), so the country faces this choice in a stark form. The 86 low-hanging fruit identified in Section~\ref{sec:opportunities} represent the gradual path; the 143 strategic bets represent the rapid path, which would require capabilities that, by the evidence of the entry models, Uzbekistan has rarely been able to acquire without related experience.
+
+\subsection{The reforms changed the pace, not the direction}
+
+The post-2017 evidence is mixed in an informative way. The rate at which new exports emerged doubled, and the new exports became more complex, but Uzbekistan's dependence on relatedness did not weaken significantly. One interpretation is that liberalisation lowered costs for all products at once: free access to foreign exchange and a more competitive exchange rate \citep{IMF2018} make every candidate product more profitable, and therefore raise entry broadly. Capabilities, however, cannot be bought through price signals alone; acquiring them requires costly experimentation whose benefits are easily imitated \citep{HausmannRodrik2003}. Liberalisation therefore helped Uzbekistan exploit its existing proximity more fully, including by moving to somewhat more complex neighbouring products, but did not enable jumps to distant ones. This reading is in line with comparative evidence that successful diversification in commodity exporters combines liberalisation with targeted support for non-resource tradables \citep{Blankenship2024}. Two caveats apply: with a five-year horizon only three post-reform start years are available, and the reform period coincides with other shocks, including large movements in the price of gold and in the trade of Uzbekistan's main partners.
+
+\subsection{Complexity in a gold economy}
+
+Uzbekistan's experience also qualifies the pessimistic view that resource-rich economies tend to remain unsophisticated \citep{Avom2022,Owjimehr2024}. Its ECI rose by 0.86 between 2016 and 2024, compared with 0.55 for Kazakhstan, narrowing the gap between the two from 0.45 to 0.14 \citep{AtlasData2026}. Kazakhstan's range of export products also broadened over 2015--2024, although its export destinations became more concentrated \citep{Sharma2026}. At the same time, the rise in complexity coexisted with a growing dependence on gold, a peripheral product with a very low PCI. This is possible because the ECI reflects the breadth and similarity of the export basket rather than the distribution of export value \citep{HidalgoHausmann2009,Mealy2019}. For a gold economy, the two dimensions can diverge for a long time: the ECI tracks the accumulation of capabilities in many small exports, while export earnings continue to depend on a single commodity. This supports \citet{Galdini2024}'s argument that Uzbekistan has remained a raw-material exporter, but our product-level evidence shows that beneath the gold-dominated aggregate the economy has become more diversified and more dynamic since 2017. Whether this dynamism leads to structural transformation depends on whether the new exports can grow in value, which, as the Growth Lab notes, has so far not happened on a large scale \citep{Atlas2026}.
+
+Finally, the analysis carries a methodological lesson. In mirror data, a large part of Uzbekistan's gold exports in the 2000s appears as unspecified commodities or is not recorded at all, which distorts measured export composition and gold dependence before 2012. Studies of other gold exporters, which may face similar reporting problems, should check product-level trends against the geography of exports before interpreting them.
+
+%% =====================================================================
+\section{Conclusion and policy implications}\label{sec:conclusion}
+%% =====================================================================
+
+This paper examined whether Uzbekistan's rapid rise in economic complexity reflects a genuine movement into more sophisticated parts of the product space or mainly an expansion of exports it already specialises in. Combining product-level trade data for 1995--2024 with the product space framework \citep{Hidalgo2007,HidalgoHausmann2009}, it measured the evolution of the country's export complexity, estimated how relatedness and product complexity shape the emergence of new exports, tested whether the post-2017 reforms changed this process, and mapped feasible directions for structural modernization.
+
+Four conclusions follow. First, Uzbekistan's ECI fell to its lowest level in 2009--2011 and then rose to 0.22 in 2024, lifting the country from 102nd to 70th of 146 economies between 2016 and 2024, and the number of products exported with comparative advantage doubled after 2005. Yet the least complex third of products still accounts for about four-fifths of export value, and gold has become the largest single export. Second, the principle of relatedness holds strongly for Uzbekistan: a one standard deviation increase in density raises the probability of entry by 7.4 percentage points, more than twice the cross-country average, and this result survives every robustness check. Complexity is not an additional barrier once relatedness is controlled for; complex products are rarely entered because they are distant from the country's capabilities. Uzbekistan's diversification is therefore path-dependent: it adds products close to what it already makes, and those products are mostly of low or moderate complexity. Third, after 2017 Uzbekistan's entry rate doubled and its new exports became more complex, but the dependence on relatedness did not weaken significantly, suggesting that liberalisation increased the pace of diversification and allowed upgrading along related paths rather than long jumps into unrelated products. Fourth, the opportunity map identifies 86 products that combine above-median proximity with above-median complexity, led by vehicle parts, railway equipment, boilers, rubber and chemical products and aluminium articles, and 143 more distant strategic bets in machinery, organic chemicals and stainless steel.
+
+These findings have several implications for policy. Because diversification follows the structure of existing capabilities, export promotion is likely to be most effective when it targets products adjacent to current strengths rather than distant ``frontier'' sectors. With many nearby opportunities, the Growth Lab's characterisation of a ``light-touch'' strategy appears appropriate \citep{Atlas2026}: removing coordination failures, infrastructure bottlenecks and regulatory barriers for products that are already within reach. Second, the persistence of low-complexity growth calls for deliberate upgrading within existing value chains, from cotton fibre to yarn, fabrics and finished apparel \citep{KimPark2019}, from raw metals to processed and semi-fabricated products \citep{Kim2026}, and from fresh to processed agricultural goods \citep{Lombardozzi2021}. Each of these steps moves the country towards more connected parts of the product space. Third, a small number of ``strategic bets'' with high complexity outlook gain can be supported through foreign direct investment that brings in missing capabilities, as the self-discovery argument implies \citep{HausmannRodrik2003}. Fourth, because gold dominates exports, monitoring the non-gold export basket is necessary to assess structural change; headline export growth can conceal a stagnant productive structure. Finally, the regional dimension matters: knowledge diffuses between neighbours \citep{Bahar2014}, so deeper trade integration within Central Asia can widen the set of feasible products.
+
+The study has limitations. The product space covers goods only, so it misses services, which drove much of Uzbekistan's recent export growth. Trade data before 2017 rely entirely on mirror statistics, gold exports appear to be poorly recorded before 2012, and revealed comparative advantage is a noisy signal for small export values. The entry models identify robust associations rather than causal effects, and the 2017 reform coincides with other changes, such as shifts in gold prices and in Uzbekistan's trade partners. Future research could use firm-level customs data to observe diversification directly, extend the analysis to Uzbekistan's regions (viloyats), incorporate services and green products \citep{MealyTeytelboym2022}, and complement the quantitative evidence with qualitative analysis of the country's export-promotion institutions.
+
+%% =====================================================================
+%% Back matter
+%% =====================================================================
+
+\section*{Acknowledgements}
+This article is based on the author's master's dissertation at the University of World Economy and Diplomacy, Tashkent, which is to be defended in September 2027. The author is grateful to the dissertation supervisor, Gavhar Karimovna Sultanova, for guidance and support throughout the research. All remaining errors are the author's own.
+
+\section*{Data availability}
+All data used in this study are publicly available from the Growth Lab at Harvard University's Atlas of Economic Complexity \citep{AtlasData2026}. The Stata 17 code that reproduces all tables and figures from the raw data is archived at Zenodo: \url{https://doi.org/10.5281/zenodo.25071516}.
+
+\section*{Funding}
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+
+\section*{Declaration of competing interest}
+The author declares no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+%% Elsevier policy (checked 11 Dec 2026): the statement must say which tool
+%% was used, for what, and how the author oversaw it. Use of AI for code is
+%% also described in the Methods (Section 4, "Estimation and inference").
+%% Keep this statement accurate after you revise the text.
+During the preparation of this work, the author used Claude Opus 5.5 (Anthropic), through the Claude Code application, mainly to write and debug the Stata 17 code for data preparation, estimation, tables and figures. The tool was also used to search and summarise the literature and to draft and edit parts of the text. After using this tool, the author reviewed and edited the content as needed and takes full responsibility for the content of the published article.
+
+\printcredits
+
+\bibliographystyle{cas-model2-names}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,15 @@
+# Raw and intermediate data are not published (large; raw data are CC0 and re-downloadable, see REPLICATION.md)
+/data/raw/
+/data/work/*.dta
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.out
+*.log
+!stata/logs/*.log
+*.synctex.gz
+manuscript/main.pdf
+~$*

@@ -1,0 +1,42 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{4}{c}}
+\toprule
+            &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}\\
+            &\multicolumn{1}{c}{LPM}&\multicolumn{1}{c}{LPM}&\multicolumn{1}{c}{LPM}&\multicolumn{1}{c}{Logit (AME)}\\
+\midrule
+Density     &      0.0305\sym{***}&      0.0353\sym{***}&      0.1097\sym{***}&      0.0648\sym{***}\\
+            &    (0.0008)         &    (0.0007)         &    (0.0192)         &    (0.0161)         \\
+\addlinespace
+Density $\times$ UZB&      0.0432\sym{***}&      0.0899\sym{***}&                     &                     \\
+            &    (0.0108)         &    (0.0170)         &                     &                     \\
+\addlinespace
+PCI         &                     &      0.0001         &      0.0136\sym{***}&      0.0060         \\
+            &                     &    (0.0002)         &    (0.0040)         &    (0.0038)         \\
+\addlinespace
+PCI $\times$ UZB&                     &      0.0139\sym{***}&                     &                     \\
+            &                     &    (0.0037)         &                     &                     \\
+\addlinespace
+ln(RCA + 0.01) at t&      0.0157\sym{***}&      0.0144\sym{***}&      0.0240\sym{***}&      0.0171\sym{***}\\
+            &    (0.0002)         &    (0.0002)         &    (0.0027)         &    (0.0017)         \\
+\addlinespace
+World export growth&                     &                     &     -0.0153\sym{***}&     -0.0116\sym{***}\\
+            &                     &                     &    (0.0056)         &    (0.0038)         \\
+\addlinespace
+Neighbour share&                     &                     &      0.0295         &      0.0293\sym{**} \\
+            &                     &                     &    (0.0250)         &    (0.0129)         \\
+\midrule
+Density effect for UZB&      0.0737         &      0.1251         &                     &                     \\
+\quad s.e.  &      0.0108         &      0.0169         &                     &                     \\
+PCI effect for UZB&                     &      0.0139         &                     &                     \\
+\quad s.e.  &                     &      0.0037         &                     &                     \\
+Fixed effects&Country-year, product         &Country-year, HS2         &   Year, HS2         &Year, sector         \\
+Sample      &         All         &         All         &  Uzbekistan         &  Uzbekistan         \\
+Observations&   2,912,780         &   2,912,780         &      21,746         &      21,746         \\
+R$^2$       &       0.039         &       0.033         &       0.086         &                     \\
+\bottomrule
+\multicolumn{5}{l}{\footnotesize Dependent variable: 1 if RCA $<$ 0.5 at t-1 and t and RCA $\geq$ 1 at t+5.}\\
+\multicolumn{5}{l}{\footnotesize Standard errors clustered by country-product (1)-(2) or product (3)-(4).}\\
+\multicolumn{5}{l}{\footnotesize * p$<$0.10, ** p$<$0.05, *** p$<$0.01.}\\
+\end{tabular}
+}

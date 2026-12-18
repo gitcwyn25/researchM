@@ -1,0 +1,328 @@
+------------------------------------------------------------------------------------------------------------------------
+      name:  log_05_opportunities
+       log:  D:/Desktop/Article/stata/logs/05_opportunities.log
+  log type:  text
+ opened on:  11 Dec 2026, 01:07:04
+
+. *==============================================================================
+. * 05_opportunities.do  -  RQ4: where can Uzbekistan diversify next?
+. *
+. * Candidate products: not yet exported with comparative advantage in
+. * $LASTYEAR (RCA < 1), shown in the Atlas feasibility analysis, and not
+. * natural-resource products. Each is scored on three standardised criteria
+. *   density  - feasibility (closeness to existing capabilities)
+. *   PCI      - value (complexity of the product)
+. *   COG      - strategic value (new paths to other complex products)
+. * Two weightings are reported (the weights are a researcher choice; report
+. * both and discuss sensitivity in the paper):
+. *   balanced  : 0.50 density + 0.25 PCI + 0.25 COG
+. *   strategic : 0.25 density + 0.375 PCI + 0.375 COG
+. * Groups: relatedness-complexity quadrants (Balland et al., 2019), cut at the
+. * medians of the candidate products
+. *   Low-hanging fruit : density >= median, PCI >= median
+. *   Strategic bet     : density <  median, PCI >= p75 and COG >= p75
+. *   Safe bet          : density >= median, PCI <  median
+. *   Other             : everything else
+. *
+. * Outputs
+. *   figs/fig5_opportunities.pdf        opportunity map
+. *   tables/tab6_opportunities.tex      top 10 low-hanging fruit + top 10 strategic bets
+. *   data/work/uzb_opportunities.csv    full ranked list (appendix)
+. *==============================================================================
+. 
+. use "$WORK/panel_uzb.dta", clear
+
+. keep if year == $LASTYEAR
+(36,018 observations deleted)
+
+. merge m:1 product_id using "$WORK/products.dta", keep(master match) ///
+>     keepusing(product_name_short sector) nogen
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                             1,242  
+    -----------------------------------------
+
+. 
+. keep if export_rca < 1 & show_feasibility == 1 & natural_resource == 0
+(350 observations deleted)
+
+. drop if missing(density, pci, cog)
+(22 observations deleted)
+
+. display as text "Candidate products for Uzbekistan in $LASTYEAR: " _N
+Candidate products for Uzbekistan in 2024: 870
+
+. 
+. *------------------------------------------------------------------------------
+. * Scores
+. *------------------------------------------------------------------------------
+. foreach v in density pci cog {
+  2.     egen s_`v' = std(`v')
+  3. }
+
+. generate score_bal = 0.50 * s_density + 0.25  * s_pci + 0.25  * s_cog
+
+. generate score_str = 0.25 * s_density + 0.375 * s_pci + 0.375 * s_cog
+
+. label var score_bal "Opportunity score, balanced weights"
+
+. label var score_str "Opportunity score, strategic weights"
+
+. 
+. * The relatedness-complexity trade-off among Uzbekistan's candidate products
+. display as text _n "Correlation between density and PCI among candidates:"
+
+Correlation between density and PCI among candidates:
+
+. pwcorr density pci cog, sig
+
+             |  density      pci      cog
+-------------+---------------------------
+     density |   1.0000 
+             |
+             |
+         pci |  -0.7626   1.0000 
+             |   0.0000
+             |
+         cog |  -0.7638   0.8461   1.0000 
+             |   0.0000   0.0000
+             |
+
+. spearman score_bal score_str
+
+ Number of obs =     870
+Spearman's rho =       0.4064
+
+Test of H0: score_bal and score_str are independent
+    Prob > |t| =       0.0000
+
+. 
+. *------------------------------------------------------------------------------
+. * Groups (quadrants)
+. *------------------------------------------------------------------------------
+. quietly summarize density, detail
+
+. local d50 = r(p50)
+
+. quietly summarize pci, detail
+
+. local p50 = r(p50)
+
+. local p75 = r(p75)
+
+. quietly summarize cog, detail
+
+. local c75 = r(p75)
+
+. display as text "Cut-offs: density median = " %5.3f `d50' ///
+>     ", PCI median = " %5.2f `p50' ", PCI p75 = " %5.2f `p75' ", COG p75 = " %5.2f `c75'
+Cut-offs: density median = 0.163, PCI median =  0.39, PCI p75 =  0.82, COG p75 =  0.33
+
+. 
+. generate str18 group = "Other"
+
+. replace group = "Low-hanging fruit" if density >= `d50' & pci >= `p50'
+(86 real changes made)
+
+. replace group = "Safe bet"          if density >= `d50' & pci <  `p50'
+(357 real changes made)
+
+. replace group = "Strategic bet"     if density <  `d50' & pci >= `p75' & cog >= `c75'
+(143 real changes made)
+
+. 
+. display as text _n "Opportunities by sector and group"
+
+Opportunities by sector and group
+
+. tabulate sector group
+
+         Atlas sector |                    group
+            (1-digit) | Low-han..      Other   Safe bet  Strateg.. |     Total
+----------------------+--------------------------------------------+----------
+          Agriculture |        13         30        159          0 |       202 
+            Chemicals |        20         64         58         38 |       180 
+          Electronics |         6         24          1         13 |        44 
+            Machinery |        16         69         12         57 |       154 
+               Metals |        11         35         32         20 |        98 
+             Minerals |         2          0         11          0 |        13 
+                Stone |         7         20          8          8 |        43 
+             Textiles |         6         28         69          6 |       109 
+             Vehicles |         5         14          7          1 |        27 
+----------------------+--------------------------------------------+----------
+                Total |        86        284        357        143 |       870 
+
+. tabstat density pci cog, by(group) statistics(mean n) format(%6.3f)
+
+Summary statistics: Mean, N
+Group variable: group 
+
+           group |   density       pci       cog
+-----------------+------------------------------
+Low-hanging frui |     0.173     0.629     0.257
+                 |    86.000    86.000    86.000
+-----------------+------------------------------
+           Other |     0.142     0.525     0.256
+                 |   284.000   284.000   284.000
+-----------------+------------------------------
+        Safe bet |     0.197    -0.552     0.061
+                 |   357.000   357.000   357.000
+-----------------+------------------------------
+   Strategic bet |     0.130     1.167     0.422
+                 |   143.000   143.000   143.000
+-----------------+------------------------------
+           Total |     0.166     0.199     0.204
+                 |   870.000   870.000   870.000
+------------------------------------------------
+
+. 
+. *------------------------------------------------------------------------------
+. * Rankings: overall and within group
+. *------------------------------------------------------------------------------
+. gsort -score_bal
+
+. generate rank_bal = _n
+
+. gsort -score_str
+
+. generate rank_str = _n
+
+. * (ascending sort within group, so the best product gets rank 1)
+. bysort group (score_bal): generate grank_bal = _N - _n + 1
+
+. bysort group (score_str): generate grank_str = _N - _n + 1
+
+. sort rank_bal
+
+. 
+. export delimited hs4 product_name_short sector group density pci cog ///
+>     score_bal rank_bal score_str rank_str export_value ///
+>     using "$WORK/uzb_opportunities.csv", replace
+file D:/Desktop/Article/data/work/uzb_opportunities.csv saved
+
+. 
+. *------------------------------------------------------------------------------
+. * Fig. 5  Opportunity map: density (x) vs PCI (y), quadrants at the medians;
+. *         the five best products of each priority group are labelled (HS4)
+. *------------------------------------------------------------------------------
+. generate lab = hs4 if (group == "Low-hanging fruit" & grank_bal <= 5) | ///
+>                       (group == "Strategic bet"     & grank_str <= 5)
+(860 missing values generated)
+
+. * Label positions (clock) by rank, so labels of neighbouring points do not overlap
+. generate rk  = cond(group == "Low-hanging fruit", grank_bal, grank_str)
+
+. generate byte lpos = 12
+
+. replace lpos = 9 if rk == 1
+(4 real changes made)
+
+. replace lpos = 3 if rk == 3
+(4 real changes made)
+
+. replace lpos = 6 if rk == 5
+(4 real changes made)
+
+. twoway ///
+>     (scatter pci density if group == "Other",    msymbol(o) msize(small) mcolor(gs13)) ///
+>     (scatter pci density if group == "Safe bet", msymbol(o) msize(small) mcolor(gs9)) ///
+>     (scatter pci density if group == "Low-hanging fruit", ///
+>         msymbol(O) msize(medsmall) mcolor(navy%80)) ///
+>     (scatter pci density if group == "Strategic bet", ///
+>         msymbol(D) msize(medsmall) mcolor(maroon%80)) ///
+>     (scatter pci density if lab != "", msymbol(none) mlabel(lab) ///
+>         mlabsize(vsmall) mlabcolor(black) mlabvposition(lpos) mlabgap(*1.5)), ///
+>     xline(`d50', lpattern(dash) lcolor(gs10)) yline(`p50', lpattern(dash) lcolor(gs10)) ///
+>     xtitle("Density (closeness to Uzbekistan's current exports)") ///
+>     ytitle("Product Complexity Index", margin(medium)) ylabel(, angle(0)) ///
+>     legend(order(3 "Low-hanging fruit" 4 "Strategic bet" 2 "Safe bet" 1 "Other") ///
+>            rows(1) size(small)) ///
+>     note("Products with RCA < 1 in $LASTYEAR. Dashed lines: medians of density and PCI. Labels: HS4 codes of the top f
+> ive per group.", ///
+>          size(vsmall)) ///
+>     graphregion(color(white))
+
+. graph export "$FIGS/fig5_opportunities.pdf", replace
+file D:/Desktop/Article/manuscript/figs/fig5_opportunities.pdf saved as PDF format
+
+. graph export "$FIGS/fig5_opportunities.png", replace width(2000)
+file D:/Desktop/Article/manuscript/figs/fig5_opportunities.png saved as PNG format
+
+. 
+. *------------------------------------------------------------------------------
+. * Table 6  Panel A: top 10 low-hanging fruit (balanced score)
+. *          Panel B: top 10 strategic bets (strategic score)
+. *------------------------------------------------------------------------------
+. * Escape characters that LaTeX treats specially
+. generate name_tex = product_name_short
+
+. foreach c in "&" "%" "_" "#" {
+  2.     replace name_tex = subinstr(name_tex, "`c'", char(92) + "`c'", .)
+  3. }
+(4 real changes made)
+(6 real changes made)
+(0 real changes made)
+(0 real changes made)
+
+. * < and > print as other characters in LaTeX text mode: use math mode
+. replace name_tex = subinstr(name_tex, "<", "$<$", .)
+variable name_tex was str69 now str71
+(16 real changes made)
+
+. replace name_tex = subinstr(name_tex, ">", "$>$", .)
+(14 real changes made)
+
+. 
+. capture program drop writerows
+
+. program define writerows
+  1.     args fh grp rankvar scorevar
+  2.     preserve
+  3.     keep if group == "`grp'" & `rankvar' <= 10
+  4.     sort `rankvar'
+  5.     forvalues i = 1/`=_N' {
+  6.         file write `fh' (`rankvar'[`i']) " & " (hs4[`i']) " & " (name_tex[`i']) " & " ///
+>             (sector[`i']) " & " %5.3f (density[`i']) " & " %5.2f (pci[`i']) " & " ///
+>             %5.2f (cog[`i']) " & " %5.2f (`scorevar'[`i']) " \\" _n
+  7.     }
+  8.     restore
+  9. end
+
+. 
+. tempname fh
+
+. file open `fh' using "$TABLES/tab6_opportunities.tex", write replace
+
+. file write `fh' "\begin{tabular}{@{}r l p{0.36\linewidth} l r r r r@{}}" _n "\toprule" _n
+
+. file write `fh' "Rank & HS4 & Product & Sector & Density & PCI & COG & Score \\" _n "\midrule" _n
+
+. file write `fh' "\multicolumn{8}{@{}l}{\textit{Panel A. Low-hanging fruit (balanced score)}} \\" _n
+
+. writerows `fh' "Low-hanging fruit" grank_bal score_bal
+(860 observations deleted)
+
+. file write `fh' "\midrule" _n
+
+. file write `fh' "\multicolumn{8}{@{}l}{\textit{Panel B. Strategic bets (strategic score)}} \\" _n
+
+. writerows `fh' "Strategic bet" grank_str score_str
+(860 observations deleted)
+
+. file write `fh' "\bottomrule" _n "\end{tabular}" _n
+
+. file close `fh'
+
+. 
+. display as result "05_opportunities finished."
+05_opportunities finished.
+
+. 
+end of do-file
+      name:  log_05_opportunities
+       log:  D:/Desktop/Article/stata/logs/05_opportunities.log
+  log type:  text
+ closed on:  11 Dec 2026, 01:07:07
+------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,871 @@
+hs4,product_name_short,sector,group,density,pci,cog,score_bal,rank_bal,score_str,rank_str,export_value
+9401,Seats,Textiles,Safe bet,.20700002,.315,.185,.62537718,1,.31779724,293,11184307
+8708,Parts of motor vehicles,Vehicles,Low-hanging fruit,.18000001,.83200002,.345,.60516357,2,.69437218,52,76501232
+8607,Parts of railway locomotives,Vehicles,Low-hanging fruit,.17900002,.95899999,.30399999,.5645178,3,.6484735,73,121284
+8403,Central heating boilers,Machinery,Low-hanging fruit,.18300003,.84299999,.27700001,.55139947,4,.56851512,111,2918180
+8544,Insulated electrical wire,Electronics,Safe bet,.22399998,-.26300001,.066,.53916174,5,-.067718573,526,24020210
+7008,Multiple-walled insulating glass,Stone,Low-hanging fruit,.19999999,.55299997,.152,.53776681,6,.29187348,307,980058
+3601,Propellant powders,Chemicals,Low-hanging fruit,.18900001,.736,.22400001,.53193593,7,.44889891,194,0
+9403,Other furniture and parts,Textiles,Safe bet,.204,.18799999,.17200001,.52466959,8,.21194667,363,6492785
+4016,Other articles of vulcanized rubber,Chemicals,Low-hanging fruit,.18199998,.65799999,.301,.51995003,9,.53641182,130,3472329
+6406,Parts of footwear,Textiles,Safe bet,.22000003,-.22499999,.085000001,.51817274,10,-.038922086,507,1310618
+4009,Vulcanized rubber tubes,Chemicals,Low-hanging fruit,.18099999,.56400001,.324,.51278061,11,.54072767,126,1912150
+6206,Women's shirts,Textiles,Safe bet,.23699999,-.69599998,-.0089999996,.49980414,12,-.32266766,657,1436242
+7217,Wire of iron or nonalloy steel,Metals,Safe bet,.21399999,-.11,.111,.49936557,13,.023288883,474,827604
+4817,Letterstock,Agriculture,Safe bet,.199,.301,.183,.49784648,14,.24706295,340,219040
+1601,Sausages,Agriculture,Safe bet,.20099998,.352,.152,.49589324,15,.21399309,361,1819536
+8516,Electric heaters,Electronics,Low-hanging fruit,.18400002,.75,.24600001,.49358085,16,.46671712,176,31168174
+7308,"Structures and their parts, of iron or steel",Metals,Safe bet,.20499998,.131,.152,.49356449,17,.15021905,405,9689525
+7325,Other cast articles of iron or steel,Metals,Safe bet,.19400001,.33199999,.222,.48983032,18,.31038961,296,3908328
+7616,Other articles of aluminum,Metals,Low-hanging fruit,.18000001,.59399998,.308,.48218814,19,.50990897,143,3016467
+6204,Women's suits and pants,Textiles,Safe bet,.236,-.76499999,.0020000001,.48170117,20,-.33475214,661,21082329
+3814,Organic composite solvents and thinners,Chemicals,Safe bet,.20300001,.108,.164,.47492468,21,.15239936,402,319140
+8703,Cars,Vehicles,Low-hanging fruit,.17400002,.884,.308,.4739247,22,.58793473,104,3793711
+8530,Electric signal and traffic controls,Electronics,Strategic bet,.15399998,1.2640001,.43700001,.47384807,23,.88922423,3,196746
+6205,Men's shirts,Textiles,Safe bet,.24299997,-.98799998,-.037,.46546349,24,-.46459961,712,3212417
+7610,"Aluminum structures (bridges, towers etc)",Metals,Safe bet,.19599998,.38499999,.175,.4644222,25,.2421374,344,1989149
+4005,Compounded rubber,Chemicals,Low-hanging fruit,.16799998,1.028,.33399999,.46333325,26,.66246927,63,140315
+9404,Mattresses and bedding,Textiles,Safe bet,.22799999,-.37599999,-.0040000002,.46233562,27,-.2432387,623,1665615
+7326,Other articles of iron or steel,Metals,Low-hanging fruit,.18400002,.389,.292,.46037072,28,.41690198,220,4375905
+7321,Stoves and similar non-electric appliances of iron or steel,Metals,Safe bet,.204,.109,.14399999,.46025112,29,.11531901,427,6235412
+6114,"Other garments, knit",Textiles,Safe bet,.241,-.79699999,-.057,.45940718,30,-.44354403,703,2495597
+7214,"Other bars of iron, not further worked than forged",Metals,Safe bet,.25199997,-1.069,-.117,.45804033,31,-.61136603,751,8063053
+4006,Unvulcanized rubber rods,Chemicals,Low-hanging fruit,.17799997,.66399997,.29499999,.45236087,32,.49530897,154,32601
+7314,Cloth of iron or steel wire,Metals,Safe bet,.20999998,-.119,.119,.44854572,33,.0073400103,482,254171
+7606,Aluminum plates > 0.2 mm,Metals,Low-hanging fruit,.18199998,.62,.25999999,.44762951,34,.42793104,213,4861431
+8503,Parts for use with electric generators,Electronics,Low-hanging fruit,.171,.94300002,.30899999,.44692993,35,.59265345,98,79780
+3307,Toiletries,Chemicals,Safe bet,.20599997,.117,.111,.44311321,36,.059472162,458,2353178
+5609,"Articles of yarn, rope etc not elsewhere clasified",Textiles,Safe bet,.20099998,.15899999,.15000001,.43821338,37,.12747328,418,55870
+7216,Angles of iron or nonalloy steel,Metals,Safe bet,.222,-.465,.056000002,.43678144,38,-.19114907,596,7482885
+8448,Auxiliary machinery for use with knitting and textile machines,Machinery,Strategic bet,.16000003,.89600003,.419,.4329907,39,.7375164,36,2174311
+3606,Ferrocerium and other pyrophoric alloys,Chemicals,Low-hanging fruit,.19300002,.40000001,.18099999,.43246979,40,.23941876,346,0
+5911,Textile articles for technical use,Textiles,Strategic bet,.162,.96499997,.38,.42412612,41,.69407946,53,576155
+6211,Activewear,Textiles,Safe bet,.23199999,-.77499998,.0040000002,.42158991,42,-.36463812,670,3505616
+6403,Leather footwear,Textiles,Safe bet,.213,-.191,.083999999,.42081186,43,-.079471648,532,4055737
+2508,Clays,Minerals,Safe bet,.222,-.38600001,.029999999,.42012736,44,-.21613018,610,210673
+7007,Safety glass,Stone,Low-hanging fruit,.18199998,.495,.26499999,.41972351,45,.38607204,241,796124
+2105,Ice cream,Agriculture,Safe bet,.20700002,.125,.081,.41541028,46,.0028468203,484,346523
+8421,Centrifuges,Machinery,Low-hanging fruit,.16500002,.82599998,.37,.41494471,47,.63509649,79,6034656
+7019,Glass fibers,Stone,Low-hanging fruit,.18099999,.50700003,.26800001,.41255721,48,.3903926,238,1998525
+7228,Other bars and rods of other alloy steel,Metals,Safe bet,.18599999,.25600001,.26499999,.41229534,49,.3146489,294,93095
+8501,Electric motors and generators,Electronics,Low-hanging fruit,.16299999,.875,.37799999,.4106963,50,.65886474,67,1194003
+3909,Amino-resins,Chemicals,Strategic bet,.15899998,.92799997,.40700001,.40896934,51,.71655524,43,573311
+8442,Machinery for making printing components,Machinery,Low-hanging fruit,.171,.546,.35699999,.40652367,52,.53204405,134,323407
+8303,Safes,Metals,Low-hanging fruit,.18099999,.602,.24600001,.40644133,53,.38121873,245,2241
+7608,Aluminum tubes and pipes,Metals,Safe bet,.185,.368,.25,.40643501,54,.32092839,290,406871
+7309,"Tanks etc. > 300 liters, iron or steel",Metals,Safe bet,.19599998,-.021,.211,.40345013,55,.15067928,403,100941
+2806,Hydrochloric acid,Chemicals,Safe bet,.19499999,.237,.171,.40141821,56,.16270141,395,64807
+2102,Yeasts,Agriculture,Safe bet,.21899998,-.27700001,.027000001,.40129229,57,-.19917189,599,120098
+9305,Parts of military weapons,Machinery,Low-hanging fruit,.17900002,.84299999,.215,.39803535,58,.3987498,231,0
+9028,"Gas, liquid or electricity meters",Machinery,Low-hanging fruit,.176,.74900001,.26199999,.39675722,59,.44204348,200,1109882
+8302,"Base metal mountings, fittings and similar articles",Metals,Low-hanging fruit,.171,.79100001,.30399999,.39636138,60,.51680064,141,3448790
+7013,Glassware for interior decorative use,Stone,Low-hanging fruit,.17900002,.46599999,.285,.39632466,61,.39618376,233,684230
+8409,Parts suitable for use with spark-ignition engines,Machinery,Low-hanging fruit,.16900003,.63999999,.352,.39550731,62,.54565948,122,1294996
+1501,"Pig and poultry fat, rendered",Agriculture,Low-hanging fruit,.18099999,.69,.222,.39533961,63,.36456618,254,0
+8608,Railway track fixtures,Vehicles,Low-hanging fruit,.176,.69400001,.26899999,.39168501,64,.43443519,205,10718
+7310,"Tanks etc. < 300 liters, iron or steel",Metals,Safe bet,.19800001,.003,.178,.39084592,65,.10163212,434,39013
+9406,Prefabricated buildings,Textiles,Safe bet,.20200002,-.021,.142,.39027929,66,.040501222,465,1498818
+3809,Finishing agents,Chemicals,Low-hanging fruit,.18699998,.39399999,.214,.38989249,67,.26597464,324,891806
+6910,"Ceramic sinks, washbasins, and similar sanitary fixtures",Stone,Safe bet,.208,-.176,.11,.38874543,68,-.052220426,517,2697717
+6210,Garments made of textile felts and nonwoven fabric,Textiles,Safe bet,.22600001,-.61199999,.011,.3878566,69,-.32481724,658,349548
+5811,Quilted textile products,Textiles,Safe bet,.19199997,.26499999,.186,.38665992,70,.18577485,379,19923
+3208,"Paints and varnishes, nonaqueous",Chemicals,Safe bet,.18800002,.11,.255,.3860608,71,.2451562,341,1449675
+5801,Woven pile fabrics,Textiles,Low-hanging fruit,.16900003,.84799999,.30500001,.38387096,72,.52820498,137,437047
+5910,"Transmission belts or belting, of textile material",Textiles,Strategic bet,.14600003,1.181,.472,.38232011,73,.87249315,5,1837
+6807,Asphalt,Stone,Safe bet,.20099998,.022,.13699999,.37988362,74,.039978623,466,514126
+6212,Brassieres,Textiles,Safe bet,.23199999,-.66600001,-.045000002,.37890399,75,-.42866704,697,172115
+6201,"Men's overcoats, not knit",Textiles,Safe bet,.22100002,-.58700001,.048999999,.37663925,76,-.26629236,630,6281413
+6202,"Womens overcoats, not knit",Textiles,Safe bet,.213,-.417,.097000003,.37630317,77,-.14623468,569,5536516
+0909,"Anise, fennel, etc.",Agriculture,Safe bet,.23799998,-1.113,-.023,.37571856,78,-.523866,728,133070
+6217,Other clothing accesories,Textiles,Safe bet,.22000003,-.47299999,.035999998,.37434819,79,-.25465894,628,413213
+8433,Harvesting or agricultural machinery,Machinery,Low-hanging fruit,.16799998,.91799998,.29499999,.37361768,80,.52789599,138,471612
+2904,"Sulfonated, nitrated derivatives of hydrocarbons",Chemicals,Safe bet,.19499999,.29100001,.141,.37167621,81,.11808842,425,0
+3209,"Paints and varnishes, aqueous",Chemicals,Safe bet,.20499998,-.146,.122,.37004969,82,-.03505313,504,1209518
+3305,Hair products,Chemicals,Safe bet,.19599998,.156,.155,.36951932,83,.099783063,436,5945475
+8504,Electrical transformers,Electronics,Low-hanging fruit,.17000002,.63700002,.32499999,.36919117,84,.49111527,157,27484256
+8404,Auxiliary parts for use with boilers,Machinery,Low-hanging fruit,.16500002,.87199998,.329,.36642149,85,.56231165,115,0
+9402,"Medical, dental or veterinary furniture",Textiles,Strategic bet,.15600002,.884,.417,.3663075,86,.69777244,50,116904
+2803,Carbon,Chemicals,Safe bet,.19400001,.117,.17900001,.36436278,87,.12218826,423,36302
+4203,Leather apparel,Agriculture,Safe bet,.213,-.255,.057999998,.36364567,88,-.16522095,576,55386
+8538,Parts for electrical apparatus,Electronics,Strategic bet,.162,.86799997,.35699999,.36211497,89,.60106277,91,825273
+3004,"Medicaments, packaged",Chemicals,Low-hanging fruit,.17799997,.43399999,.27599999,.35867602,90,.35478169,261,13607808
+9303,Other firearms,Machinery,Other,.162,1.061,.31799999,.3582398,91,.59525001,96,0
+0404,Whey,Agriculture,Low-hanging fruit,.18400002,.41299999,.219,.35757196,92,.26270381,327,185204
+3920,"Other plates of plastics, noncellular and not reinforced",Chemicals,Safe bet,.199,-.088,.162,.356114,93,.034464225,470,5749317
+6805,Natural or artificial abrasive powder,Stone,Strategic bet,.162,.935,.34,.35557339,94,.59125036,100,1076
+8432,Machinery for soil preparation or cultivation,Machinery,Low-hanging fruit,.17799997,.43900001,.27200001,.3540872,95,.34789845,270,352980
+4819,Cardboard packing containers,Agriculture,Safe bet,.22000003,-.53399998,.034000002,.35406414,96,-.28508502,643,3892382
+5408,Woven fabrics of artificial filament yarn,Textiles,Low-hanging fruit,.17500001,.46799999,.296,.35312515,97,.3916654,236,440466
+7306,"Other tubes, pipes and hollow profiles of iron or steel",Metals,Safe bet,.22500002,-.51899999,-.022,.34958932,98,-.36714816,671,3147523
+8419,Equipment for temperature change of materials,Machinery,Other,.14999998,.79000002,.48300001,.348344,99,.76124901,27,2603022
+5511,"Yarn of synthetic staple fibers, for retail sale",Textiles,Safe bet,.213,-.046,.0060000001,.34478584,100,-.19351065,598,1240
+4911,Other printed matter,Agriculture,Safe bet,.18099999,.336,.255,.34459516,101,.28844953,311,3171723
+6303,Curtains,Textiles,Safe bet,.19,.163,.19599999,.34263656,102,.14987983,406,338151
+5510,"Yarn of artificial staple fibers, not for retail sale",Textiles,Low-hanging fruit,.18699998,.38999999,.183,.34221765,103,.19446237,375,669802
+8307,Flexible tubing of base metal,Metals,Strategic bet,.16100001,.972,.33399999,.34197748,104,.58592653,106,28036
+7213,Hot rolled bars of iron,Metals,Safe bet,.21100003,-.35800001,.082999997,.34185916,105,-.16776067,578,1678843
+4902,"Newspapers, journals and periodicals",Agriculture,Other,.16000003,.801,.375,.34001797,106,.59805727,94,1070
+2941,Antibiotics,Chemicals,Strategic bet,.15100002,1.325,.366,.33932412,107,.73264825,37,0
+2002,"Tomatoes, prepared or preserved",Agriculture,Safe bet,.22899997,-.80500001,-.018999999,.33334908,108,-.45178849,708,247562
+5902,Tire cord fabric,Textiles,Low-hanging fruit,.167,1.011,.25999999,.33234775,109,.48106107,167,0
+8434,Dairy machinery,Machinery,Low-hanging fruit,.16500002,.85699999,.30899999,.33214509,110,.51089704,142,57399
+5607,Twine and ropes of baste fibers,Textiles,Safe bet,.22500002,-.62,-.015,.33148527,111,-.39430425,682,298846
+6902,"Bricks, tiles and similar refractory ceramic constructional goods",Stone,Low-hanging fruit,.16399997,.62599999,.36199999,.33120272,112,.52455443,139,164896
+9306,Munitions of war,Machinery,Low-hanging fruit,.18400002,.64300001,.15800001,.3311494,113,.22307,354,56120
+5705,Other carpets,Textiles,Safe bet,.20200002,-.035,.105,.33076337,114,-.048772648,513,73096
+4415,Packing boxes,Agriculture,Safe bet,.20200002,-.029999999,.104,.33067855,115,-.048899885,515,2320737
+3816,Refractory cements,Chemicals,Low-hanging fruit,.16600001,.52499998,.36000001,.3297275,116,.4922007,156,32822
+1806,Chocolates,Agriculture,Safe bet,.20499998,-.20900001,.107,.32968155,117,-.095605344,541,10919405
+7208,"Flat-rolled iron, width > 600mm, hot-rolled, not clad",Metals,Safe bet,.17699999,.375,.27700001,.3283926,118,.32442656,287,2842823
+7220,Flat-rolled products of stainless steel of a width < 600 mm,Metals,Strategic bet,.13700002,1.505,.465,.32796866,119,.92659771,2,0
+1704,Confectionery sugar,Agriculture,Safe bet,.22100002,-.458,-.0080000004,.32760859,120,-.33983833,663,7758280
+8438,Machinery for the industrial preparation of food or drink,Machinery,Safe bet,.17900002,.382,.255,.32748705,121,.29292732,305,3532600
+4017,Hard rubber,Chemicals,Low-hanging fruit,.19,.458,.13,.32712188,122,.12660784,419,0
+0103,Swine,Agriculture,Low-hanging fruit,.16799998,1.1289999,.22400001,.32679901,123,.45766795,184,0
+0209,Pig and poultry fat,Agriculture,Low-hanging fruit,.17000002,.736,.27599999,.32367221,124,.42283684,217,0
+2007,"Jams, jellies and marmalades",Agriculture,Safe bet,.22600001,-.588,-.037,.32259142,125,-.42271504,694,1333459
+8212,Razors,Metals,Low-hanging fruit,.18900001,.51599997,.126,.32247803,126,.13471201,413,133504
+8301,Padlocks and locks,Metals,Low-hanging fruit,.16399997,.685,.34400001,.32089338,127,.50909042,144,519193
+9614,Smoking pipes,Machinery,Safe bet,.18599999,.34999999,.186,.32031965,128,.17668535,383,0
+4807,Uncoated composite paper,Agriculture,Low-hanging fruit,.171,.653,.27900001,.31973222,129,.40185687,229,169629
+2518,Dolomite,Minerals,Safe bet,.20899999,-.089000002,.037,.31886464,130,-.17211157,582,1507
+7010,Glass containers for conveyance,Stone,Safe bet,.20999998,-.484,.101,.31811649,131,-.18830383,594,7137979
+5404,"Synthetic monofilament >67 dtex, thickness < 1mm",Textiles,Safe bet,.167,.36300001,.37200001,.31691876,132,.45791757,183,7971
+7614,"Aluminum wire, not insulated",Metals,Safe bet,.199,-.184,.154,.3169063,133,-.02434732,499,46403
+8454,Machines used in metallurgy,Machinery,Strategic bet,.14899999,1.15,.40200001,.31365383,134,.7242837,41,0
+4011,New pneumatic tires of rubber,Chemicals,Safe bet,.18800002,.287,.17299999,.31309509,135,.1357076,411,14524600
+1108,Starches,Agriculture,Safe bet,.21200001,-.42300001,.066,.31299177,136,-.22613181,614,691576
+9304,"Other arms (air guns, truncheons, etc.)",Machinery,Low-hanging fruit,.16900003,.98900002,.23100001,.31271711,137,.42147419,218,69587
+0701,Potatoes,Agriculture,Safe bet,.21700001,-.50400001,.028999999,.30984554,138,-.30620205,649,650675
+8537,Electrical boards,Electronics,Low-hanging fruit,.16900003,.74900001,.273,.3077811,139,.41407022,223,9001754
+4823,Other paper cut to size,Agriculture,Safe bet,.18599999,.25400001,.19499999,.30663475,140,.15615803,397,496433
+8547,Insulating fittings for electrical machines,Electronics,Strategic bet,.15600002,.97000003,.359,.30359358,141,.60370153,89,1453
+4818,Toilet paper,Agriculture,Safe bet,.21200001,-.41999999,.057999998,.30183095,142,-.24287307,621,9492981
+8428,Other lifting machinery,Machinery,Strategic bet,.15499997,.866,.38699999,.30109689,143,.61502743,82,1193321
+8416,Furnace burners,Machinery,Low-hanging fruit,.16500002,.76700002,.30500001,.30064264,144,.46364337,179,104050
+8712,Bicycles,Vehicles,Safe bet,.17500001,.36500001,.28,.2999236,145,.31186306,295,466816
+8546,Electrical insulators of any material,Electronics,Strategic bet,.16000003,.82099998,.34400001,.29914239,146,.53674394,129,681400
+3917,Plastic tubes and fittings,Chemicals,Safe bet,.20200002,-.16,.106,.29685202,147,-.099639684,545,4330808
+2835,Phosphates,Chemicals,Safe bet,.185,.16,.21600001,.29646266,148,.15596984,398,129819
+8422,Dish washing machines,Machinery,Other,.15799999,.745,.37599999,.29551351,149,.56144148,116,9080739
+3506,Glues and adhesives,Chemicals,Low-hanging fruit,.16399997,.43799999,.373,.29445681,150,.46943551,173,1102260
+0604,Other parts of plants,Agriculture,Safe bet,.22799999,-.773,-.041999999,.29281387,151,-.49752134,720,2559
+4010,Conveyor belts of vulcanized rubber,Chemicals,Strategic bet,.15499997,.829,.38800001,.29211611,152,.60155624,90,152974
+8482,Ball or roller bearings,Machinery,Strategic bet,.14399999,1.108,.44499999,.29096198,153,.76559687,25,5382181
+8539,Electrical filament,Electronics,Strategic bet,.15399998,.926,.37799999,.2895129,154,.61272144,84,49034
+8535,Electrical apparatus for > 1k volts,Electronics,Strategic bet,.148,.98000002,.428,.28945744,155,.70305914,45,553952
+2828,Hyopchlorites,Chemicals,Safe bet,.20899999,-.405,.075999998,.28789371,156,-.21856797,612,16318
+3903,Polymers of styrene,Chemicals,Low-hanging fruit,.17199999,.61900002,.25400001,.2876364,157,.33864316,278,1685714
+5309,Woven fabrics of flax,Textiles,Low-hanging fruit,.16600001,.67000002,.30399999,.286731,158,.42770594,214,160470
+1509,Olive oil,Agriculture,Safe bet,.21399999,-.62300003,.066,.28647143,159,-.29605228,646,107651
+1904,Cereal foods,Agriculture,Safe bet,.213,-.433,.039999999,.28619382,160,-.28139871,641,1571694
+7612,"Aluminum containers, <300 liters",Metals,Safe bet,.199,-.134,.124,.2860311,161,-.070660129,528,2827
+8309,"Stoppers, caps and lids of metal",Metals,Safe bet,.20599997,-.148,.056000002,.28546447,162,-.17700097,585,1532727
+5603,Nonwoven textiles,Textiles,Other,.162,.551,.36500001,.28431916,163,.48436907,166,8029052
+8483,Transmission shafts,Machinery,Strategic bet,.14300001,.96799999,.477,.28427273,164,.77063298,23,2040768
+1905,Bakery products,Agriculture,Safe bet,.21200001,-.48800001,.059,.28406775,165,-.26951781,632,30175027
+2926,Nitrile-function compounds,Chemicals,Strategic bet,.12800002,1.5,.52600002,.28250226,166,.99402994,1,13460
+7303,Tubes of cast iron,Metals,Safe bet,.185,.19499999,.2,.28235671,167,.13481094,412,0
+8476,Automatic goods-vending machines,Machinery,Strategic bet,.14200002,1.212,.43599999,.27677321,168,.7744537,22,8398
+5606,Gimp yarn,Textiles,Other,.15799999,.96200001,.32100001,.27441612,169,.52979541,136,27187
+7302,Railway construction material of iron or steel,Metals,Strategic bet,.153,1.053,.354,.27438998,170,.60510707,87,47380
+4805,Other uncoated paper and paperboard,Agriculture,Safe bet,.18900001,.02,.18700001,.27354237,171,.061308555,455,6510033
+5906,Rubberized textile fabrics,Textiles,Strategic bet,.15100002,.94199997,.39399999,.27285719,172,.63294792,80,0
+7320,Springs of iron or steel,Metals,Strategic bet,.14899999,.87199998,.42699999,.27242953,173,.66244727,65,808452
+0406,Cheese,Agriculture,Safe bet,.19400001,.126,.116,.27232787,174,-.015864082,494,11611
+4812,Filter blocks of paper pulp,Agriculture,Low-hanging fruit,.16299999,.96799999,.26800001,.27189565,175,.45066381,190,0
+2921,Amine-function compounds,Chemicals,Strategic bet,.13599998,1.3430001,.46799999,.27150697,176,.85697609,6,520278
+8412,Other engines and motors,Machinery,Other,.15600002,.69499999,.389,.27072591,177,.55440009,118,399225
+4910,Calendars,Agriculture,Low-hanging fruit,.17199999,.44,.27399999,.26695225,178,.30761692,299,0
+5808,Braids in piece,Textiles,Safe bet,.19800001,-.133,.119,.26373771,179,-.089030221,535,33530
+8413,Pumps for liquids,Machinery,Other,.15600002,.54100001,.41299999,.26312971,180,.54300576,124,5962221
+0408,Egg yolks,Agriculture,Safe bet,.18800002,.193,.15700001,.26244327,181,.059729885,457,0
+3406,Candles,Chemicals,Low-hanging fruit,.17699999,.45199999,.21799999,.26162758,182,.22427902,353,205287
+2515,Marble,Minerals,Safe bet,.245,-1.721,-.055,.26092017,183,-.80155545,791,408829
+4404,Strips and other pieces of wood,Agriculture,Safe bet,.21100003,-.31400001,.02,.25973988,184,-.29093966,644,0
+8414,"Pumps, compressors, fans, etc.",Machinery,Strategic bet,.14600003,.847,.45100001,.25616923,185,.68326682,57,6732134
+0805,Citrus fruit,Agriculture,Safe bet,.24199998,-1.319,-.104,.25603062,186,-.76367879,780,4578352
+8701,Tractors,Vehicles,Other,.16100001,.58899999,.34900001,.25599313,187,.45695001,185,14565575
+5515,Other woven fabrics of synthetic staple fibers,Textiles,Safe bet,.18599999,.043000001,.20100001,.25586623,188,.080005206,446,1029613
+4811,"Cellulose wadding, coated",Agriculture,Low-hanging fruit,.17000002,.64499998,.248,.25585419,189,.3211098,289,1014898
+7209,"Flat-rolled iron, width > 600mm, cold-rolled, not clad",Metals,Safe bet,.176,.26199999,.25999999,.25578666,190,.23058766,349,1797854
+2621,Other slag and ash,Minerals,Low-hanging fruit,.171,.54299998,.257,.25553951,191,.3055678,300,24667
+3402,Cleaning products,Chemicals,Safe bet,.20499998,-.25400001,.066,.25537789,192,-.20706078,605,6544379
+3405,Polishes and creams,Chemicals,Low-hanging fruit,.17400002,.44,.245,.25355422,193,.257379,330,10723
+8528,Monitors and projectors,Electronics,Low-hanging fruit,.17699999,.49399999,.204,.25250745,194,.21059883,366,35264376
+8402,Steam boilers,Machinery,Low-hanging fruit,.16299999,.78799999,.28799999,.25092822,195,.41921264,219,107805
+1517,Margarine,Agriculture,Safe bet,.22500002,-.69800001,-.054000001,.25083539,196,-.51527905,726,4676479
+2106,Food preparations n.e.c.,Agriculture,Safe bet,.19499999,-.112,.13600001,.24999896,197,-.064427435,522,3986587
+5807,Labels and badges of textiles,Textiles,Safe bet,.18800002,-.085000001,.20100001,.24974452,198,.040681764,464,23231
+9508,Fairground amusements,Machinery,Low-hanging fruit,.167,.53399998,.29300001,.24675725,199,.35267532,263,293506
+4413,Densified wood,Agriculture,Safe bet,.19300002,-.013,.13500001,.2464045,200,-.039679162,508,0
+7215,Other bars and rods of iron or nonalloy steel,Metals,Safe bet,.19199997,.02,.138,.24518657,201,-.026435155,501,43935
+0403,Fermented milk products,Agriculture,Safe bet,.208,-.32600001,.041000001,.24265753,202,-.27135226,633,180094
+8455,Metal-rolling mills,Machinery,Strategic bet,.14700001,.89099997,.42300001,.24166691,203,.64644337,74,18883
+4901,"Books, brochures etc.",Agriculture,Safe bet,.18900001,.059,.15800001,.2410522,204,.012573285,477,300969
+6304,Other furnishing articles,Textiles,Safe bet,.208,-.48899999,.07,.24001832,205,-.27531105,637,1708970
+1514,"Rapeseed, colza or mustard oil,",Agriculture,Low-hanging fruit,.18199998,.41499999,.15899999,.23791708,206,.11336239,428,0
+7226,"Flat-rolled products of other alloy steel, width < 600 mm",Metals,Strategic bet,.13700002,1.33,.43799999,.23785463,207,.79142672,18,208943
+6903,Other refractory ceramic goods,Stone,Strategic bet,.14399999,1.09,.41299999,.23781958,208,.68588322,56,15902
+3212,"Pigments, nonaqueous",Chemicals,Other,.15799999,.67199999,.34999999,.23579758,209,.47186759,171,52296
+7114,Goldsmith and silversmith wares,Stone,Low-hanging fruit,.16399997,.824,.26100001,.23566084,210,.38124159,244,0
+3306,Dental hygiene products,Chemicals,Safe bet,.18400002,.25400001,.167,.23445719,211,.078031652,448,255501
+0409,Honey,Agriculture,Safe bet,.23299998,-.98100001,-.093000002,.2326695,212,-.66308868,759,55753
+3908,Polyamides,Chemicals,Strategic bet,.13499999,1.283,.463,.23193216,213,.81268388,11,1934376
+9033,Other parts for machines and appliances,Machinery,Low-hanging fruit,.16299999,.81300002,.27000001,.23098662,214,.38930026,239,52228
+3003,"Medicaments, not packaged",Chemicals,Other,.162,.847,.27200001,.22855157,215,.40071765,230,0
+5401,Synthetic sowing thread,Textiles,Safe bet,.19099998,-.14,.16599999,.22682589,216,-.038906146,506,65684
+8308,"Clasps, buckles etc. of metal",Metals,Low-hanging fruit,.16500002,.62199998,.28299999,.22653434,217,.35248095,265,11165
+2807,"Sulfiric acid, oleum",Chemicals,Safe bet,.19499999,-.133,.124,.22603351,218,-.10037561,547,0
+8480,Molding boxes for metal foundry,Machinery,Strategic bet,.14099997,.83700001,.48300001,.2260274,219,.71340585,44,1179918
+4808,Corrugated paper and paperboard,Agriculture,Safe bet,.18000001,.125,.22499999,.22470826,220,.12368916,421,18366
+8310,Sign plates and similar plates of base metal,Metals,Low-hanging fruit,.171,.47,.249,.22284776,221,.25653017,331,9829
+7225,"Flat-rolled products of other alloy steel, width > 600 mm",Metals,Strategic bet,.13800001,1.3660001,.41100001,.22258726,222,.75345564,30,16901
+6113,Garments knit with impregnated fibers,Textiles,Safe bet,.204,-.52399999,.104,.22086757,223,-.24375632,624,21119
+5207,Cotton yarn for retail sale,Textiles,Safe bet,.19,.081,.13,.22031721,224,-.03359919,503,115635
+2201,Waters,Agriculture,Safe bet,.21100003,-.417,.013,.22005039,225,-.35047385,667,716592
+3211,Prepared driers,Chemicals,Safe bet,.19,.171,.112,.21879019,226,-.035889715,505,11817
+3923,Packing lids,Chemicals,Safe bet,.20599997,-.43200001,.064000003,.21701758,227,-.27967131,639,21312743
+8451,Machinery for processing fabrics,Machinery,Other,.14999998,.76200002,.40000001,.21580012,228,.56243318,114,323020
+5701,"Carpets, knotted",Textiles,Safe bet,.19099998,-.222,.17399999,.21560591,229,-.055736117,518,42387
+5107,"Yarn of combed wool, not for retail sale",Textiles,Other,.15499997,.736,.354,.21472339,230,.4854672,164,68023
+4820,Notebooks,Agriculture,Safe bet,.21499997,-.47600001,-.02,.21407132,231,-.4197225,693,83362
+2839,Silicates,Chemicals,Safe bet,.20099998,-.145,.057999998,.21396619,232,-.20889752,607,347700
+8441,Other machinery for making paper,Machinery,Strategic bet,.14999998,.82800001,.38600001,.21347921,233,.5589518,117,294904
+6117,"Other clothing accesories, knit",Textiles,Safe bet,.21200001,-.708,.052999999,.21273339,234,-.37651938,674,396617
+5605,Metallised yarn,Textiles,Other,.15799999,.77399999,.31400001,.21064606,235,.43414029,206,0
+8536,Electrical apparatus for < 1k volts,Electronics,Other,.15700001,.69999999,.338,.21064393,236,.4492071,193,4226431
+1518,"Animal or vegetable fats and oils, processed",Agriculture,Safe bet,.199,-.14399999,.075000003,.20963231,237,-.18525833,591,465603
+6905,Architectural ceramic ornaments,Stone,Safe bet,.18099999,.14300001,.20100001,.20884548,238,.084824994,445,0
+8435,Machines for wine and juice production,Machinery,Other,.15399998,.773,.352,.20713286,239,.48915139,159,1482
+5402,Synthetic filament yarn,Textiles,Safe bet,.17699999,.28400001,.213,.20652622,240,.14162698,409,4779395
+8509,Electromechanical domestic appliances,Electronics,Other,.15399998,.89200002,.329,.20631485,241,.48792437,161,3105996
+8526,Radar,Electronics,Other,.15499997,.76899999,.34099999,.20455487,242,.4702144,172,431890
+0602,Other live plants,Agriculture,Safe bet,.22000003,-.78200001,-.02,.20273283,243,-.51208198,725,2653801
+1206,Sunflower seeds,Agriculture,Safe bet,.18900001,-.086000003,.15899999,.2014748,244,-.046792813,510,1438879
+1602,Other prepared or preserved meat,Agriculture,Safe bet,.19199997,-.0089999996,.113,.19943726,245,-.095059119,540,877415
+5608,Nets,Textiles,Safe bet,.20599997,-.34299999,.035,.19869247,246,-.30715895,650,23173
+3210,Other paints and varnishes,Chemicals,Safe bet,.18599999,-.0020000001,.169,.19507468,247,-.011182111,491,50137
+0401,Milk,Agriculture,Safe bet,.19999999,-.27599999,.079999998,.19481321,248,-.22255695,613,244192
+8903,Pleasure or sport boats,Vehicles,Low-hanging fruit,.16900003,.39399999,.264,.19369698,249,.242944,343,86050
+4821,Paper labels,Agriculture,Safe bet,.199,-.25999999,.086000003,.19328409,250,-.20978063,608,1133524
+4108,Chamois leather,Agriculture,Safe bet,.17799997,.107,.227,.19247064,251,.10547361,431,0
+2914,Ketones and quinones,Chemicals,Strategic bet,.13599998,1.286,.426,.19230238,252,.73816919,35,3379
+4411,Fiberboard of wood,Agriculture,Safe bet,.20300001,-.249,.043000001,.19212356,253,-.27180231,635,3378751
+4418,Wood carpentry for construction,Agriculture,Safe bet,.19999999,-.317,.083999999,.1892032,254,-.23097196,617,892305
+7205,Powders of iron or steel,Metals,Low-hanging fruit,.167,.47299999,.266,.1889396,255,.26594883,325,42664
+8484,Gaskets and similar joints of metal sheeting,Machinery,Other,.14399999,.60299999,.472,.18843095,256,.61180031,85,164692
+4302,Other tanned furskins,Agriculture,Safe bet,.19199997,.127,.079999998,.18842196,257,-.11158206,554,163259
+2309,Animal feed,Agriculture,Safe bet,.20300001,-.44600001,.075999998,.18585746,258,-.28120148,640,23987264
+8464,Machine tools for working stone,Machinery,Strategic bet,.14499998,.889,.40599999,.18543655,259,.59223866,99,62572
+5806,Narrow woven fabrics,Textiles,Safe bet,.18400002,.134,.156,.18394625,260,.0022652391,485,479083
+9032,Automatic regulating instruments,Machinery,Strategic bet,.148,.95700002,.36199999,.18385288,261,.54465228,123,607382
+2920,Esters of other inorganic acids of nonmetals,Chemicals,Strategic bet,.13599998,1.186,.43799999,.1819883,262,.72269809,42,44876
+1213,Cereal straw and husks,Agriculture,Safe bet,.18800002,-.169,.17,.17940557,263,-.064826667,523,0
+6216,Gloves,Textiles,Safe bet,.19800001,-.30399999,.094999999,.17926091,264,-.21574542,609,332448
+9025,"Thermometers, hydrometers etc.",Machinery,Strategic bet,.15100002,.83399999,.352,.17920426,265,.49246848,155,270693
+7224,Other alloy steel in primary form,Metals,Other,.15799999,.70499998,.30599999,.17908749,266,.38680243,240,0
+8475,Machines for assembling electric lamps,Machinery,Strategic bet,.125,1.579,.472,.17859972,267,.88338697,4,409745
+3926,Other articles of plastic,Chemicals,Other,.16000003,.42699999,.338,.17851351,268,.35580057,260,3368224
+6815,Articles of stone or of other mineral substances,Stone,Other,.15100002,.523,.41,.17817535,269,.4909251,158,4080517
+3204,Synthetic organic coloring matter,Chemicals,Low-hanging fruit,.16600001,.391,.28400001,.17766306,270,.26410401,326,1878507
+7219,Flat-rolled products of stainless steel of a width > 600 mm,Metals,Strategic bet,.13999999,1.347,.36399999,.17678139,271,.65460682,69,11789
+9003,"Frames for spectacles, goggles",Machinery,Strategic bet,.15200001,.84500003,.338,.1763718,272,.47314978,169,21142
+4802,Paper used for graphic purposes,Agriculture,Low-hanging fruit,.16500002,.64700001,.244,.17506453,273,.27527624,318,812223
+8427,Fork-lift trucks,Machinery,Strategic bet,.13300002,1.155,.46900001,.17453763,274,.75673211,28,3335809
+8417,Industrial furnaces,Machinery,Other,.14700001,.70599997,.41100001,.17124002,275,.54080302,125,458845
+4813,Cigarette paper,Agriculture,Safe bet,.18300003,.23999999,.13699999,.17038067,276,-.0030131186,489,243235
+7312,"Wire of iron or steel, not insulated",Metals,Safe bet,.176,.38699999,.178,.16808927,277,.099041581,437,205851
+0505,Feathers and down,Agriculture,Low-hanging fruit,.171,.43599999,.21799999,.16667387,278,.17226934,388,8879
+8408,Compression-ignition internal combustion piston engines,Machinery,Other,.14600003,.79500002,.40099999,.16637039,279,.54856861,119,743707
+7311,Containers for compressed or liquified gas,Metals,Safe bet,.19400001,-.38499999,.141,.16509438,280,-.17671433,584,512080
+5210,Woven fabrics of cotton of < 85% weighing < 200 g/m2,Textiles,Safe bet,.20300001,-.46200001,.064999998,.16480987,281,-.31277287,652,40669
+2103,Sauces and seasonings,Agriculture,Safe bet,.208,-.42699999,.0080000004,.16449976,282,-.38858891,680,949072
+1510,"Olive oil, blended",Agriculture,Safe bet,.18900001,.0070000002,.115,.16176277,283,-.10636085,551,0
+2905,Acyclic alcohols,Chemicals,Safe bet,.20999998,-.54699999,.0080000004,.16064362,284,-.42451316,695,123886
+8466,Parts and accessories for metal working machines,Machinery,Strategic bet,.12699997,1.308,.491,.16049048,285,.82608312,10,220504
+1404,Vegetable products n.e.c.,Agriculture,Safe bet,.25700003,-1.967,-.19599999,.16038132,286,-1.1332064,838,656519
+8406,Steam turbines,Machinery,Strategic bet,.139,.898,.447,.15912044,287,.64318538,75,0
+2618,Granulated iron or steel slag,Minerals,Low-hanging fruit,.16500002,.61900002,.23800001,.15812404,288,.24986549,338,0
+7222,Other bars and rods of stainless steel,Metals,Strategic bet,.13499999,.97299999,.472,.15762074,289,.70121676,47,0
+8531,Electric sound or visual signaling apparatus,Electronics,Other,.15799999,.81999999,.27000001,.15761884,290,.35459948,262,444857
+3902,Polymers of propylene,Chemicals,Safe bet,.17900002,.214,.17299999,.15678228,291,.036870189,469,11052919
+2817,Zinc oxide or peroxide,Chemicals,Safe bet,.18699998,-.112,.154,.15646134,292,-.084172092,534,568060
+8465,Machine tools for working wood,Machinery,Strategic bet,.148,.87400001,.359,.15583484,293,.50262523,146,402553
+7806,Other articles of lead,Metals,Safe bet,.19499999,-.207,.090999998,.15552488,294,-.20613855,604,4720
+8459,Machine tools for drilling by removing metal,Machinery,Strategic bet,.13099998,.89300001,.52399999,.15274552,295,.75418484,29,204730
+7221,"Bars of stainless steel, hot-rolled",Metals,Strategic bet,.12400001,1.725,.43599999,.15084338,296,.85682249,7,0
+4205,Other articles of leather,Agriculture,Safe bet,.19199997,-.126,.102,.14977622,297,-.16955069,580,14935
+3815,Catalytic preparations,Chemicals,Strategic bet,.14200002,.90600002,.40900001,.14954673,298,.58361399,107,10294454
+8460,Machines with grinding stones for finishing metal,Machinery,Strategic bet,.134,1.237,.426,.14828059,299,.70227653,46,33941
+6804,Grindstones,Stone,Strategic bet,.134,.89399999,.49000001,.14719409,300,.70064676,48,29183
+7418,Household articles of copper,Metals,Low-hanging fruit,.16399997,.54699999,.25400001,.14667691,301,.24776569,339,11187
+2903,Halogenated derivatives of hydrocarbons,Chemicals,Other,.15499997,.81699997,.29300001,.14608891,302,.38251546,243,26273
+2104,Soups and broths,Agriculture,Safe bet,.20999998,-.54699999,-.0020000001,.1456302,303,-.44703329,706,7836
+2529,Feldspar,Minerals,Safe bet,.23199999,-1.3839999,-.066,.14396527,304,-.78107506,786,36652
+5514,Woven fabrics of < 85% synthetic staple fibers weighing > 170 g/m2,Textiles,Safe bet,.18699998,-.18000001,.15800001,.14320222,305,-.10406077,550,185300
+2206,Other fermented beverages,Agriculture,Safe bet,.18400002,.097999997,.13500001,.14221919,306,-.060325343,521,1442
+5112,Woven fabrics of combed wool,Textiles,Other,.15600002,.69099998,.30399999,.14197856,307,.36127904,255,43258
+7318,Screws and similar articles of iron or steel,Metals,Strategic bet,.12699997,.91299999,.55299997,.14166962,308,.79785186,15,5546501
+3207,Prepared pigments,Chemicals,Low-hanging fruit,.16900003,.46700001,.215,.1408122,309,.16361685,394,1308468
+8446,Looms,Machinery,Strategic bet,.12800002,1.278,.47299999,.14003813,310,.78033376,21,155224
+4003,Reclaimed rubber,Chemicals,Safe bet,.18099999,.233,.138,.13975802,311,-.018806206,496,22044
+8431,Parts for use with hoists and excavation machinery,Machinery,Safe bet,.16299999,.213,.322,.13907549,312,.25143355,336,5150594
+3904,Polymers of vinyl chloride,Chemicals,Safe bet,.16299999,.28,.30899999,.13853922,313,.25062916,337,2821597
+2834,"Nitrites, nitrates",Chemicals,Safe bet,.18400002,.078000002,.13600001,.1380545,314,-.066572368,524,332517
+8485,"Machinery parts, not containing electrical features, n.e.c.",Machinery,Strategic bet,.13,.96600002,.50999999,.13733777,315,.74614316,33,47723
+3821,Prepared culture media for micro-organisms,Chemicals,Strategic bet,.13599998,1.136,.417,.13629505,316,.65415823,70,375886
+2308,Vegetable materials for animal feeding,Agriculture,Safe bet,.21600002,-.73799998,-.033,.13539973,317,-.55280071,737,341315
+9001,Optical fibers,Machinery,Strategic bet,.148,.91600001,.336,.13320261,318,.46867689,175,7677
+3914,Ion-exchangers based on polymers,Chemicals,Strategic bet,.12300003,1.493,.47799999,.13310382,319,.84528315,8,41252
+7020,Other articles of glass,Stone,Other,.153,.704,.32499999,.13197879,320,.39149028,237,26511
+3924,Plastic household articles,Chemicals,Safe bet,.204,-.56800002,.052999999,.13183381,321,-.37730697,675,7693248
+8462,Machine tools for molding and forging metals,Machinery,Other,.13499999,.79699999,.48800001,.13178119,322,.66245741,64,1765544
+6507,Headbands,Textiles,Safe bet,.16799998,.292,.252,.13171323,323,.16503927,393,0
+8510,Electric shavers and hair clippers,Electronics,Other,.14600003,1.229,.296,.13168228,324,.4965364,152,4295
+1003,Barley,Agriculture,Safe bet,.185,.212,.096000001,.13103318,325,-.092174351,538,0
+2815,Sodium hydroxide,Chemicals,Safe bet,.185,-.25600001,.184,.13056622,326,-.092874788,539,109299
+8439,Machinery for making paper,Machinery,Strategic bet,.12900001,1.323,.44800001,.13032317,327,.75069129,31,13305
+2907,"Phenols, phenol-alcohols",Chemicals,Strategic bet,.14300001,1.11,.34599999,.12782565,328,.53596234,132,198003
+7607,Aluminum foil < 0.2 mm,Metals,Other,.14999998,.55699998,.38,.12769641,329,.43027762,210,130837
+7609,Aluminum tube or pipe fittings,Metals,Other,.148,.79799998,.354,.12679721,330,.4590688,181,0
+4804,Uncoated kraft paper and paperboard,Agriculture,Safe bet,.19099998,.014,.07,.12632544,331,-.18965682,595,107948
+4301,Other raw furskins,Agriculture,Low-hanging fruit,.18000001,.403,.107,.12630767,332,-.023911741,498,0
+2917,Polycarboxylic acids,Chemicals,Other,.153,.92699999,.27900001,.1260933,333,.38266203,242,127074
+2934,Nucleic acids and their salts,Chemicals,Strategic bet,.13,1.794,.34599999,.12569124,334,.72867334,39,25704
+5909,Textile hosepiping and similar tubing,Textiles,Strategic bet,.148,.85699999,.34099999,.12399451,335,.45486474,187,1771
+9504,Games,Machinery,Strategic bet,.148,.85100001,.34099999,.12229471,336,.45231503,189,8538
+2809,Phosphoric acid etc.,Chemicals,Safe bet,.18699998,.122,.086999997,.12216394,337,-.13561819,565,8100
+3401,Soap,Chemicals,Safe bet,.23000002,-1.08,-.118,.12187913,338,-.78406429,787,3625928
+3804,Residual lyes,Chemicals,Low-hanging fruit,.16600001,.57499999,.212,.12169384,339,.1801502,381,0
+8481,Appliances for thermostatically controlled valves,Machinery,Strategic bet,.13800001,.861,.43799999,.1200562,340,.59965909,93,7036689
+4421,Other articles of wood,Agriculture,Safe bet,.19300002,-.33199999,.111,.11999907,341,-.2292873,615,1323129
+3911,Petroleum resins,Chemicals,Strategic bet,.12699997,1.105,.50199997,.11949503,342,.76458997,26,254949
+7507,Nickel tubes and pipes,Metals,Strategic bet,.12400001,1.402,.47600001,.11939073,343,.80964351,13,0
+6808,Panels of vegetable fibers,Stone,Low-hanging fruit,.16500002,.47999999,.23800001,.11874512,344,.19079711,378,145510
+7317,Nails and similar articles of iron or steel,Metals,Safe bet,.20599997,-.498,.0099999998,.11724718,345,-.42932689,701,454338
+4111,Composition leather,Agriculture,Safe bet,.16399997,.26300001,.287,.11576359,346,.20139571,373,0
+8511,Electrical ignition equipment,Electronics,Other,.14399999,.80900002,.384,.11467294,347,.5011633,148,567202
+7229,Wire of other alloy steel,Metals,Other,.14999998,.66900003,.34999999,.11438592,348,.41031188,225,21619
+1702,Other sugars,Agriculture,Safe bet,.17799997,.046,.185,.11213285,349,-.015033061,493,206153
+2823,Titanium oxides,Chemicals,Other,.153,.51899999,.345,.10959487,350,.35791442,259,0
+9005,Binoculars and telescopes,Machinery,Other,.14700001,.91000003,.331,.1089261,351,.44733211,196,0
+1902,Pasta,Agriculture,Safe bet,.21399999,-.77899998,-.023,.10865691,352,-.56277406,741,3538186
+4201,Saddlery and harnesses,Agriculture,Safe bet,.17299998,.050000001,.23199999,.10847827,353,.054835949,460,130355
+5111,Woven fabrics of carded wool,Textiles,Other,.15600002,.69199997,.28099999,.10773098,354,.30990767,297,3230
+5407,Woven fabrics of synthetic filament yarn,Textiles,Safe bet,.18699998,-.19599999,.13699999,.10714119,355,-.15815233,573,1619711
+2923,Quaternary ammonium salts and hydroxides,Chemicals,Other,.16100001,.33000001,.29699999,.10454821,356,.22978263,351,12088
+7613,Aluminum containers for compressed or liquefied gas,Metals,Strategic bet,.13999999,.917,.39700001,.10450606,357,.54619384,121,0
+9013,Liquid crystal devices,Machinery,Strategic bet,.134,1.251,.39399999,.10420382,358,.63616139,78,327985
+5508,Synthetic staple fibers sewing thread,Textiles,Safe bet,.20099998,-.47299999,.046,.10302716,359,-.37530604,673,49005
+4014,Rubber hygenic or pharmeceutical items,Chemicals,Low-hanging fruit,.17199999,.41999999,.167,.10064256,360,.058152385,459,0
+2811,Other inorganic acids,Chemicals,Safe bet,.17699999,-.164,.227,.10062592,361,-.017223459,495,1291104
+3810,Pickling preparations for metal surfaces,Chemicals,Strategic bet,.13099998,1.149,.44,.099157959,362,.67380351,61,0
+0104,Sheep,Agriculture,Safe bet,.23400003,-1.487,-.097000003,.09838447,363,-.87958717,804,0
+9029,Meters,Machinery,Other,.13999999,1.249,.33000001,.097972184,364,.53639305,131,419910
+7307,Tube or pipe fittings of iron or steel,Metals,Other,.14499998,.565,.40799999,.09664955,365,.4590582,182,224267
+3812,Stabilizers for rubber or plastic,Chemicals,Other,.14300001,.69199997,.40400001,.096483514,366,.48894912,160,352696
+2804,Silicon & rare gases,Chemicals,Safe bet,.18699998,-.16500001,.124,.096406087,367,-.17425498,583,456786
+1002,Rye,Agriculture,Other,.16100001,.70700002,.21799999,.092746809,368,.21208054,362,0
+2006,"Vegetables, fruits and nuts, preserved by sugar",Agriculture,Safe bet,.19499999,-.33399999,.072999999,.092521429,369,-.30064374,648,87118
+2501,Salt,Minerals,Safe bet,.22299999,-1.1,-.064000003,.091793865,370,-.72370046,772,1078411
+8208,Knives and blades for machines,Metals,Strategic bet,.12199998,1.0549999,.54299998,.091534138,371,.7979995,14,18870
+8545,Carbon articles for eletrical purposes,Electronics,Other,.14499998,.99900001,.322,.090486944,372,.44981429,191,11858
+7313,Barbed wire of iron or steel,Metals,Safe bet,.22000003,-1.0829999,-.037999999,.090434909,373,-.68052888,767,0
+6306,"Tents, tarpaulins, etc.",Textiles,Safe bet,.20099998,-.34099999,.011,.087875962,374,-.39803284,684,519116
+9507,Fishing and hunting equipment,Machinery,Safe bet,.18699998,0,.086999997,.087601155,375,-.18746237,593,1070
+6506,Other headgear,Textiles,Other,.14999998,.34,.39399999,.087238789,376,.36959118,250,142023
+3101,Animal or vegetable fertilizers,Chemicals,Safe bet,.20300001,-.62800002,.044,.086253613,377,-.43060726,702,46751
+2932,Heterocyclic compounds with oxygen hetero-atom(s) only,Chemicals,Strategic bet,.12800002,1.173,.45500001,.083267331,378,.69517756,51,12148
+9209,Parts of musical instruments,Machinery,Strategic bet,.13499999,.847,.44600001,.082889855,379,.58912039,103,0
+1001,Wheat and meslin,Agriculture,Safe bet,.18300003,.052000001,.114,.082589105,380,-.13470045,564,3448282
+3907,Polyacetals,Chemicals,Safe bet,.171,-.28299999,.29699999,.081586137,381,.044637747,463,4512790
+5506,"Synthetic staple fibers, processed",Textiles,Safe bet,.18599999,-.26100001,.141,.07966198,382,-.18430114,590,0
+8603,Self-propelled railway coaches,Vehicles,Strategic bet,.13800001,1.003,.384,.079212531,383,.53839356,127,0
+2845,Non-radioactive isotopes,Chemicals,Other,.16000003,.96499997,.17,.078704163,384,.20608656,370,57662
+1103,Cereal meals,Agriculture,Safe bet,.21700001,-.97600001,-.035999998,.078539968,385,-.65316039,757,164099
+8405,Water gas generators,Machinery,Safe bet,.17400002,.0020000001,.20999999,.07692115,386,-.0075706244,490,288576
+8520,Magnetic tape recorders,Electronics,Other,.14399999,1.0089999,.32100001,.076748624,387,.44427681,198,9473
+2826,Flourides,Chemicals,Other,.14499998,.92199999,.32699999,.07617943,388,.42835301,211,11543
+0910,Spices,Agriculture,Safe bet,.24199998,-1.714,-.15099999,.073563457,389,-1.0373795,823,148784
+1109,Wheat gluten,Agriculture,Other,.15100002,.57200003,.33000001,.071949743,390,.33158672,284,315629
+9612,Typewriter ribbons and ink pads,Machinery,Strategic bet,.14200002,.866,.36399999,.070654228,391,.46527523,178,169674
+7611,"Aluminum containers, >300 liters",Metals,Other,.15600002,.34099999,.322,.069847204,392,.25308201,334,0
+5512,Woven fabrics of > 85% synthetic staple fibers,Textiles,Safe bet,.16799998,.115,.244,.069558106,393,.071806595,451,125540
+8508,Vacuum cleaners,Electronics,Strategic bet,.13200003,1.192,.40200001,.069359839,394,.61403537,83,1542324
+8463,"Other machine tools for working metal, without removal",Machinery,Other,.13800001,.72799999,.42899999,.068864986,395,.52287227,140,58881
+9302,Revolvers and pistols,Machinery,Other,.15399998,.602,.292,.068607725,396,.2813637,314,0
+4416,"Casks, barrels, etc. of wood",Agriculture,Other,.16100001,.47799999,.245,.068407021,397,.17557085,385,9655
+0102,Bovine,Agriculture,Safe bet,.20099998,-.53100002,.033,.067078218,398,-.42922947,700,0
+6404,Textile footwear,Textiles,Safe bet,.18099999,-.114,.155,.066975221,399,-.12798041,561,2024007
+7009,Glass mirrors,Stone,Other,.14899999,.65499997,.33000001,.065322861,400,.35178727,266,631323
+4701,Mechanical woodpulp,Agriculture,Other,.14899999,1.017,.26100001,.064285368,401,.35023105,269,0
+3806,Rosin and resin acids,Chemicals,Safe bet,.18099999,.161,.101,.063810647,402,-.13272727,563,0
+2918,Carboxylic acids with additional oxygen function,Chemicals,Other,.14899999,.71399999,.317,.062520191,403,.34758326,271,39713
+8710,Tanks and other armored fighting vehicles,Vehicles,Other,.15399998,.76300001,.257,.061672293,404,.27096054,321,0
+5604,Rubber textiles,Textiles,Other,.14700001,.66799998,.345,.06138593,405,.37602186,247,484354
+8461,Other machine tools for planing and cutting metals,Machinery,Strategic bet,.11900002,1.311,.50400001,.060296983,406,.79635376,17,42559
+3919,Self-adhesive plastic sheets,Chemicals,Other,.13200003,.76099998,.477,.059857547,407,.59978199,92,228923
+4401,Fuel wood,Agriculture,Safe bet,.18699998,.086999997,.052000001,.059701405,408,-.229312,616,491490
+8713,Wheelchairs,Vehicles,Other,.14399999,1.12,.287,.057149455,409,.41487804,221,0
+3215,Ink,Chemicals,Other,.15700001,.472,.278,.055970624,410,.21719715,356,3845661
+5106,"Yarn of carded wool, not for retail sale",Textiles,Other,.15399998,.56099999,.29100001,.055491038,411,.26168865,328,117984
+1507,Soybean oil,Agriculture,Safe bet,.22899997,-1.2309999,-.125,.053520322,412,-.87153161,803,273350
+7615,Household articles of aluminum,Metals,Safe bet,.185,-.20999999,.124,.053517535,413,-.20844781,606,397042
+2912,Aldehydes,Chemicals,Strategic bet,.12599999,.99400002,.48800001,.051959798,414,.67835712,58,9378
+3505,Dextrins and other modified starches,Chemicals,Other,.16000003,.25,.287,.051800672,415,.16573133,392,216077
+2850,"Hydrides, nitrides, azides, silicides and borides",Chemicals,Strategic bet,.11900002,1.6619999,.43200001,.05163914,416,.78336704,20,0
+7315,Chain of iron or steel,Metals,Other,.14700001,.50300002,.36899999,.050673388,417,.35995305,256,32012
+3301,Essential oils,Chemicals,Safe bet,.222,-1.044,-.092,.050551116,418,-.77049458,782,1208
+7001,Cullet and other scraps of glass,Stone,Safe bet,.19800001,-.62599999,.07,.050504252,419,-.40888041,692,15424
+8207,Interchangeable tools for hand tools,Metals,Strategic bet,.125,.83099997,.52600002,.047762707,420,.68713146,55,452917
+2814,Ammonia,Chemicals,Safe bet,.21100003,-.98500001,.0049999999,.047124356,421,-.60986292,749,87031
+2003,"Mushrooms, prepared or preserved",Agriculture,Other,.15100002,.76899999,.27599999,.04668761,422,.29369351,304,3500
+2303,Starch residues,Agriculture,Safe bet,.18000001,.0040000002,.12899999,.046299875,423,-.14392342,567,0
+2101,Coffee extracts,Agriculture,Safe bet,.19999999,-.55199999,.033,.046058878,424,-.44568846,705,1909386
+6909,Ceramic wares for technical ware,Stone,Strategic bet,.12400001,1.498,.40900001,.045997709,425,.69955397,49,228438
+2916,Unsaturated acyclic monocarboxylic acids,Chemicals,Strategic bet,.139,.92699999,.366,.045727432,426,.47309589,170,152639
+8472,Other office machines,Machinery,Other,.14300001,.76499999,.35499999,.043598697,427,.40962189,227,591281
+2827,"Chlorides, bromides, iodides etc.",Chemicals,Safe bet,.18000001,-.373,.197,.0415865,428,-.15099348,570,509442
+0203,Pork,Agriculture,Other,.15399998,.55900002,.28200001,.041412346,429,.24057062,345,0
+7202,Ferroalloys,Metals,Safe bet,.21799999,-.88999999,-.086999997,.041405439,430,-.72393221,773,146681
+8437,Machinery for processing grain,Machinery,Safe bet,.17799997,-.167,.178,.041280229,431,-.12131199,558,153161
+5212,Other woven cotton fabrics,Textiles,Safe bet,.18699998,-.45699999,.142,.040706225,432,-.25780478,629,165953
+8424,Sprays and powder dispersers,Machinery,Other,.13700002,.713,.42300001,.040537447,433,.49545091,153,1425409
+0302,"Fish, excluding fillets",Agriculture,Safe bet,.22100002,-1.2309999,-.054000001,.039554775,434,-.77191901,784,0
+3823,Industrial monocarboxylic fatty acids,Chemicals,Other,.15600002,.273,.31400001,.038571995,435,.20616919,369,4039964
+1701,Sugarcane & sucrose,Agriculture,Safe bet,.23699999,-1.503,-.164,.038471699,436,-1.0146663,821,7690
+7017,"Laboratory, hygienic or pharmaceutical glassware",Stone,Strategic bet,.13,1.091,.41999999,.037629604,437,.59658092,95,1558
+9603,Brooms and mops,Machinery,Safe bet,.16500002,.145,.24699999,.037351176,438,.068706192,452,6142586
+4801,Newsprint,Agriculture,Other,.14700001,.81099999,.30199999,.037340283,439,.33995339,277,71254
+4903,Children's books,Agriculture,Other,.15399998,.546,.28099999,.036228061,440,.2327942,348,8122
+8410,"Hydraulic turbines, water wheels and regulators",Machinery,Other,.15899998,.206,.294,.034773897,441,.15526205,399,0
+4601,Products of plaiting materials,Agriculture,Safe bet,.22299999,-1.24,-.077,.032614201,442,-.81246996,795,0
+6901,"Bricks, blocks, and other ceramic goods",Stone,Safe bet,.19599998,-.40200001,.035,.031275913,443,-.40758204,689,0
+3808,"Insecticides, rodenticides, fungicides, etc.",Chemicals,Safe bet,.18099999,-.34299999,.17399999,.030624676,444,-.18250622,589,10015501
+3817,Mixed alkylbenzenes,Chemicals,Safe bet,.17199999,.199,.162,.030526221,445,-.047022127,511,0
+2931,Other organo-inorganic compounds,Chemicals,Strategic bet,.11900002,1.187,.50700003,.029671669,446,.7504158,32,227256
+9609,"Pencils, crayons, pastels, etc.",Machinery,Other,.162,.37200001,.229,.029425576,447,.10202868,432,0
+2203,Beer,Agriculture,Safe bet,.204,-.62599999,-.0070000002,.025321767,448,-.53707504,731,29014
+2915,Saturated acyclic monocarboxylic acids,Chemicals,Other,.14200002,.71499997,.36199999,.024873003,449,.39660338,232,99635
+8527,Reception apparatus for radio broadcasting,Electronics,Other,.14700001,.73900002,.30700001,.024449348,450,.32061699,291,513103
+8704,Motor vehicles for transporting goods,Vehicles,Safe bet,.16799998,.055,.22499999,.024034489,451,.0035211686,483,21500908
+3504,Peptones,Chemicals,Other,.14600003,.91500002,.28299999,.023208141,452,.3338252,283,32061
+1901,Malt extract,Agriculture,Safe bet,.19,-.34099999,.075999998,.019691467,453,-.3345378,660,1717672
+8201,Handtools for gardening,Metals,Other,.15899998,.31600001,.26300001,.019395471,454,.13219441,414,145197
+2940,"Other sugars, chemically pure",Chemicals,Strategic bet,.12400001,1.095,.46700001,.018905073,455,.65891504,66,0
+9027,Instruments for physical or chemical analysis,Machinery,Strategic bet,.11900002,1.1950001,.49599999,.015423268,456,.72904319,38,3032959
+2516,Granite,Minerals,Safe bet,.23400003,-1.544,-.142,.014675826,457,-1.0051501,820,326788
+3813,Preparations for fire extinguishers,Chemicals,Other,.148,.66100001,.30500001,.014419124,458,.29050165,309,5720
+4908,Transfers (decalcomanias),Agriculture,Other,.14399999,.62400001,.352,.014219172,459,.35048261,267,2702
+3910,Silicones in primary forms,Chemicals,Strategic bet,.11500001,1.179,.53799999,.013665915,460,.78668809,19,487404
+6505,"Hats, knit",Textiles,Safe bet,.19,-.53299999,.108,.013340533,461,-.34406421,665,3492970
+8457,Machining centers for working metal,Machinery,Strategic bet,.116,1.614,.44499999,.012347221,462,.76964003,24,64154
+2204,Wine,Agriculture,Safe bet,.18900001,-.146,.043000001,.010320969,463,-.33352357,659,3597125
+8203,"Pliers, pincers and other metal handtools",Metals,Other,.14899999,.574,.308,.0093458891,464,.26782182,323,8590
+2819,Chromium oxides and hydroxides,Chemicals,Low-hanging fruit,.17000002,.47400001,.116,.0092323795,465,-.048822891,514,13973
+3206,Other coloring matter,Chemicals,Other,.15499997,.60299999,.242,.0088938959,466,.17672294,382,5943796
+8479,Machines n.e.c.,Machinery,Strategic bet,.125,1.021,.46399999,.0085067153,467,.6282475,81,2402558
+2620,"Slag, ash and residues containing metals",Minerals,Safe bet,.19700003,-.72399998,.07,.0076707304,468,-.45806068,710,1374250
+3213,Artists' colors,Chemicals,Safe bet,.16600001,.315,.185,.0074991952,469,.0088582225,480,12620
+8467,"Tools for hand working, pneumatic, hydraulic motors",Machinery,Other,.13800001,.76499999,.38100001,.0072827339,470,.43049887,209,1069839
+8440,Bookbinding machinery,Machinery,Other,.139,.78399998,.36700001,.0067166835,471,.41457978,222,42856
+7207,Semifinished products of iron or nonalloy steel,Metals,Safe bet,.20300001,-.78299999,.018999999,.0048083067,472,-.5527752,736,3325031
+7415,Screws and similar articles of copper,Metals,Other,.139,.77100003,.368,.0045350939,473,.41130739,224,291836
+5905,Textile wall coverings,Textiles,Strategic bet,.13300002,1.0190001,.38100001,.0038904697,474,.50076133,150,1723
+3507,Enzymes,Chemicals,Other,.139,.63,.39399999,.0036244765,475,.40994146,226,367792
+7227,Bars of other alloy steel,Metals,Other,.14099997,.58200002,.38100001,.00064856559,476,.3753376,248,2360
+5307,Yarn of textile bast fibers,Textiles,Safe bet,.20300001,-.699,0,.000080138445,477,-.55986744,740,51929
+7505,"Nickel bars, wire etc.",Metals,Strategic bet,.11199999,1.591,.48100001,-.00040128827,478,.81079817,12,0
+8519,Sound reproducing apparatus,Electronics,Other,.139,1.1339999,.296,-.00072312355,479,.40342006,228,2603
+2401,Unmanufactured tobacco,Agriculture,Safe bet,.24000001,-1.869,-.152,-.001989603,480,-1.1205692,836,4698251
+0304,Fish fillets,Agriculture,Safe bet,.21899998,-1.089,-.089000002,-.0029043257,481,-.80546683,793,0
+8711,Motorcycles,Vehicles,Other,.15399998,.227,.315,-.0030994611,482,.17380291,386,708009
+4414,Wooden frames,Agriculture,Other,.15700001,.37900001,.255,-.0049073026,483,.12588026,420,12414
+3006,Pharmaceutical goods,Chemicals,Other,.14300001,.67799997,.33899999,-.0050700307,484,.33661881,280,8941
+1703,Molasses,Agriculture,Safe bet,.22899997,-1.402,-.132,-.0054336488,485,-.95996255,817,0
+3002,Serums and vaccines,Chemicals,Strategic bet,.12199998,1.209,.449,-.0059636235,486,.65175283,72,347395
+4102,Raw skins of sheep or lambs,Agriculture,Safe bet,.22100002,-1.688,.001,-.0073402226,487,-.84226155,798,0
+2521,Limstone,Minerals,Safe bet,.18900001,-.373,.074000001,-.0074468702,488,-.36017531,669,18879
+2849,Carbides,Chemicals,Other,.15100002,.579,.27500001,-.008641012,489,.21070057,365,50601
+8401,Nuclear reactors and related equipment,Machinery,Other,.13499999,1.192,.31900001,-.010041624,490,.44972318,192,0
+7218,Stainless steel in ingots,Metals,Other,.15600002,.602,.219,-.010849383,491,.13203712,415,106413
+9018,Medical instruments,Machinery,Other,.14600003,.71600002,.29699999,-.012150064,492,.28078789,316,2622890
+1401,Vegetable materials used for plaiting,Agriculture,Safe bet,.20499998,-.741,-.021,-.01320675,493,-.60993779,750,0
+8445,Machines for preparing textile fibers,Machinery,Other,.14399999,.505,.35600001,-.013488337,494,.30892137,298,1284754
+8426,Ships' derricks; cranes,Machinery,Other,.13999999,.28200001,.43799999,-.013835382,495,.36868167,251,1785534
+8468,Machinery for soldering,Machinery,Other,.13999999,.49000001,.398,-.014962368,496,.36699119,253,0
+8449,Machinery to manufacture felt,Machinery,Strategic bet,.12099999,1.4529999,.40700001,-.014964461,497,.65332162,71,0
+2205,"Wine, flavored",Agriculture,Safe bet,.17699999,.029999999,.113,-.015566647,498,-.19151232,597,0
+1104,Worked cereal grains,Agriculture,Safe bet,.208,-.94400001,-.015,-.016498029,499,-.66008556,758,124450
+9506,Sports equipment,Machinery,Other,.148,.55699998,.30399999,-.016545624,500,.24405454,342,355958
+3603,Detonators,Chemicals,Safe bet,.20300001,-.63700002,-.023,-.016886055,501,-.58531678,744,0
+7201,Pig iron,Metals,Safe bet,.20099998,-.48100001,-.033,-.017845318,502,-.55661476,739,0
+2208,Spirits < 80% alcohol,Agriculture,Safe bet,.19499999,-.46399999,.024,-.017873555,503,-.46623623,713,7287522
+5501,Synthetic filament tow,Textiles,Safe bet,.17500001,.071000002,.123,-.019077845,504,-.16663912,577,0
+8804,Parachutes,Vehicles,Other,.15100002,.74699998,.236,-.019598737,505,.19426399,376,0
+6914,Other ceramic articles,Stone,Other,.153,.26100001,.30700001,-.020547921,506,.16270022,396,33562
+8305,"Paper clips and similar office articles, of metal",Metals,Other,.14999998,.60600001,.271,-.02206815,507,.20563076,372,7178
+3303,Perfumes,Chemicals,Safe bet,.17000002,.075999998,.17,-.022449121,508,-.096345142,542,33515
+9618,Mannequins,Machinery,Safe bet,.17000002,.033,.177,-.024121687,509,-.09885399,544,30195
+7324,Sanitary ware and parts of iron or steel,Metals,Other,.15700001,.67699999,.185,-.025577433,510,.094875053,440,30043
+9021,Orthopedic appliances,Machinery,Other,.13700002,.79699999,.36300001,-.025745779,511,.39602607,234,3437851
+2902,Cyclic hydrocarbons,Chemicals,Other,.15499997,.56599998,.22499999,-.027111094,512,.12271546,422,101697
+4602,Basketwork,Agriculture,Safe bet,.204,-.98699999,.026000001,-.027405769,513,-.61616635,752,17279
+4012,Used pneumatic tires of rubber,Chemicals,Other,.162,.175,.228,-.027886173,514,.01606106,476,60206
+0804,"Avocados, pineapples, mangos, etc.",Agriculture,Safe bet,.24299997,-2.0150001,-.17200001,-.028168499,515,-1.2050476,850,2458918
+8458,Lathes for removing metal,Machinery,Strategic bet,.11799997,1.209,.47400001,-.028710961,516,.67791277,59,535410
+0812,"Fruits and nuts, provisionally preserved",Agriculture,Safe bet,.208,-.87800002,-.035999998,-.029328287,517,-.67933095,765,147866
+2209,Vinegars,Agriculture,Safe bet,.16900003,.018999999,.186,-.029645821,518,-.092070192,537,17640
+4013,Rubber inner tubes,Chemicals,Safe bet,.16799998,.071999997,.185,-.031203084,519,-.07933519,531,0
+2306,Solid vegetable oil and fat residues,Agriculture,Safe bet,.21600002,-.98500001,-.097999997,-.032163054,520,-.80414492,792,964883
+1214,Forage products,Agriculture,Safe bet,.19099998,-.62900001,.085000001,-.033317298,521,-.42912096,698,14428
+8443,Printers and copiers,Machinery,Strategic bet,.12699997,.86400002,.44499999,-.034357145,522,.53381169,133,2631159
+9602,Worked vegetable or mineral carving material,Machinery,Safe bet,.167,.20100001,.168,-.035250012,523,-.070335582,527,0
+2301,"Flours of fish, for animal feed",Agriculture,Safe bet,.22500002,-1.346,-.124,-.037837982,524,-.9482891,815,55420
+8478,Machinery for preparing tobacco,Machinery,Safe bet,.18300003,-.234,.086999997,-.038971402,525,-.31704122,653,252432
+6214,"Shawls, scarves, etc.",Textiles,Safe bet,.18300003,-.53799999,.14399999,-.039518535,526,-.31786191,654,289003
+8420,"Calendering or other rolling machines, other than for metals or glass",Machinery,Strategic bet,.11699998,1.001,.51599997,-.039651275,527,.67657226,60,60073
+7003,"Glass, cast or rolled",Stone,Other,.15499997,.37400001,.252,-.040968709,528,.10192904,433,518158
+2942,Other organic compounds,Chemicals,Low-hanging fruit,.16500002,.51200002,.125,-.041840956,529,-.050082006,516,1517
+8533,Electrical resistors,Electronics,Strategic bet,.12800002,1.108,.38100001,-.046246618,530,.50090665,149,18648
+2928,Organix derivatives of hydrazine,Chemicals,Strategic bet,.12199998,1.336,.398,-.046552807,531,.59086907,101,1928
+4809,Carbon paper,Agriculture,Other,.162,.182,.213,-.048423205,532,-.014744489,492,0
+4810,"Paper and paperboard, coated with kaolin",Agriculture,Other,.14700001,.73799998,.25799999,-.049399801,533,.20984326,367,2345691
+8211,Knife sets,Metals,Strategic bet,.13,1.0369999,.37200001,-.049733117,534,.46553683,177,48400
+0201,Beef,Agriculture,Safe bet,.18699998,-.35800001,.063000001,-.049853012,535,-.39364362,681,9009
+9107,Time switches,Machinery,Strategic bet,.13,1.0420001,.37,-.051319242,536,.46315765,180,0
+3703,Photographic paper,Chemicals,Other,.13800001,1.211,.257,-.052531295,537,.34077781,276,0
+8477,Machinery for working rubber or plastics,Machinery,Strategic bet,.11699998,.99199998,.509,-.052710384,538,.65698361,68,3958495
+4105,Tanned sheepskins,Agriculture,Safe bet,.23799998,-2.1960001,-.105,-.054207116,539,-1.1687545,844,130681
+1522,Degras and wax residues,Agriculture,Safe bet,.18599999,-.36399999,.071000002,-.05461207,540,-.38571221,679,57454
+4303,Furskin apparel,Agriculture,Safe bet,.17000002,.11,.142,-.05485446,541,-.14495315,568,79200
+1107,Malt,Agriculture,Safe bet,.18000001,-.21600001,.103,-.05506137,542,-.29596528,645,0
+4504,Agglomerated cork,Agriculture,Safe bet,.167,.226,.15000001,-.055191636,543,-.10024802,546,1284
+3818,Chemical elements for electronics,Chemicals,Strategic bet,.111,1.821,.41100001,-.055405885,544,.74336123,34,0
+8209,"Articles for utensils, of cermet",Metals,Strategic bet,.10500002,1.636,.50599998,-.055610031,545,.83347595,9,2400080
+2919,Phosporic esters,Chemicals,Strategic bet,.11199999,1.793,.40599999,-.055775106,546,.72773743,40,0
+4806,Transparent paper,Agriculture,Other,.14200002,.91500002,.27000001,-.056590177,547,.27440861,319,0
+2910,Epoxides,Chemicals,Strategic bet,.11400002,1.563,.426,-.060766637,548,.69010925,54,2741
+2831,Dithionites and sulfoxylates,Chemicals,Other,.153,.31799999,.26899999,-.061450794,549,.1013459,435,0
+8204,Wrenches,Metals,Other,.13700002,.72899997,.352,-.061525077,550,.34235716,275,41358
+2939,Vegetable alkaloids,Chemicals,Other,.15200001,.221,.29699999,-.061963432,551,.11564694,426,0
+1004,Oats,Agriculture,Safe bet,.16500002,.303,.15099999,-.062016085,552,-.080344699,533,63337
+8471,Computers,Machinery,Strategic bet,.13099998,1.029,.35499999,-.062452376,553,.43138799,207,6315962
+9026,Instruments for measuring properties of liquids or gases,Machinery,Other,.12800002,.73699999,.44,-.062772289,554,.47611812,168,6101687
+8803,Parts of other aircraft,Vehicles,Safe bet,.16399997,.056000002,.207,-.062987253,555,-.066730559,525,1848740
+4002,Synthetic rubber,Chemicals,Other,.16100001,.35499999,.18000001,-.064026341,556,-.023079189,497,1599788
+7002,Glass balls,Stone,Strategic bet,.12,1.409,.39199999,-.065019906,557,.59330845,97,0
+0902,Tea,Agriculture,Safe bet,.23199999,-1.911,-.106,-.065388322,558,-1.0951054,832,468048
+2925,Carboxyimide-function compounds,Chemicals,Strategic bet,.12599999,1.0700001,.39500001,-.06613414,559,.50121623,147,0
+8601,Electric trains,Vehicles,Other,.13599998,.93000001,.32100001,-.066193953,560,.35042471,268,0
+7006,Worked glass,Stone,Strategic bet,.13099998,1.0089999,.35600001,-.066617072,561,.42514095,215,701963
+3407,Modeling pastes,Chemicals,Strategic bet,.13,.92400002,.382,-.066732734,562,.44003743,202,0
+3604,Fireworks,Chemicals,Other,.15399998,.48699999,.223,-.067564592,563,.077105217,449,0
+4402,Wood charcoal,Agriculture,Safe bet,.23100001,-1.757,-.127,-.068358094,564,-1.0844902,830,41775
+9014,Navigational instruments,Machinery,Other,.13499999,.71499997,.36899999,-.070109367,565,.35962158,257,9882
+6402,Other footwear of rubber or plastics,Textiles,Safe bet,.18699998,-.63999999,.102,-.071191669,566,-.42565161,696,3154020
+3602,"Prepared explosives, except gunpowder",Chemicals,Safe bet,.21799999,-1.23,-.097999997,-.071431875,567,-.89318818,805,0
+2810,Oxides of boron; boric acids,Chemicals,Safe bet,.19499999,-.64999998,.023,-.072068989,568,-.54752934,734,11214
+4409,Wood shaped along its edges,Agriculture,Safe bet,.20300001,-.88800001,-.014,-.07448265,569,-.67171162,761,79605
+7113,Jewelry of precious metal,Stone,Safe bet,.17400002,-.035999998,.116,-.074970521,570,-.23540813,618,24742892
+0402,"Milk, concentrated",Agriculture,Safe bet,.20599997,-.972,-.028999999,-.075590134,571,-.71858287,771,208142
+8714,Parts of motorcycles or wheelchairs,Vehicles,Other,.148,.50599998,.273,-.077535607,572,.15256956,401,45049
+9606,Buttons,Machinery,Safe bet,.16600001,-.19499999,.22400001,-.078432217,573,-.12003889,557,26920
+8453,Machinery for preparing leather,Machinery,Other,.15600002,.37400001,.21699999,-.078444824,574,.030643962,473,290517
+4109,Patent leather,Agriculture,Safe bet,.17000002,.057999998,.13600001,-.078594193,575,-.18056275,587,0
+7223,Wire of stainless steel,Metals,Strategic bet,.11900002,1.217,.42899999,-.078934103,576,.58750713,105,510911
+2816,Hydroxides or peroxides of magnesium,Chemicals,Other,.13999999,1.057,.248,-.079531796,577,.27013707,322,0
+8521,Video recording apparatus,Electronics,Other,.13599998,.64600003,.36399999,-.082093865,578,.32657486,285,247965
+3701,Photographic plates,Chemicals,Strategic bet,.11900002,1.237,.42300001,-.082276076,579,.5824942,108,37311
+1515,Other vegetable fats and oils,Agriculture,Safe bet,.21899998,-1.478,-.068999998,-.083081782,580,-.92573297,812,128111
+8411,Gas turbines,Machinery,Other,.14600003,.505,.289,-.083937421,581,.17310685,387,35572356
+8805,Aircraft launching gear,Vehicles,Safe bet,.171,.142,.106,-.084767163,582,-.2048922,602,2103
+3822,Diagnostic or laboratory reagents,Chemicals,Strategic bet,.125,1.166,.37400001,-.085535377,583,.48718435,162,889017
+8540,"Thermionic, cold cathode or photocathode tubes",Electronics,Strategic bet,.11500001,1.258,.45699999,-.08556205,584,.63784611,77,0
+8515,Electric soldering machines,Electronics,Other,.11900002,.64999998,.53100002,-.086429045,585,.57626474,109,98396
+1105,Potato flour,Agriculture,Other,.16100001,-.085000001,.248,-.08658772,586,-.056921262,519,6071
+4202,Trunks or cases,Agriculture,Safe bet,.17400002,-.127,.125,-.087238871,587,-.25381064,627,6700482
+5109,"Yarn of wool or animal hair, for retail sale",Textiles,Other,.162,.081,.206,-.087546058,588,-.073428765,529,0
+1209,Seeds used for sowing,Agriculture,Safe bet,.20300001,-.99900001,-.0020000001,-.087913036,589,-.69185722,769,1021914
+6803,Worked slate,Stone,Other,.15600002,.63200003,.162,-.087926865,590,.016420901,475,11576
+4406,Wooden railway ties,Agriculture,Safe bet,.17299998,-.39199999,.184,-.088805437,591,-.24108961,619,2912
+2004,"Other vegetables, frozen",Agriculture,Safe bet,.16600001,.086000003,.164,-.088905051,592,-.13574815,566,70547
+8902,Fishing vessels,Vehicles,Safe bet,.17799997,-.227,.102,-.089819916,593,-.3179622,655,0
+1505,Wool grease,Agriculture,Other,.13999999,.64300001,.31900001,-.090223297,594,.25409982,333,0
+3906,Acrylic polymers,Chemicals,Other,.13700002,.56599998,.36300001,-.091188438,595,.29786211,302,5410075
+3905,Polymers of vinyl acetate,Chemicals,Other,.13999999,.58499998,.329,-.091641381,596,.25197268,335,1018412
+3202,Synthetic tanning substances,Chemicals,Safe bet,.16799998,-.098999999,.177,-.091658384,597,-.17001814,581,26949
+1205,Rape or colza seeds,Agriculture,Safe bet,.16900003,.037999999,.141,-.091823518,598,-.18533674,592,10701
+3805,Turpentines,Chemicals,Safe bet,.17799997,-.066,.07,-.092251331,599,-.32160932,656,0
+3403,Lubricants,Chemicals,Other,.12699997,.76300001,.42500001,-.092997417,600,.4458513,197,1609152
+9613,Cigarette lighters,Machinery,Other,.14999998,.60799998,.223,-.093566,601,.098383993,438,6899
+5502,Artificial filament tow,Textiles,Other,.14200002,.44999999,.33199999,-.095242195,602,.21643059,357,0
+3001,Heparin for therapeutic use,Chemicals,Other,.14099997,.69400001,.29499999,-.096737191,603,.22925898,352,0
+3918,Plastic floor coverings,Chemicals,Other,.13700002,.79500002,.31600001,-.096875474,604,.28933156,310,6271171
+8543,Electrical machines with individual functions n.e.c.,Electronics,Strategic bet,.12400001,1.03,.40200001,-.097096801,605,.48491222,165,1057056
+0303,"Frozen fish, excluding fillets",Agriculture,Safe bet,.23199999,-1.875,-.134,-.097227097,606,-1.1428636,841,1125203
+8456,Machines for working materials by laser and similar means,Machinery,Strategic bet,.10299999,1.916,.44400001,-.099509686,607,.79776734,16,112436
+3304,Make-up preparations,Chemicals,Safe bet,.16399997,.106,.17299999,-.099867843,608,-.12205144,559,562584
+1604,Prepared or preserved fish,Agriculture,Safe bet,.21200001,-1.227,-.057999998,-.10094917,609,-.84704322,799,13958
+1102,Cereal flours,Agriculture,Safe bet,.22299999,-1.355,-.146,-.10355815,610,-1.0167285,822,0
+8525,"Transmission apparatus for radio, telephone and TV",Electronics,Other,.14700001,.71600002,.226,-.10367537,611,.1284299,417,3857019
+2922,Oxygen-function amino-compounds,Chemicals,Other,.13599998,.90100002,.30000001,-.10593788,612,.29080883,308,393770
+8425,Pulleys and winches,Machinery,Other,.13499999,.41999999,.39899999,-.10864304,613,.30182108,301,295975
+5903,Textile fabrics impregnated with plastics,Textiles,Other,.14099997,.76800001,.273,-.10880238,614,.2111612,364,197884
+2901,Acyclic hydrocarbons,Chemicals,Other,.16100001,.20999999,.177,-.1096091,615,-.091453329,536,4338
+4703,"Chemical woodpulp, soda or sulfate",Agriculture,Safe bet,.167,.36199999,.088,-.10974588,616,-.18207939,588,35521
+9607,Slide fasteners,Machinery,Other,.15499997,.20900001,.237,-.1102336,617,-.0019683135,488,68119
+8518,Microphones,Electronics,Other,.13499999,.84200001,.315,-.11520255,618,.29198182,306,439599
+6603,Parts of umbrellas or walking sticks,Textiles,Other,.14399999,.72600001,.24600001,-.11602639,619,.15511428,400,0
+2909,Ethers,Chemicals,Other,.14899999,.38999999,.259,-.11634739,620,.079281911,447,27971
+8202,Handsaws,Metals,Strategic bet,.11900002,1.1799999,.41100001,-.11644039,621,.53124774,135,89875
+7304,"Tubes, seamless, of iron or steel",Metals,Other,.15799999,.12800001,.21699999,-.11799701,622,-.058824312,520,474868
+5907,"Other textile fabrics impregnated, coated or covered",Textiles,Other,.13499999,1.0470001,.273,-.12018211,623,.28451246,313,0
+9007,Cinematographic cameras and projectors,Machinery,Other,.148,.43000001,.25799999,-.12158667,624,.086492971,443,0
+1516,"Vegetable fats, hydrogenated",Agriculture,Safe bet,.20899999,-.95700002,-.093000002,-.12221566,625,-.83373207,797,4768
+9011,Optical microscopes,Machinery,Strategic bet,.116,1.322,.41,-.12292382,626,.56673348,112,42033
+8534,Electronic printed circuits,Electronics,Other,.125,1.267,.33000001,-.12298101,627,.43101588,208,958
+0708,Legumes,Agriculture,Safe bet,.23000002,-1.888,-.131,-.12654597,628,-1.1567019,843,28427
+9020,Other breathing appliances and gas masks,Machinery,Other,.12800002,.787,.38800001,-.12667702,629,.38026103,246,8095
+8447,Knitting machines,Machinery,Other,.13599998,.63999999,.33500001,-.1273326,630,.25871673,329,217588
+8444,"Machines to extrude, cut manmade textile fibres",Machinery,Strategic bet,.11299998,1.633,.37799999,-.12807089,631,.60422373,88,10646
+8709,Work trucks,Vehicles,Other,.14099997,.54299998,.30000001,-.13200897,632,.17635132,384,12789
+6504,Hats,Textiles,Safe bet,.17900002,-.55299997,.124,-.13407576,633,-.39941689,686,0
+9031,Measuring instruments,Machinery,Strategic bet,.11900002,1.077,.41800001,-.13511102,634,.50324178,145,4518686
+8517,Telephones,Electronics,Other,.13800001,.73400003,.29100001,-.13662045,635,.2146441,360,7292388
+3501,Casein,Chemicals,Other,.16000003,.361,.14,-.13745025,636,-.11814505,556,0
+1520,Glycerol,Agriculture,Safe bet,.171,.033,.090999998,-.13816717,637,-.28499222,642,1480
+2524,Asbestos,Minerals,Safe bet,.19199997,-.46599999,-.026000001,-.13871819,638,-.6022923,746,0
+2813,Sulfides of nonmetals,Chemicals,Other,.13599998,.986,.26100001,-.14040963,639,.2391012,347,0
+3803,Tall oil,Chemicals,Other,.14899999,.78799999,.16599999,-.14321826,640,.038975589,468,0
+5810,Embroidery in the piece,Textiles,Safe bet,.17799997,-.421,.103,-.14327908,641,-.39815095,685,4153
+1504,Fish oils,Agriculture,Safe bet,.204,-1.163,-.018999999,-.14482728,642,-.79229861,789,0
+2908,Derivatives of phenols,Chemicals,Other,.12199998,1.587,.28400001,-.14659715,643,.44080257,201,0
+9113,Watch straps,Machinery,Other,.13999999,.62900001,.28299999,-.14823788,644,.16707794,391,0
+8003,Tin bars and wire,Metals,Other,.15399998,.234,.21699999,-.14824796,645,-.04391982,509,0
+0210,Preserved meat,Agriculture,Other,.15399998,.294,.204,-.15076731,646,-.047698855,512,62169
+4705,Semichemical woodpulp,Agriculture,Low-hanging fruit,.16399997,.40900001,.081,-.152151,647,-.20047617,600,0
+3913,Natural polymers,Chemicals,Other,.13599998,.61199999,.32100001,-.15628386,648,.21528988,359,0
+5301,"Flax, raw or processed",Textiles,Safe bet,.16799998,-.184,.148,-.15927796,649,-.27144751,634,0
+8532,Electrical capacitors,Electronics,Other,.12599999,1.164,.31400001,-.16111258,650,.35874856,258,1809
+9202,"Musical instruments, string",Machinery,Other,.13999999,.84200001,.234,-.16146043,651,.14724411,407,128585
+9608,Pens,Machinery,Other,.13099998,.65899998,.35800001,-.16276991,652,.28091168,315,5323
+8304,"Paper trays and similar office equipment, of base metal",Metals,Other,.14200002,.40099999,.292,-.16917767,653,.10552739,430,0
+5211,Woven fabrics of cotton of < 85% weighing > 200 g/m2,Textiles,Safe bet,.176,-.53100002,.126,-.17005137,654,-.40816939,690,421779
+8415,Air conditioners,Machinery,Other,.13599998,.78500003,.27900001,-.17032906,655,.19422206,377,10649098
+9009,Electrostatic photo-copyers,Machinery,Strategic bet,.11900002,1.017,.403,-.17462929,656,.44396436,199,1483233
+7014,Signaling glassware,Stone,Strategic bet,.11000001,1.177,.461,-.17785496,657,.5747577,110,0
+8205,Hand tools n.e.c.,Metals,Other,.13499999,.419,.35299999,-.1779881,658,.1978035,374,490126
+7115,Other articles of precious metals,Stone,Other,.13999999,.72399998,.245,-.17837524,659,.12187189,424,0
+8506,Primary cells and primary batteries,Electronics,Other,.14399999,.377,.27000001,-.1788664,660,.060854264,456,114585
+9611,Hand-operated stamps,Machinery,Other,.125,1.08,.32800001,-.17896107,661,.34704578,273,0
+3201,Vegetable tanning extracts,Chemicals,Safe bet,.19300002,-.91500002,.021,-.18028659,662,-.67971575,766,0
+9405,Lamps,Textiles,Other,.14200002,.60900003,.244,-.18231538,663,.085820824,444,783654
+8210,"Hand-operated appliances, food preparation, <10kg",Metals,Other,.14499998,.829,.17200001,-.18287572,664,.039770301,467,4357
+3802,Activated carbon,Chemicals,Safe bet,.17400002,-.25,.082999997,-.18514135,665,-.40066436,688,282560
+3811,Anti-knock,Chemicals,Other,.14399999,.60699999,.222,-.18577151,666,.050496601,461,512862
+8507,Batteries,Electronics,Other,.12599999,.76599997,.37200001,-.18678874,667,.32023433,292,5790199
+0204,Lamb,Agriculture,Safe bet,.208,-1.3609999,-.050000001,-.18718171,668,-.91611111,809,0
+2506,Quartz,Minerals,Safe bet,.21899998,-1.8890001,-.061000001,-.18750793,669,-1.0823722,828,192772
+4702,"Chemical woodpulp, dissolving grade",Agriculture,Other,.15200001,.44800001,.17,-.18832448,670,-.07389465,530,0
+9106,Apparatus for measuring intervals of time,Machinery,Other,.13800001,.741,.255,-.18868572,671,.13654619,410,1123
+2935,Sulfonamides,Chemicals,Other,.12900001,1.569,.189,-.18883243,672,.2719579,320,0
+6813,Friction material and articles thereof,Stone,Other,.14399999,.233,.28999999,-.18963499,673,.044701375,462,38779
+9004,Glasses,Machinery,Other,.14200002,.583,.244,-.18968122,674,.074772052,450,56138
+3302,Mixtures of odoriferous subtances,Chemicals,Safe bet,.16299999,-.119,.16500001,-.19069141,675,-.2432168,622,532151
+7305,"Other tubes and pipes, diameter > 406.4 mm, of iron or steel",Metals,Other,.16100001,-.0080000004,.162,-.19388898,676,-.21787314,611,68571
+0101,Horses,Agriculture,Other,.13999999,.49599999,.27700001,-.19492501,677,.09704724,439,91178
+9006,Photographic cameras,Machinery,Strategic bet,.12300003,.92199999,.36700001,-.1953104,678,.35266185,264,3232
+8906,Other vessels,Vehicles,Safe bet,.16299999,.192,.103,-.19566789,679,-.25068152,626,0
+6308,Needlecraft sets of woven fabric and yarn,Textiles,Low-hanging fruit,.16900003,.412,0,-.19755806,680,-.34393856,664,3132
+9022,X-ray machines,Machinery,Strategic bet,.10699999,1.155,.48199999,-.1977703,681,.59009552,102,711471
+9207,"Musical instruments, electric",Machinery,Strategic bet,.12300003,1.036,.34299999,-.19904625,682,.34705806,272,0
+8602,Other rail locomotives,Vehicles,Other,.162,-.17900001,.18000001,-.20023936,683,-.24246871,620,12528
+3203,Coloring matter of animal or vegetable origin,Chemicals,Other,.14499998,.018999999,.31200001,-.20216197,684,.010840911,478,1260
+7508,Other articles of nickel,Metals,Other,.12099999,1.225,.32499999,-.20266731,685,.37176734,249,0
+7804,Lead foil <2mm,Metals,Other,.12599999,1.0549999,.30199999,-.21000862,686,.2854045,312,0
+8007,Other articles of tin,Metals,Other,.139,.66600001,.244,-.21137807,687,.08743766,442,0
+9010,"Apparatus and equipment for photographic laboratories, n.e.c.",Machinery,Strategic bet,.102,1.949,.37200001,-.21332747,688,.64211071,76,0
+2820,Manganese oxides,Chemicals,Safe bet,.167,-.308,.145,-.21398139,689,-.33843264,662,13874
+7316,Anchors of iron or steel,Metals,Safe bet,.171,-.28,.098999999,-.21482982,690,-.39998618,687,0
+3502,Albumins,Chemicals,Other,.13999999,.366,.287,-.21674079,691,.064323567,454,0
+7506,Nickel plates,Metals,Strategic bet,.10000002,1.862,.40599999,-.21706906,692,.66663826,62,0
+7117,Imitation jewelry,Stone,Other,.153,.197,.18799999,-.21733904,693,-.13248646,562,7792
+2929,Isocyanates,Chemicals,Strategic bet,.111,1.034,.44999999,-.21981184,694,.49675232,151,0
+2801,Iodine,Chemicals,Safe bet,.18400002,-.89600003,.081,-.22045507,695,-.60433674,747,385896
+7903,Zinc powders,Metals,Safe bet,.20499998,-1.478,-.022,-.22350135,696,-.92537969,811,0
+2936,Vitamins,Chemicals,Other,.12099999,.71700001,.40599999,-.22497575,697,.3383047,279,4709
+8505,Electromagnets,Electronics,Strategic bet,.10699999,1.337,.42899999,-.22578061,698,.54808009,120,4623
+2933,Heterocyclic compounds with nitrogen hetero-atom(s) only,Chemicals,Other,.12800002,1.5089999,.185,-.22690591,699,.22991768,350,1096926
+2937,Hormones,Chemicals,Other,.12099999,1.487,.259,-.22753093,700,.33447191,282,0
+4420,"Wood marquetry, ornaments, etc.",Agriculture,Safe bet,.18099999,-.66799998,.061999999,-.2295987,701,-.57284129,742,41372
+3819,Hydraulic fluids,Chemicals,Other,.13700002,.47099999,.28799999,-.23070282,702,.088590533,441,75162
+1605,Prepared aquatic invertibrates,Agriculture,Safe bet,.19999999,-1.107,-.048999999,-.2342836,703,-.86620218,802,23342
+4101,Raw hides of bovines or equines,Agriculture,Safe bet,.20599997,-1.39,-.056000002,-.23454642,704,-.9570173,816,0
+0908,Nutmeg,Agriculture,Safe bet,.20300001,-1.076,-.086000003,-.23584002,705,-.91374767,808,0
+0305,Preserved fish,Agriculture,Safe bet,.22100002,-1.803,-.13,-.23659575,706,-1.1861448,846,450712
+0301,Live Fish,Agriculture,Safe bet,.19300002,-1.115,.02,-.2384482,707,-.76695824,781,868450
+9110,"Clock movements, complete, unassembled",Machinery,Strategic bet,.11299998,1.285,.36899999,-.24017197,708,.43607214,204,0
+8423,Weighing machinery,Machinery,Other,.12800002,.52999997,.359,-.2430245,709,.20573983,371,415466
+2832,Sulfites,Chemicals,Safe bet,.16600001,-.62699997,.19499999,-.24435742,710,-.3689267,672,51890
+5310,Woven fabrics of jute or of other textile bast fibers,Textiles,Safe bet,.19800001,-1.196,-.018999999,-.24459714,711,-.85153246,801,0
+5004,Silk yarn,Textiles,Other,.13700002,.74900001,.22499999,-.24652956,712,.064850405,453,58370
+1005,Corn,Agriculture,Safe bet,.20099998,-1.257,-.039999999,-.24819669,713,-.90214181,807,74482
+6814,Mica articles,Stone,Other,.12400001,.59299999,.382,-.25092643,714,.25416774,332,0
+0206,Edible offal,Agriculture,Safe bet,.17299998,-.40799999,.078000002,-.2524806,715,-.48660237,718,50055
+1106,Flour of dried legumes,Agriculture,Safe bet,.213,-1.589,-.101,-.25299209,716,-1.0901775,831,81784
+4412,Plywood,Agriculture,Safe bet,.19700003,-1.043,-.044,-.25385553,717,-.85035008,800,2399340
+9019,Therapy applicances,Machinery,Other,.13200003,.85500002,.25,-.2543169,718,.12852028,416,112081
+4907,Unused stamps,Agriculture,Safe bet,.20499998,-1.506,-.039999999,-.25845793,719,-.97781456,819,238127
+9503,Toys,Machinery,Other,.14700001,.273,.205,-.26070616,720,-.10711627,553,5287110
+8430,"Other moving, excavating or boring machinery",Machinery,Safe bet,.171,-.68699998,.14399999,-.26257312,721,-.47160113,714,3563171
+7323,Household articles of iron or steel,Metals,Other,.15600002,.111,.14300001,-.26405248,722,-.24776751,625,6148650
+3702,Photographic film in rolls,Chemicals,Other,.11500001,1.39,.31200001,-.26586092,723,.36739784,252,0
+5406,Synthetic filament yarn for retail sale,Textiles,Other,.14600003,.285,.20900001,-.26637119,724,-.10054377,548,0
+8429,"Self-propelled bulldozers, excavators and road rollers",Machinery,Other,.15899998,-.35600001,.199,-.2670691,725,-.29750246,647,2690892
+8604,Railway service vehicles,Vehicles,Other,.14600003,.237,.21699999,-.26795894,726,-.1029254,549,394387
+5901,Stiffened textiles,Textiles,Safe bet,.16600001,-.52999997,.15899999,-.27092552,727,-.40877885,691,250810
+2906,Cyclic alcohols,Chemicals,Other,.125,.49599999,.37599999,-.27234477,728,.20697026,368,3191
+9030,Instruments for measuring electricity,Machinery,Strategic bet,.10900003,1.007,.44,-.27261436,729,.44768849,195,292475
+5303,Textile bast fibers,Textiles,Safe bet,.21799999,-2.079,-.071999997,-.27291995,730,-1.1954203,848,35989
+4704,"Chemical woodpulp, sulfite",Agriculture,Other,.13099998,.91000003,.236,-.27482504,731,.112829,429,0
+9024,Machines for testing the mechanical properties of materials,Machinery,Other,.116,.801,.40599999,-.27652931,732,.33632523,281,299012
+9002,Lenses and other optical elements,Machinery,Strategic bet,.10799998,1.202,.41,-.27748179,733,.45545828,186,31642
+2840,Borates,Chemicals,Safe bet,.17400002,-.32699999,.035,-.27902004,734,-.54148239,732,0
+4408,Sheets for veneering for plywood,Agriculture,Safe bet,.20200002,-1.425,-.041000001,-.28222179,735,-.96825039,818,11859
+9111,Watch cases and parts,Machinery,Other,.12300003,1.127,.27000001,-.28286383,736,.22133169,355,0
+2927,"Diazo-, azo-, or azoxy-compounds",Chemicals,Other,.11900002,1.224,.29100001,-.28413624,737,.27970392,317,0
+2825,"Metal base oxides, n.e.c.",Chemicals,Safe bet,.16600001,-.29699999,.106,-.28448743,738,-.4291217,699,1252
+2812,Halides of nonmetals,Chemicals,Strategic bet,.10000002,1.581,.414,-.284666,739,.56524289,113,0
+2924,Carboxyamide-function compounds,Chemicals,Strategic bet,.10900003,1.237,.38800001,-.28552482,740,.42832285,212,5707
+9208,"Other musical instruments, n.e.c.",Machinery,Other,.139,.68699998,.19,-.28650123,741,-.025247116,500,0
+9017,Drafting tables and machines,Machinery,Strategic bet,.10500002,.86199999,.498,-.28689617,742,.48654675,163,11041
+3205,Color lakes,Chemicals,Other,.15499997,-.018999999,.162,-.28742707,743,-.26775849,631,0
+7319,Articles for sewing of iron or steel,Metals,Other,.125,.75700003,.31600001,-.28848356,744,.18276206,380,0
+3707,Chemical preparations for photographic uses,Chemicals,Other,.111,1.575,.30199999,-.28874442,745,.39335346,235,75677
+9012,"Microscopes, other than optical",Machinery,Strategic bet,.10100001,1.6900001,.37799999,-.29276446,746,.53802514,128,0
+4816,Other carbon paper,Agriculture,Other,.14700001,-.071000002,.24699999,-.29510549,747,-.15871528,574,0
+9205,"Musical instruments, wind",Machinery,Strategic bet,.10500002,1.1339999,.43900001,-.29841733,748,.46926498,174,0
+8541,Semiconductor devices,Electronics,Other,.134,.565,.255,-.29882768,749,.031614151,471,1166888
+8705,Special purpose motor vehicles,Vehicles,Other,.14300001,-.264,.31999999,-.30046558,750,-.1064745,552,624756
+0510,Animal products used in pharmaceuticals,Agriculture,Safe bet,.21200001,-1.5650001,-.13,-.30480176,751,-1.1528221,842,0
+1210,Hop cones,Agriculture,Other,.13300002,.61400002,.249,-.30902392,752,.031389751,472,0
+8306,"Ornaments, statuettes, etc. of metal",Metals,Other,.14600003,.15000001,.204,-.3121236,753,-.16917242,579,11303
+6215,"Ties, bow ties and cravats",Textiles,Other,.14600003,-.057,.23899999,-.31822005,754,-.17831707,586,0
+8522,Parts and accessories for video or sound equipment,Electronics,Strategic bet,.10600001,1.513,.34400001,-.31860358,755,.42391559,216,0
+4106,Tanned skins of other animals,Agriculture,Safe bet,.21799999,-2.1670001,-.088,-.32187197,756,-1.2688483,853,0
+8907,Other floating structures,Vehicles,Safe bet,.16500002,-.479,.124,-.32409412,757,-.47346175,715,9942
+8473,Parts and accessories for office machines,Machinery,Strategic bet,.11199999,1.163,.34599999,-.32433563,758,.32489666,286,412546
+8470,"Cash registers, calculators, etc.",Machinery,Other,.13300002,.71200001,.22,-.32479933,759,.0077266628,481,0
+9206,"Musical instruments, percussion",Machinery,Other,.15700001,-.51999998,.211,-.32565445,760,-.35524046,668,2553
+2843,Compounds of precious metals,Chemicals,Strategic bet,.10399997,1.2410001,.40900001,-.32821527,761,.43963897,203,208409
+6913,Ornamental ceramic articles,Stone,Other,.14600003,.032000002,.20999999,-.33654514,762,-.20580472,603,92356
+4419,Wooden kitchenware,Agriculture,Other,.15499997,-.167,.155,-.33986509,763,-.34641552,666,145901
+2842,Other salts of acids,Chemicals,Strategic bet,.11000001,1.133,.35800001,-.34495848,764,.32410234,288,0
+1006,Rice,Agriculture,Safe bet,.20700002,-1.635,-.093999997,-.34593537,765,-1.1391716,839,901341
+5105,"Wool, combed",Textiles,Safe bet,.16799998,-.88099998,.154,-.34773108,766,-.55412716,738,0
+0906,Cinnamon,Agriculture,Safe bet,.18099999,-.66100001,-.021,-.35222703,767,-.75678378,778,5930
+0205,Horse meat,Agriculture,Safe bet,.17199999,-.60699999,.057999998,-.35395446,768,-.62374312,755,0
+2302,Cereal residues,Agriculture,Safe bet,.227,-2.3610001,-.164,-.35530281,769,-1.4546263,860,255198
+8452,Sewing machines,Machinery,Other,.13800001,.213,.242,-.35778636,770,-.11710478,555,187346
+5513,Woven fabrics of < 85% synthetic staple fibers weighing < 170 g/m2,Textiles,Safe bet,.18000001,-.71600002,-.0080000004,-.36336118,771,-.75841504,779,0
+8206,Retail tool sets,Metals,Other,.13599998,.39300001,.223,-.36545846,772,-.098472059,543,3606
+0410,"Edible animal products, n.e.c.",Agriculture,Safe bet,.16299999,.106,.0049999999,-.36716342,773,-.5079248,723,3489
+4905,Maps,Agriculture,Other,.15899998,.33399999,0,-.37035826,774,-.45243618,709,11299
+3705,"Photographic film, developed",Chemicals,Strategic bet,.088,2.256,.347,-.37487006,775,.6107794,86,0
+5804,Lace and net fabrics,Textiles,Safe bet,.17299998,-.428,0,-.37525135,776,-.67075849,760,12256
+5516,Woven fabrics of artificial staple fibers,Textiles,Other,.16100001,.20900001,0,-.37563005,777,-.49048474,719,680349
+8542,Electronic integrated circuits,Electronics,Strategic bet,.09799999,1.5319999,.38,-.37973434,778,.45278123,188,410116
+9016,Balances of a sensitivity < 50 milligram,Machinery,Other,.11799997,1.197,.242,-.38042209,779,.15034607,404,120025
+9705,Collectors pieces,Textiles,Safe bet,.20099998,-1.845,-.026000001,-.39375925,780,-1.1204857,835,63649
+1805,Cocoa powder,Agriculture,Safe bet,.16900003,-.73799998,.082999997,-.39874339,781,-.64571655,756,154430
+6301,Blankets,Textiles,Safe bet,.17799997,-.78600001,0,-.40132242,782,-.78521597,788,580742
+9616,Scent sprays,Machinery,Other,.134,.50700003,.197,-.40233701,783,-.12364988,560,7608
+5204,Cotton sewing thread,Textiles,Safe bet,.17500001,-.63300002,0,-.40318727,784,-.74280328,777,50628
+9015,Surveying instruments,Machinery,Other,.15100002,-.40000001,.19599999,-.40459931,785,-.38323686,678,649286
+9201,Pianos,Machinery,Other,.111,1.099,.31299999,-.40708122,786,.21584825,358,186967
+8524,"Tapes, cassettes, records and compact disks",Electronics,Other,.10500002,1.3279999,.32600001,-.41310859,787,.2972281,303,50772
+7504,Nickel powders,Metals,Other,.12400001,.93699998,.20900001,-.413203,788,.010752908,479,0
+1519,Stearic acid,Agriculture,Safe bet,.18400002,-1.2029999,.0099999998,-.41402394,789,-.89469004,806,0
+9114,Other clock or watch parts,Machinery,Other,.11500001,.88200003,.30899999,-.41428214,790,.144766,408,0
+0803,Bananas and plantains,Agriculture,Safe bet,.21899998,-2.1229999,-.17,-.41744679,791,-1.4272805,858,9218
+7116,Articles of precious stones,Stone,Other,.14200002,-.228,.241,-.4239428,792,-.27662033,638,0
+0714,Tubers,Agriculture,Safe bet,.23000002,-2.549,-.205,-.42490768,793,-1.6042445,863,58355
+1207,Other oil seeds,Agriculture,Safe bet,.236,-2.8599999,-.20900001,-.42859882,794,-1.7002021,866,1440516
+2304,Solid soybean residues,Agriculture,Safe bet,.19599998,-1.549,-.059,-.43479717,795,-1.1066916,833,146639
+3801,Artificial graphite,Chemicals,Strategic bet,.09799999,.81800002,.46700001,-.4513948,796,.34529057,274,28358
+4909,Printed or illustrated postcards,Agriculture,Other,.12199998,.80000001,.222,-.46263874,797,-.03325982,502,0
+7104,Synthetic precious stones,Stone,Other,.14600003,-.059,.14300001,-.46291554,798,-.39536029,683,25418
+7603,Aluminum powders,Metals,Other,.153,-.65799999,.182,-.4685699,799,-.50933272,724,0
+1521,Vegetable waxes and beeswax,Agriculture,Safe bet,.19999999,-1.83,-.071999997,-.47364151,800,-1.225239,851,0
+4015,Vulcanized rubber articles of apparel,Chemicals,Other,.148,-.252,.15099999,-.47544199,801,-.44428998,704,3788062
+4407,Wood sawn lengthwise,Agriculture,Safe bet,.19400001,-1.572,-.063000001,-.47745851,802,-1.1405437,840,1628655
+5201,Raw cotton,Textiles,Safe bet,.24199998,-3.415,-.198,-.4788956,803,-1.8660681,868,2465047
+4403,Wood in the rough,Agriculture,Safe bet,.20200002,-1.976,-.07,-.48185986,804,-1.2677075,852,3161
+9101,Watches with precious metal,Machinery,Other,.12800002,.52100003,.20100001,-.48278633,805,-.15390293,572,0
+6911,Porcelain or china household articles,Stone,Other,.153,.242,0,-.48684287,806,-.53674221,730,111386
+0901,Coffee,Agriculture,Safe bet,.21700001,-2.2030001,-.182,-.48826706,807,-1.503371,862,184589
+4007,Vulcanized rubber thread and cord,Chemicals,Other,.12599999,.70300001,.171,-.50640661,808,-.15919247,575,8851
+0603,Cut flowers,Agriculture,Safe bet,.19400001,-1.546,-.090000004,-.51062894,809,-1.1902993,847,1083341
+7004,Drawn and blown glass,Stone,Other,.12800002,.27700001,.226,-.51437837,810,-.20129097,601,0
+5108,"Yarn of animal hair, not for retail sale",Textiles,Other,.15399998,-.82099998,.16599999,-.52369952,811,-.60709721,748,0
+1208,Flours of oil seeds,Agriculture,Safe bet,.18400002,-1.6160001,.011,-.52952611,812,-1.0679433,826,0
+8523,Sound storage media,Electronics,Other,.11199999,1.123,.20999999,-.53985029,813,.001624668,487,113047
+9610,"Slates and boards, with writing or drawing surfaces",Machinery,Other,.13700002,.88999999,0,-.54438615,814,-.38193446,677,1030
+8529,"Parts of radios, telephones, and T.V.s",Electronics,Other,.111,.86000001,.26300001,-.54985738,815,.0016840324,486,2762206
+2837,Cyanides,Chemicals,Safe bet,.16399997,-.78500003,.041000001,-.55046672,816,-.79794979,790,0
+7018,Glass beads,Stone,Other,.14499998,.42899999,0,-.55442727,817,-.51755702,727,3400
+6906,Ceramic pipes,Stone,Other,.14200002,.58499998,0,-.55544221,818,-.4738695,716,0
+1502,"Bovine, sheep and goat fats",Agriculture,Other,.15899998,-.454,.025,-.55606627,819,-.73099828,775,47738
+6701,Feathers or down,Textiles,Safe bet,.16299999,-.57999998,0,-.56901497,820,-.81070215,794,0
+2851,"Inorganic compounds, liquid or compressed air",Chemicals,Other,.097000003,1.413,.28,-.57865143,821,.16947553,390,0
+8214,Other cutlery,Metals,Other,.13999999,.56099999,0,-.59238237,822,-.49913877,721,15731
+7103,Precious stones,Stone,Safe bet,.20099998,-2.128,-.112,-.60304904,823,-1.4344203,859,371861
+0501,"Human hair, unworked",Agriculture,Safe bet,.185,-1.8940001,0,-.60972869,824,-1.2033172,849,165521
+0202,Beef (frozen),Agriculture,Safe bet,.17400002,-1.0930001,-.046,-.61763775,825,-1.049409,825,0
+9108,"Watch movements, complete",Machinery,Other,.092000008,1.597,.26300001,-.62739778,826,.17170708,389,0
+8215,Cutlery,Metals,Other,.13800001,.495,0,-.64122027,827,-.54225564,733,18774
+6703,Human animal hair prepared for use in wigs,Textiles,Safe bet,.19099998,-2.211,-.023,-.64364535,828,-1.3446131,855,444506
+6602,Walking sticks,Textiles,Other,.13200003,.79699999,0,-.64608407,829,-.45913047,711,0
+2805,Rare-earth metals,Chemicals,Other,.14099997,-.61500001,.176,-.64623868,830,-.59499323,745,0
+2525,Mica,Minerals,Safe bet,.17500001,-1.733,.045000002,-.64725858,831,-1.1089102,834,0
+0907,Cloves,Agriculture,Safe bet,.176,-1.256,-.057999998,-.65169203,832,-1.1306304,837,4486
+8213,Scissors,Metals,Other,.13300002,.67500001,0,-.66557688,833,-.50343966,722,0
+6812,Asbestos fibres,Stone,Other,.148,-.22,0,-.69307905,834,-.77074564,783,1264
+2841,Salts of oxometallic acids,Chemicals,Other,.11400002,.66500002,.168,-.70251787,835,-.27251759,636,3072040
+8715,Baby carriages,Vehicles,Other,.12699997,.84399998,0,-.7081207,836,-.47683358,717,114840
+0601,Flower bulbs,Agriculture,Other,.15600002,-.73900002,0,-.71955079,837,-.93101501,813,1337
+6601,Umbrellas,Textiles,Other,.13800001,.184,0,-.72932702,838,-.67441577,763,3354
+9615,"Combs, hair-slides etc.",Machinery,Other,.134,.391,0,-.73096454,839,-.6165911,753,36353
+2846,Compounds of rare-earth metals,Chemicals,Other,.11299998,.31299999,.222,-.73623836,840,-.30802751,651,0
+9702,Original engravings,Textiles,Other,.10100001,.70599997,.257,-.75319564,841,-.15262164,571,0
+8901,Cargo ships and similar vessels,Vehicles,Other,.12699997,-.61199999,.243,-.75578141,842,-.5483247,735,0
+9008,Still image projectors,Machinery,Other,.11900002,1.045,0,-.77173793,843,-.45169866,707,0
+0801,Cashew nuts & coconuts,Agriculture,Safe bet,.21200001,-2.8729999,-.198,-.77745146,844,-1.8617966,867,72141
+8513,Portable electric lamps,Electronics,Other,.12900001,.47600001,0,-.78223479,845,-.61814559,754,7748
+5305,Vegetable textile fibers,Textiles,Safe bet,.18400002,-1.77,-.133,-.78934789,846,-1.4576761,861,0
+9505,Christmas and other festivity articles,Machinery,Other,.13800001,-.052000001,0,-.79618621,847,-.77470452,785,50473
+7406,Copper powders and flakes,Metals,Other,.15799999,-1.5549999,.079999998,-.80047739,848,-1.0825449,829,0
+7011,Glass envelopes,Stone,Other,.13,.331,0,-.80824345,849,-.67222869,762,0
+1803,Cocoa paste,Agriculture,Other,.148,-1.321,.131,-.8083182,850,-.94360429,814,0
+3807,Wood tar and oils,Chemicals,Other,.12,.82999998,0,-.81757784,851,-.53552842,729,0
+9706,Antiques >100 years,Textiles,Other,.15600002,-1.874,.147,-.82040066,852,-1.0822898,827,381391
+2802,"Sulfur, sublimed or precipitated",Chemicals,Other,.153,-.94400001,0,-.82283854,853,-1.0407357,824,0
+6704,Wigs,Textiles,Safe bet,.17500001,-2.1240001,0,-.8255899,854,-1.3764071,856,611312
+9703,Sculptures,Textiles,Other,.13,-.82700002,.189,-.85255289,855,-.73869282,776,142058
+9102,Watches,Machinery,Other,.10500002,.764,.131,-.8656525,856,-.38158774,676,782803
+8609,Containers for multimodal transportation,Vehicles,Other,.13999999,-.42500001,0,-.87171769,857,-.91814172,810,315925
+5101,Wool,Textiles,Other,.15700001,-1.291,-.0080000004,-.87287402,858,-1.1760697,845,975726
+7410,Copper foil < 0.15 mm thick,Metals,Other,.12699997,-1.122,.21699999,-.93930012,859,-.8236028,796,2343631
+1511,Palm oil,Agriculture,Safe bet,.199,-2.9100001,-.182,-.9598248,860,-1.9394441,869,382085
+6702,Artificial flowers,Textiles,Other,.116,.514,0,-.96738195,861,-.69995373,770,0
+1201,Soya beans,Agriculture,Safe bet,.18000001,-2.5739999,-.061000001,-.96930653,862,-1.667333,864,9168
+1513,Coconut & palm kernel oil,Agriculture,Safe bet,.18099999,-2.388,-.109,-.97360694,863,-1.6888537,865,310378
+9701,Paintings and drawings,Textiles,Other,.11000001,-.42699999,.206,-1.015113,864,-.6811294,768,20834
+1903,Tapioca,Agriculture,Other,.15100002,-1.585,0,-1.0345747,865,-1.3282001,854,0
+9617,Vacuum vessels,Machinery,Other,.10699999,.73000002,0,-1.0418206,866,-.67597997,764,18062
+7015,Clock or watch glasses and similar glasses,Stone,Other,.11000001,.55400002,0,-1.0464708,867,-.7281661,774,0
+9105,Other clocks,Machinery,Other,.10000002,1.073,0,-1.0501391,868,-.58296674,743,6421
+1804,Cocoa butter,Agriculture,Other,.153,-1.852,.011,-1.0635616,869,-1.4018202,857,0
+1801,Cocoa beans,Agriculture,Safe bet,.199,-4.8470001,-.234,-1.5866498,870,-2.8796813,870,0
